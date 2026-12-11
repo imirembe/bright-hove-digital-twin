@@ -1,4 +1,5 @@
 "use client";
+import {isSnapshotPreview} from "../lib/snapshot-preview";
 import {useEffect,useMemo,useState} from "react";
 import {ExternalLink,LocateFixed,RefreshCw,Navigation} from "lucide-react";
 import railSnapshot from "../data/map/rail.json";
@@ -12,7 +13,7 @@ export default function CityServiceDetails({item,gauges,now,local,onGauge,follow
   useEffect(()=>{
     if(item.serviceType!=="rail")return;
     let cancelled=false;setDirection("departures");setError(false);setBoards((railSnapshot.boards as Record<string,RailBoards>)[code]||{});
-    async function load(){if(window.location.protocol==="file:")return;setLoading(true);try{const r=await fetch(`/api/rail?station=${encodeURIComponent(code)}`,{signal:AbortSignal.timeout(12000)});if(!r.ok)throw new Error();const data=await r.json() as RailBoards & {errors?:string[]};if(!cancelled){setBoards(old=>({...old,...data}));setError(!!data.errors?.length);}}catch{if(!cancelled)setError(true);}finally{if(!cancelled)setLoading(false);}}
+    async function load(){if(isSnapshotPreview())return;setLoading(true);try{const r=await fetch(`/api/rail?station=${encodeURIComponent(code)}`,{signal:AbortSignal.timeout(12000)});if(!r.ok)throw new Error();const data=await r.json() as RailBoards & {errors?:string[]};if(!cancelled){setBoards(old=>({...old,...data}));setError(!!data.errors?.length);}}catch{if(!cancelled)setError(true);}finally{if(!cancelled)setLoading(false);}}
     void load();const timer=setInterval(()=>{if(document.visibilityState==="visible")void load();},60000);return()=>{cancelled=true;clearInterval(timer);};
   },[item.id,code,item.serviceType]);
   if(item.serviceType==="rail"){

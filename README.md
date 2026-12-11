@@ -16,6 +16,16 @@ This is an independent community project. It combines checked public data with s
 
 Map markers can carry popularity badges based on recorded interest or explicit source evidence. These signals have separate labels; a frequently reported story is not presented as a visitor count.
 
+## Public snapshot preview
+
+[Open the snapshot preview](https://imirembe.github.io/bright-hove-digital-twin/).
+
+GitHub Pages can serve the interactive map, cards, checked datasets and licensed images. The preview is explicitly labelled **Snapshot preview**: records keep their original dates, transport positions are saved observations, and live feeds and shared popularity counts are unavailable. Bookmarks remain on the visitor's device. Map tiles and original-source links still need internet access.
+
+The `Publish snapshot preview` workflow builds and publishes this edition on pushes to `main`. Enable it once in **Settings → Pages → Build and deployment → Source → GitHub Actions**. If a deployment ran before Pages was enabled, rerun that workflow from the Actions tab.
+
+To build the same artifact locally, run `npm run build:preview`. The deployable directory is `outputs/github-pages/`. Generated files stay out of Git; GitHub Actions uploads only that directory.
+
 ## Run locally
 
 Use **Node.js 22.13 or later** and npm. Node 22 is used by CI.

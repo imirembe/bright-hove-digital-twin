@@ -1,4 +1,5 @@
 "use client";
+import {isSnapshotPreview} from "../lib/snapshot-preview";
 import {useEffect,useMemo,useRef,useState} from "react";
 import {nearbyItems,nearbyBounds,locationErrorLabel,validCoordinate,NEARBY_RADIUS_M,type NearbyOrigin} from "../lib/nearby";
 import {createFrameTask} from "../lib/layout-observer";
@@ -114,7 +115,7 @@ export default function CityMap(){
   useEffect(()=>{if(!panel)return;const previous=document.activeElement as HTMLElement|null;const trap=(e:KeyboardEvent)=>{if(e.key==="Escape"){setPanel(null);return;}if(e.key!=="Tab")return;const list=Array.from(dialogRef.current?.querySelectorAll<HTMLElement>('button:not([disabled]),a[href],select,input,summary,[tabindex="0"]')||[]).filter(el=>el.getClientRects().length);if(e.shiftKey&&document.activeElement===list[0]){e.preventDefault();list.at(-1)?.focus();}else if(!e.shiftKey&&document.activeElement===list.at(-1)){e.preventDefault();list[0]?.focus();}};document.addEventListener("keydown",trap);return()=>{document.removeEventListener("keydown",trap);previous?.focus();};},[panel]);
   useEffect(()=>{const close=(e:KeyboardEvent)=>{if(e.key==="Escape"&&!panel)setSelected(null);};window.addEventListener("keydown",close);return()=>window.removeEventListener("keydown",close);},[panel]);
   async function refresh(manual=false){
-    if(window.location.protocol==="file:"){if(manual)setToast("Local preview: showing checked source records. Automatic feed updates require the hosted site.");return;}
+    if(isSnapshotPreview()){if(manual)setToast("Snapshot preview: showing saved source records. Live updates require the server-backed site.");return;}
     setRefreshing(true);const result=await Promise.allSettled([fetch("/api/discover",{signal:AbortSignal.timeout(25000)}).then(async r=>{if(!r.ok)throw new Error();return await r.json() as DiscoveryData;}),fetch("/api/map-live",{signal:AbortSignal.timeout(20000)}).then(async r=>{if(!r.ok)throw new Error();return await r.json() as {layers:MapLayer[];features:FeatureCollection;errors?:string[]};}),fetch("/api/crawl",{signal:AbortSignal.timeout(25000)}).then(async r=>{if(!r.ok)throw new Error();return await r.json() as {items:CityItem[];checkedPages:number;errors?:string[]};})]);
     let issues=0;if(result[0].status==="fulfilled"&&Array.isArray(result[0].value.items)){const updated=result[0].value;setFeed(old=>({...updated,sources:[...updated.sources.filter(s=>s.id!=="street-manager-open-data"),...old.sources.filter(s=>s.id==="street-manager-open-data")],items:deduplicate([...updated.items.filter(i=>i.sourceId!=="street-manager-open-data"),...old.items.filter(i=>i.crawlDerived===true||i.sourceId==="street-manager-open-data")])}));issues+=result[0].value.errors?.length||0;}else issues++;
     if(result[1].status==="fulfilled"&&Array.isArray(result[1].value.layers)){const live=result[1].value,ids=new Set(live.layers.map(l=>l.id));setContext(old=>[...old.filter(f=>!ids.has(f.properties.layerId)),...live.features.features]);setLayers(old=>old.map(l=>live.layers.find(v=>v.id===l.id)||l));issues+=live.errors?.length||0;}else issues++;
@@ -123,24 +124,24 @@ export default function CityMap(){
   }
   useEffect(()=>{void refresh();const timer=setInterval(()=>{if(document.visibilityState==="visible")void refresh();},15*60000);return()=>clearInterval(timer);},[]);
   async function refreshCityServices(){
-    if(window.location.protocol==="file:")return;
+    if(isSnapshotPreview())return;
     const results=await Promise.allSettled([fetch("/api/coast",{signal:AbortSignal.timeout(12000)}).then(async r=>{if(!r.ok)throw new Error();return r.json() as Promise<{observations:TideGauge[]}>;}),fetch("/api/roadworks",{signal:AbortSignal.timeout(20000)}).then(async r=>{if(!r.ok)throw new Error();return r.json() as Promise<RoadworksSnapshot>;})]);
     if(results[0].status==="fulfilled"&&Array.isArray(results[0].value.observations)){const data=results[0].value;setGauges(old=>old.map(g=>data.observations.find(v=>v.id===g.id)||g));}
     if(results[1].status==="fulfilled"&&Array.isArray(results[1].value.items)){const data=results[1].value;setRoadData(data);setFeed(old=>({...old,sources:[...old.sources.filter(s=>s.id!==data.source.id),data.source],items:deduplicate([...old.items.filter(i=>i.sourceId!==data.source.id),...data.items])}));}
   }
-  useEffect(()=>{const local=window.location.protocol==="file:";setLocalPreview(local);if(local){setBusState("Dated snapshot");return;}void refreshCityServices();const timer=setInterval(()=>{if(document.visibilityState==="visible")void refreshCityServices();},900000);return()=>clearInterval(timer);},[]);
+  useEffect(()=>{const local=isSnapshotPreview();setLocalPreview(local);if(local){setBusState("Dated snapshot");return;}void refreshCityServices();const timer=setInterval(()=>{if(document.visibilityState==="visible")void refreshCityServices();},900000);return()=>clearInterval(timer);},[]);
   useEffect(()=>{
-    if(!showBuses||window.location.protocol==="file:")return;let cancelled=false,busy=false;
+    if(!showBuses||isSnapshotPreview())return;let cancelled=false,busy=false;
     async function load(){if(busy)return;busy=true;try{const r=await fetch("/api/buses",{signal:AbortSignal.timeout(23000)});if(!r.ok)throw new Error();const data=await r.json() as BusSnapshot;if(!Array.isArray(data.features?.features))throw new Error();if(!cancelled){setChangedBuses(changedVehicleIds(previousBuses.current.features.features,data.features.features));previousBuses.current=data;setBuses(data);setBusState("Positions checked");}}catch{if(!cancelled)setBusState("Feed unavailable");}finally{busy=false;}}
     void load();const visible=()=>{if(document.visibilityState==="visible"){setNow(new Date());void load();}};const timer=setInterval(visible,60000);document.addEventListener("visibilitychange",visible);return()=>{cancelled=true;clearInterval(timer);document.removeEventListener("visibilitychange",visible);};
   },[showBuses]);
   useEffect(()=>{
-    if(!showBuses||window.location.protocol==="file:")return;let cancelled=false,busy=false;
+    if(!showBuses||isSnapshotPreview())return;let cancelled=false,busy=false;
     async function load(){if(busy)return;busy=true;const replies=await Promise.allSettled([fetch("/api/bus-network",{cache:"no-cache",signal:AbortSignal.timeout(40000)}).then(async r=>{if(!r.ok)throw new Error();return r.json() as Promise<BusNetwork>;}),fetch("/api/bus-disruptions",{signal:AbortSignal.timeout(20000)}).then(async r=>{if(!r.ok)throw new Error();return r.json() as Promise<BusDisruptionSnapshot>;})]);if(!cancelled){if(replies[0].status==="fulfilled"&&Array.isArray(replies[0].value.routes)&&replies[0].value.lines?.type==="FeatureCollection"){setBusNetwork(replies[0].value);setNetworkState("Timetable checked");}else setNetworkState("Saved timetable · refresh unavailable");if(replies[1].status==="fulfilled"&&Array.isArray(replies[1].value.records))setBusDisruptions(replies[1].value);}busy=false;}
     void load();const timer=setInterval(()=>{if(document.visibilityState==="visible")void load();},5*60000);return()=>{cancelled=true;clearInterval(timer);};
   },[showBuses]);
   useEffect(()=>{
-    if(window.location.protocol==="file:")return;let cancelled=false;
+    if(isSnapshotPreview())return;let cancelled=false;
     async function load(){const replies=await Promise.allSettled([
       fetch("/api/news",{cache:"no-cache",signal:AbortSignal.timeout(25000)}).then(async r=>{if(!r.ok)throw new Error();return r.json() as Promise<NewsSnapshot>;}),
       ...(showCoast?[fetch("/api/swim",{signal:AbortSignal.timeout(25000)}).then(async r=>{if(!r.ok)throw new Error();return r.json() as Promise<SwimSnapshot>;})]:[])

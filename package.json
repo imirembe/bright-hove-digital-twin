@@ -12,7 +12,8 @@
     "start": "node --import ./scripts/sites-env.mjs ./node_modules/wrangler/bin/wrangler.js dev --config dist/server/wrangler.json --local --persist-to .wrangler/state --ip 127.0.0.1 --inspector-port 0",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "typecheck": "tsc --noEmit",
-    "db:setup": "node --import ./scripts/sites-env.mjs ./node_modules/wrangler/bin/wrangler.js d1 execute MAP_INTEREST --local --config wrangler.local.json --persist-to .wrangler/state --file drizzle/0000_map_interest.sql"
+    "db:setup": "node --import ./scripts/sites-env.mjs ./node_modules/wrangler/bin/wrangler.js d1 execute MAP_INTEREST --local --config wrangler.local.json --persist-to .wrangler/state --file drizzle/0000_map_interest.sql",
+    "build:preview": "node scripts/make-preview.mjs --pages"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",

@@ -1,0 +1,305 @@
+{
+  "checkedAt": "2026-12-10",
+  "licenceNote": "Venue facts are manually checked factual summaries with official source links; no third-party photography or directory prose is reused. OpenStreetMap location data © OpenStreetMap contributors, ODbL 1.0. Food Standards Agency location data under the Open Government Licence v3.0.",
+  "venues": [
+    {
+      "id": "coworking-platf9rm-brighton",
+      "title": "PLATF9RM Brighton",
+      "summary": "Shared desks, phone booths and meeting spaces.",
+      "sourceUrl": "https://platf9rm.com/contact/",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1415494,
+          50.825672
+        ]
+      },
+      "locationName": "Tower Point, Brighton",
+      "address": "Tower Point, 44 North Road, Brighton BN1 1YR",
+      "dayPassLabel": "£30 + VAT / day",
+      "openingHours": "Mon–Fri 09:00–17:00",
+      "bookingUrl": "https://platf9rm.com/day-passes/",
+      "accessNote": "Day pass access hours.",
+      "accessType": "day-pass",
+      "amenities": [
+        "Phone booths",
+        "Printing",
+        "Refreshments"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/node/6514796979",
+      "locationNote": "Named coworking venue at the official street address.",
+      "priceSourceUrl": "https://platf9rm.com/day-passes/",
+      "hoursSourceUrl": "https://platf9rm.com/day-passes/"
+    },
+    {
+      "id": "coworking-platf9rm-hove",
+      "title": "PLATF9RM Hove",
+      "summary": "Town Hall coworking with phone booths and shared spaces.",
+      "sourceUrl": "https://platf9rm.com/contact/",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1704785,
+          50.8283064
+        ]
+      },
+      "locationName": "Hove Town Hall",
+      "address": "Hove Town Hall, Church Road, Hove BN3 2AF",
+      "dayPassLabel": "£30 + VAT / day",
+      "openingHours": "Mon–Fri 09:00–17:00",
+      "bookingUrl": "https://platf9rm.com/day-passes/",
+      "accessNote": "Day pass access hours.",
+      "accessType": "day-pass",
+      "amenities": [
+        "Phone booths",
+        "Printing",
+        "Refreshments"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/relation/15746991",
+      "locationNote": "Hove Town Hall building location; use the venue’s Church Road entrance.",
+      "priceSourceUrl": "https://platf9rm.com/day-passes/",
+      "hoursSourceUrl": "https://platf9rm.com/day-passes/"
+    },
+    {
+      "id": "coworking-projects-nile-house",
+      "title": "Projects Nile House",
+      "summary": "Coworking with call booths, meeting rooms and a roof terrace.",
+      "sourceUrl": "https://www.workatprojects.co.uk/nile-house",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1408342,
+          50.8214425
+        ]
+      },
+      "locationName": "Nile House, Brighton",
+      "address": "Nile House, Nile Street, Brighton BN1 1HW",
+      "dayPassLabel": null,
+      "openingHours": null,
+      "bookingUrl": "https://www.workatprojects.co.uk/day-pass",
+      "accessNote": "Half-day and full-day passes; check the booking page for prices.",
+      "accessType": "day-pass",
+      "amenities": [
+        "Phone booths",
+        "Meeting rooms",
+        "Roof terrace"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/way/242184820",
+      "locationNote": "Named Nile House building, matching the official venue address.",
+      "priceSourceUrl": null,
+      "hoursSourceUrl": null
+    },
+    {
+      "id": "coworking-wrap",
+      "title": "WRAP",
+      "summary": "Station-area desks with call booths, refreshments and showers.",
+      "sourceUrl": "https://wrap.space/day-passes",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1412288,
+          50.8281381
+        ]
+      },
+      "locationName": "Queens Road, Brighton",
+      "address": "83 Queens Road, Brighton BN1 3XE",
+      "dayPassLabel": "£25 + VAT / day · £12.50 + VAT / half-day",
+      "openingHours": "Mon–Fri 09:00–17:00",
+      "bookingUrl": "https://wrap.space/day-passes",
+      "accessNote": "No day passes on bank holidays. Reception doorbell on Queens Road.",
+      "accessType": "day-pass",
+      "amenities": [
+        "Phone booths",
+        "Showers",
+        "Bike storage"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/node/14368808246",
+      "locationNote": "Named coworking venue at the official street address.",
+      "priceSourceUrl": "https://wrap.space/day-passes",
+      "hoursSourceUrl": "https://wrap.space/day-passes"
+    },
+    {
+      "id": "coworking-plus-x-brighton",
+      "title": "Plus X Innovation Brighton",
+      "summary": "Coworking, meeting rooms and specialist workshop facilities.",
+      "sourceUrl": "https://www.plusxinnovation.com/locations/brighton",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1207102,
+          50.8424535
+        ]
+      },
+      "locationName": "Lewes Road, Brighton",
+      "address": "Plus X Innovation, Lewes Road, Brighton BN2 4GL",
+      "dayPassLabel": null,
+      "openingHours": null,
+      "bookingUrl": "https://www.plusxinnovation.com/locations/brighton",
+      "accessNote": "Arrange a tour or confirm drop-in access with the venue.",
+      "accessType": "enquire",
+      "amenities": [
+        "Meeting rooms",
+        "Workshops",
+        "Coworking"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/way/1047305524",
+      "locationNote": "Named Plus X Innovation Hub building.",
+      "priceSourceUrl": null,
+      "hoursSourceUrl": null
+    },
+    {
+      "id": "coworking-the-skiff",
+      "title": "The Skiff",
+      "summary": "Community workspace with a tour and trial option.",
+      "sourceUrl": "https://theskiff.org/contact",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1384465,
+          50.8293231
+        ]
+      },
+      "locationName": "Cheapside, Brighton",
+      "address": "30 Cheapside, Brighton BN1 4GD",
+      "dayPassLabel": null,
+      "openingHours": "Tours Mon–Fri 08:00–18:00",
+      "bookingUrl": "https://theskiff.org/contact",
+      "accessNote": "Entrance on Blackman Street. Stairs only; no step-free access.",
+      "accessType": "tour",
+      "amenities": [
+        "Tour and trial",
+        "Community workspace"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/node/1906842890",
+      "locationNote": "Named coworking point at 30 Cheapside. Official address postcode used in preference to the older OSM postcode.",
+      "priceSourceUrl": null,
+      "hoursSourceUrl": "https://theskiff.org/contact"
+    },
+    {
+      "id": "coworking-werks-central",
+      "title": "WERKS Central",
+      "summary": "Café coworking with a call booth and garden.",
+      "sourceUrl": "https://www.werksgroup.org.uk/coworking/",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.143,
+          50.821378
+        ]
+      },
+      "locationName": "Middle Street, Brighton",
+      "address": "15–17 Middle Street, Brighton BN1 1AL",
+      "dayPassLabel": "£20 / day · £10 / half-day · VAT included",
+      "openingHours": "Mon–Fri 09:00–17:00",
+      "bookingUrl": "https://www.werksgroup.org.uk/coworking/",
+      "accessNote": "Drop-in and members.",
+      "accessType": "day-pass",
+      "amenities": [
+        "Café",
+        "Call booth",
+        "Garden"
+      ],
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1392478",
+      "locationNote": "FSA point for Cafe Werks at the same 15–17 Middle Street premises.",
+      "priceSourceUrl": "https://www.werksgroup.org.uk/coworking/",
+      "hoursSourceUrl": "https://www.werksgroup.org.uk/coworking/"
+    },
+    {
+      "id": "coworking-werks-old-steine",
+      "title": "WERKS Old Steine",
+      "summary": "Members’ desks with a café and yoga studio on site.",
+      "sourceUrl": "https://www.werksgroup.org.uk/coworking/",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.136342,
+          50.8207256
+        ]
+      },
+      "locationName": "Old Steine, Brighton",
+      "address": "21–22 Old Steine, Brighton BN1 1EL",
+      "dayPassLabel": null,
+      "openingHours": "Mon–Fri 09:00–17:00",
+      "bookingUrl": "https://www.werksgroup.org.uk/coworking/",
+      "accessNote": "Members only.",
+      "accessType": "members-only",
+      "amenities": [
+        "Café",
+        "Bookable desks",
+        "Yoga studio"
+      ],
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1204572",
+      "locationNote": "FSA point for Cafe Werks Ltd at the same 21–22 Old Steine premises.",
+      "priceSourceUrl": null,
+      "hoursSourceUrl": "https://www.werksgroup.org.uk/coworking/"
+    },
+    {
+      "id": "coworking-foundry-hove",
+      "title": "FOUNDRY Hove",
+      "summary": "Hot desks near Hove station with monitors and quiet call booths.",
+      "sourceUrl": "https://www.foundryuk.com/locations/hove",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1725166,
+          50.8346227
+        ]
+      },
+      "locationName": "Hove Gardens, Hove",
+      "address": "3 Ellen Street, Hove BN3 3LN",
+      "dayPassLabel": "£35 / day",
+      "openingHours": "Day pass 08:30–17:30",
+      "bookingUrl": "https://www.foundryuk.com/day-pass",
+      "accessNote": "Check available dates when booking.",
+      "accessType": "day-pass",
+      "amenities": [
+        "Monitors",
+        "Phone booths",
+        "Refreshments"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/way/1174851867",
+      "locationNote": "Hove Gardens building location. Official address and council licensing report identify FOUNDRY at 3 Ellen Street in this development.",
+      "priceSourceUrl": "https://www.foundryuk.com/day-pass",
+      "hoursSourceUrl": "https://www.foundryuk.com/day-pass"
+    },
+    {
+      "id": "coworking-queer-edge-brighton",
+      "title": "Queer Edge Brighton",
+      "summary": "Queer-led coworking with a café and creative rooms.",
+      "sourceUrl": "https://www.queeredgebrighton.co.uk/about",
+      "checkedAt": "2026-12-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1384465,
+          50.8293231
+        ]
+      },
+      "locationName": "Ironworks Studios, Brighton",
+      "address": "Ironworks Studios, 30 Cheapside, Brighton BN1 4GD",
+      "dayPassLabel": null,
+      "openingHours": "Mon–Fri 09:00–18:00",
+      "bookingUrl": "https://www.queeredgebrighton.co.uk/",
+      "accessNote": "Book a tour or trial; contact the venue about access needs.",
+      "accessType": "tour",
+      "amenities": [
+        "Café",
+        "Meeting rooms",
+        "Podcast suite"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/node/1906842890",
+      "locationNote": "Shared 30 Cheapside premises location from the named Skiff OSM point; this is not a separately surveyed entrance. Keep co-located venues together rather than inventing separate coordinates.",
+      "priceSourceUrl": null,
+      "hoursSourceUrl": "https://www.queeredgebrighton.co.uk/about"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "checkedAt": "2026-12-10T13:58:48.262380+00:00",
+  "items": [
+    {
+      "id": "reviewed-google-news:CBMifEFVX3lxTE0yLUVoS1pCcjJMRVExXzd0ck0zYVZEdks4RGY1M3Q3UXhVbnZrWGpXZXFGM21tVThmb0VFWEFJeVJreE40dERzajhxV290NWZiX1NCSU5KenlMSFQyUEJsbnlseDIxTG95c2E5SDluNzhQX2xBbHZMaWhDMHQ",
+      "kind": "news",
+      "title": "Good Grief plays at Brighthelm Centre",
+      "summary": "Local theatre report about the upcoming 12 December plays.",
+      "newsOriginalTitle": "Good Grief Brighton: Moving Plays About Love and Age on 12 December",
+      "sourceName": "Brighton Journal",
+      "sourceId": "google-news-reviewed",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yLUVoS1pCcjJMRVExXzd0ck0zYVZEdks4RGY1M3Q3UXhVbnZrWGpXZXFGM21tVThmb0VFWEFJeVJreE40dERzajhxV290NWZiX1NCSU5KenlMSFQyUEJsbnlseDIxTG95c2E5SDluNzhQX2xBbHZMaWhDMHQ?oc=5",
+      "publisherUrl": "https://brightonjournal.co.uk",
+      "checkedAt": "2026-12-10T13:58:48.262380+00:00",
+      "publishedAt": "2026-12-10T12:21:05+00:00",
+      "newsDateKind": "feed-date",
+      "newsCollectionMode": "manual-review",
+      "sourceFeedDate": "2026-12-10T12:21:05+00:00",
+      "tags": [
+        "local news",
+        "mapped report"
+      ],
+      "licence": "Manually reviewed factual metadata and original paraphrase. Original publisher retains rights; no article body or image reproduced. Google News is a reader clickthrough, not an automatically polled source.",
+      "attribution": "Original reporting: Brighton Journal. Discovery: Google News RSS, reviewed 10 December 2026. No publisher description, image or article body retained.",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.141977,
+          50.82578
+        ]
+      },
+      "locationName": "Brighthelm Centre · North Road",
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/31836260",
+      "locationNote": "Report title identifies Good Grief and 12 December. Brighthelm venue corroborated by https://theshingle.co.uk/editions/2026-12-07/ and the published event listing; the point is the verified Brighthelm Centre. Representative venue/site point, not an incident boundary. Historic England; contains OS data © Crown copyright and database right 2026.",
+      "newsPlaceId": "brighthelm",
+      "newsLocationVerified": true,
+      "newsLocationEvidence": "Report title identifies Good Grief and 12 December. Brighthelm venue corroborated by https://theshingle.co.uk/editions/2026-12-07/ and the published event listing; the point is the verified Brighthelm Centre."
+    },
+    {
+      "id": "reviewed-google-news:CBMiZkFVX3lxTE04RXpXR1lYeE9UR2VUYkd1dnVwcy0ta2Fkem9kclg2U3FyeFRBRjU5WURPWEJzMFdWVnZTWHBybGdyb3doYXA0UGpVSXlyRDhpaUF3ejNPRmJMNldEQVNER3ZvWnl1QQ",
+      "kind": "news",
+      "title": "Review of LivingWell at Brighton Metropole",
+      "summary": "A local review of LivingWell at the Brighton Metropole.",
+      "newsOriginalTitle": "Wave Bed Brighton Review: 30 Blissful Minutes at LivingWell",
+      "sourceName": "Brighton Journal",
+      "sourceId": "google-news-reviewed",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04RXpXR1lYeE9UR2VUYkd1dnVwcy0ta2Fkem9kclg2U3FyeFRBRjU5WURPWEJzMFdWVnZTWHBybGdyb3doYXA0UGpVSXlyRDhpaUF3ejNPRmJMNldEQVNER3ZvWnl1QQ?oc=5",
+      "publisherUrl": "https://brightonjournal.co.uk",
+      "checkedAt": "2026-12-10T13:58:48.262380+00:00",
+      "publishedAt": "2026-12-10T11:58:04+00:00",
+      "newsDateKind": "feed-date",
+      "newsCollectionMode": "manual-review",
+      "sourceFeedDate": "2026-12-10T11:58:04+00:00",
+      "tags": [
+        "local news",
+        "mapped report"
+      ],
+      "licence": "Manually reviewed factual metadata and original paraphrase. Original publisher retains rights; no article body or image reproduced. Google News is a reader clickthrough, not an automatically polled source.",
+      "attribution": "Original reporting: Brighton Journal. Discovery: Google News RSS, reviewed 10 December 2026. No publisher description, image or article body retained.",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.14886,
+          50.822191
+        ]
+      },
+      "locationName": "LivingWell · DoubleTree Brighton Metropole",
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/208181",
+      "locationNote": "Headline names LivingWell. Venue identity confirmed by https://brightonjournal.co.uk/wave-bed-brighton-livingwell-health-club/; the point represents the Metropole site. Representative venue/site point, not an incident boundary. Food Standards Agency open data, OGL v3.",
+      "newsPlaceId": "livingwell",
+      "newsLocationVerified": true,
+      "newsLocationEvidence": "Headline names LivingWell. Venue identity confirmed by https://brightonjournal.co.uk/wave-bed-brighton-livingwell-health-club/; the point represents the Metropole site."
+    },
+    {
+      "id": "reviewed-google-news:CBMiiAFBVV95cUxPN0YtSlB3cG45M0U2R3gtRUpuRVpVX3dsNTk1UkNsOEw2VEJ6cGgwZVhFTHEwNFFaZVdqRWpmZ2g4aHhWcDBPTTJEcXY4Q1piSUFxNGRLN3BVYlg4b0xvaGhneHo3aVFvZDBPcjQ1bGNQMjdUY19udGFqeVhWdC1TcjduWmQ4TXNu",
+      "kind": "news",
+      "title": "Prince Albert weekend music preview",
+      "summary": "A local music report about the Prince Albert.",
+      "newsOriginalTitle": "Surf’s Up At The Prince Albert This Weekend",
+      "sourceName": "Brighton Source",
+      "sourceId": "google-news-reviewed",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0YtSlB3cG45M0U2R3gtRUpuRVpVX3dsNTk1UkNsOEw2VEJ6cGgwZVhFTHEwNFFaZVdqRWpmZ2g4aHhWcDBPTTJEcXY4Q1piSUFxNGRLN3BVYlg4b0xvaGhneHo3aVFvZDBPcjQ1bGNQMjdUY19udGFqeVhWdC1TcjduWmQ4TXNu?oc=5",
+      "publisherUrl": "https://brightonsource.co.uk",
+      "checkedAt": "2026-12-10T13:58:48.262380+00:00",
+      "publishedAt": "2026-12-10T10:37:49+00:00",
+      "newsDateKind": "feed-date",
+      "newsCollectionMode": "manual-review",
+      "sourceFeedDate": "2026-12-10T10:37:49+00:00",
+      "tags": [
+        "local news",
+        "mapped report"
+      ],
+      "licence": "Manually reviewed factual metadata and original paraphrase. Original publisher retains rights; no article body or image reproduced. Google News is a reader clickthrough, not an automatically polled source.",
+      "attribution": "Original reporting: Brighton Source. Discovery: Google News RSS, reviewed 10 December 2026. No publisher description, image or article body retained.",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.140678,
+          50.828439
+        ]
+      },
+      "locationName": "The Prince Albert · Trafalgar Street",
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/31836682",
+      "locationNote": "Headline explicitly names the Prince Albert; the verified listed-building point identifies the Trafalgar Street venue. Representative venue/site point, not an incident boundary. Historic England; contains OS data © Crown copyright and database right 2026.",
+      "newsPlaceId": "prince-albert",
+      "newsLocationVerified": true,
+      "newsLocationEvidence": "Headline explicitly names the Prince Albert; the verified listed-building point identifies the Trafalgar Street venue."
+    },
+    {
+      "id": "reviewed-news:https://www.theargus.co.uk/news/26805125.one-citys-largest-schools-forced-close-major-water-outage/",
+      "kind": "news",
+      "title": "Hove school closes following loss of water supply",
+      "summary": "Blatchington Mill School closure reported. Check school updates for current arrangements.",
+      "sourceName": "The Argus",
+      "sourceId": "the-argus",
+      "sourceUrl": "https://www.theargus.co.uk/news/26805125.one-citys-largest-schools-forced-close-major-water-outage/",
+      "checkedAt": "2026-12-10T12:56:24.383892+00:00",
+      "publishedAt": "2026-12-10T09:05:02+00:00",
+      "newsDateKind": "published",
+      "newsCollectionMode": "manual-review",
+      "locationName": "Blatchington Mill School, Hove",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1825657338059771,
+          50.84514385
+        ]
+      },
+      "locationNote": "Source report explicitly identifies Blatchington Mill School. Representative venue/site point, not an incident boundary. © OpenStreetMap contributors, ODbL.",
+      "tags": [
+        "local news",
+        "schools",
+        "services"
+      ],
+      "licence": "Manually reviewed factual metadata and original paraphrase only; no open licence claimed for publisher text or images.",
+      "attribution": "Original publisher linked. No article body or image reproduced. School location © OpenStreetMap contributors, ODbL.",
+      "locationSourceUrl": "https://www.openstreetmap.org/way/92729581",
+      "alternateSourceUrls": [
+        "https://www.brightonandhovenews.org/2026/12/09/school-forced-to-close-as-water-supply-fails/"
+      ],
+      "newsPlaceId": "blatchington-mill",
+      "newsLocationVerified": true,
+      "newsLocationEvidence": "Source report explicitly identifies Blatchington Mill School."
+    },
+    {
+      "id": "reviewed-news:https://www.theargus.co.uk/news/26802137.brighton-music-venue-alphabet-objects-imperial-arcade-flats/",
+      "kind": "news",
+      "title": "Music venue raises concerns about Imperial Arcade flats",
+      "summary": "Local planning report concerning Brighton’s Imperial Arcade.",
+      "sourceName": "The Argus",
+      "sourceId": "the-argus",
+      "sourceUrl": "https://www.theargus.co.uk/news/26802137.brighton-music-venue-alphabet-objects-imperial-arcade-flats/",
+      "checkedAt": "2026-12-10T12:56:24.383892+00:00",
+      "publishedAt": "2026-12-10T05:05:00+00:00",
+      "newsDateKind": "published",
+      "newsCollectionMode": "manual-review",
+      "locationName": "Alphabet · 11 Dyke Road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.145107,
+          50.824184
+        ]
+      },
+      "locationNote": "Source report names Alphabet as the music venue affected by the Imperial Arcade proposal; the pin locates the affected venue, not the proposed flats footprint. Representative venue/site point, not an incident boundary. Historic England; contains OS data © Crown copyright and database right 2026.",
+      "tags": [
+        "local news",
+        "planning",
+        "culture"
+      ],
+      "licence": "Manually reviewed factual metadata and original paraphrase only; no open licence claimed for publisher text or images.",
+      "attribution": "Original publisher linked. No article body or image reproduced.",
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/31836097",
+      "newsPlaceId": "alphabet",
+      "newsLocationVerified": true,
+      "newsLocationEvidence": "Source report names Alphabet as the music venue affected by the Imperial Arcade proposal; the pin locates the affected venue, not the proposed flats footprint."
+    },
+    {
+      "id": "reviewed-google-news:CBMimAFBVV95cUxOMjhEaXZwN08xVXdUbUFDNHBmdVZmLXFyeUtkY0w5RmJON0dURkJLcnVxcFd1SzA2T3l2TmxsblBaeTVXUmxxREFoek9MYU9kOTBJemFqY2ItU3UxTjcwZnBfY0Y5dGRpNURzTUJwdEFyb0VXaE5lVVllUlRhV3h5d3NnWURaOVpoY1prSFQxNzZHOG9saXRIWA",
+      "kind": "news",
+      "title": "Royal Pavilion plans a Regency weekend in 2027",
+      "summary": "Report about a planned 2027 event at the Royal Pavilion.",
+      "newsOriginalTitle": "Brighton’s Royal Pavilion to host grand Regency Weekend in 2027",
+      "sourceName": "The Argus",
+      "sourceId": "google-news-reviewed",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjhEaXZwN08xVXdUbUFDNHBmdVZmLXFyeUtkY0w5RmJON0dURkJLcnVxcFd1SzA2T3l2TmxsblBaeTVXUmxxREFoek9MYU9kOTBJemFqY2ItU3UxTjcwZnBfY0Y5dGRpNURzTUJwdEFyb0VXaE5lVVllUlRhV3h5d3NnWURaOVpoY1prSFQxNzZHOG9saXRIWA?oc=5",
+      "publisherUrl": "https://www.theargus.co.uk",
+      "checkedAt": "2026-12-10T13:58:48.262380+00:00",
+      "publishedAt": "2026-12-10T05:00:00+00:00",
+      "newsDateKind": "feed-date",
+      "newsCollectionMode": "manual-review",
+      "sourceFeedDate": "2026-12-10T05:00:00+00:00",
+      "tags": [
+        "local news",
+        "mapped report"
+      ],
+      "licence": "Manually reviewed factual metadata and original paraphrase. Original publisher retains rights; no article body or image reproduced. Google News is a reader clickthrough, not an automatically polled source.",
+      "attribution": "Original reporting: The Argus. Discovery: Google News RSS, reviewed 10 December 2026. No publisher description, image or article body retained.",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13764,
+          50.822356
+        ]
+      },
+      "locationName": "Royal Pavilion",
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/31836327",
+      "locationNote": "Headline explicitly names the Royal Pavilion. Representative venue/site point, not an incident boundary. Historic England; contains OS data © Crown copyright and database right 2026.",
+      "newsPlaceId": "royal-pavilion",
+      "newsLocationVerified": true,
+      "newsLocationEvidence": "Headline explicitly names the Royal Pavilion."
+    },
+    {
+      "id": "reviewed-news:https://www.brightonandhovenews.org/2026/12/09/charity-concert-in-aid-of-brighton-food-bank/",
+      "kind": "news",
+      "title": "Green Door Store announces Food Bank benefit concert",
+      "summary": "Announcement for a 19 December Brighton Food Bank concert.",
+      "sourceName": "Brighton & Hove News",
+      "sourceId": "brighton-hove-news",
+      "sourceUrl": "https://www.brightonandhovenews.org/2026/12/09/charity-concert-in-aid-of-brighton-food-bank/",
+      "checkedAt": "2026-12-10T12:56:24.383892+00:00",
+      "publishedAt": "2026-12-09T22:13:50+00:00",
+      "newsDateKind": "published",
+      "newsCollectionMode": "manual-review",
+      "locationName": "Green Door Store · Brighton station arches",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.139421,
+          50.829271
+        ]
+      },
+      "locationNote": "Source report explicitly identifies the Green Door Store as the concert venue. Representative venue/site point, not an incident boundary. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "local news",
+        "culture",
+        "community"
+      ],
+      "licence": "Manually reviewed factual metadata and original paraphrase only; no open licence claimed for publisher text or images.",
+      "attribution": "Original publisher linked. No article body or image reproduced.",
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/479285",
+      "newsPlaceId": "green-door-store",
+      "newsLocationVerified": true,
+      "newsLocationEvidence": "Source report explicitly identifies the Green Door Store as the concert venue."
+    }
+  ],
+  "sources": [
+    {
+      "id": "gdelt-local-news",
+      "title": "GDELT Project news metadata index",
+      "url": "https://www.gdeltproject.org/",
+      "status": "delayed",
+      "checkedAt": null,
+      "lastAttemptAt": "2026-12-10T12:56:24.383892+00:00",
+      "itemCount": 0,
+      "note": "Research checks returned timeout and rate limiting. A bounded cached refresh is connected; no current index success is claimed."
+    },
+    {
+      "id": "brighton-hove-news",
+      "title": "Brighton & Hove News",
+      "url": "https://www.brightonandhovenews.org/",
+      "status": "manual",
+      "checkedAt": "2026-12-10T12:56:24.383892+00:00",
+      "itemCount": 6,
+      "note": "Manually reviewed publication metadata and original factual paraphrases. No automatic publisher scraping and no article text/images."
+    },
+    {
+      "id": "the-argus",
+      "title": "The Argus",
+      "url": "https://www.theargus.co.uk/news/local/brighton_hove/",
+      "status": "manual",
+      "checkedAt": "2026-12-10T12:56:24.383892+00:00",
+      "itemCount": 4,
+      "note": "Manually reviewed publication metadata and original factual paraphrases. No automatic publisher scraping and no article text/images."
+    },
+    {
+      "id": "bbc-sussex",
+      "title": "BBC Sussex",
+      "url": "https://www.bbc.co.uk/news/england/sussex",
+      "status": "manual",
+      "checkedAt": "2026-12-10T12:56:24.383892+00:00",
+      "itemCount": 3,
+      "note": "Manually reviewed publication metadata and original factual paraphrases. No automatic publisher scraping and no article text/images."
+    },
+    {
+      "id": "google-news-reviewed",
+      "title": "Google News · reviewed discovery",
+      "url": "https://news.google.com/search?q=Brighton%20Hove&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "status": "restricted",
+      "checkedAt": "2026-12-10T13:58:48.262380+00:00",
+      "itemCount": 4,
+      "note": "One-time factual metadata review succeeded (100 feed items). Runtime RSS polling disabled: Google robots.txt disallows /rss and its terms require compliance with machine-readable access instructions. Feed dates remain explicitly attributed."
+    }
+  ],
+  "outlets": [
+    {
+      "id": "brighton-hove-news",
+      "title": "Brighton & Hove News",
+      "url": "https://www.brightonandhovenews.org/",
+      "scope": "Local reporting, council, community and culture",
+      "automatic": false,
+      "termsUrl": "https://www.brightonandhovenews.org/terms-conditions/"
+    },
+    {
+      "id": "the-argus",
+      "title": "The Argus",
+      "url": "https://www.theargus.co.uk/news/local/brighton_hove/",
+      "scope": "Brighton & Hove and wider Sussex reporting",
+      "automatic": false,
+      "termsUrl": "https://www.theargus.co.uk/terms/"
+    },
+    {
+      "id": "bbc-sussex",
+      "title": "BBC Sussex",
+      "url": "https://www.bbc.co.uk/news/england/sussex",
+      "scope": "Regional reporting",
+      "automatic": false
+    },
+    {
+      "id": "council-news",
+      "title": "Brighton & Hove City Council",
+      "url": "https://www.brighton-hove.gov.uk/news",
+      "scope": "Council announcements and services",
+      "automatic": false
+    },
+    {
+      "id": "brighton-journal",
+      "title": "Brighton Journal",
+      "url": "https://brightonjournal.co.uk/",
+      "scope": "Local culture and community",
+      "automatic": false
+    },
+    {
+      "id": "brighton-university",
+      "title": "University of Brighton",
+      "url": "https://www.brighton.ac.uk/news/index.aspx",
+      "scope": "Research, university and city partnerships",
+      "automatic": false
+    },
+    {
+      "id": "sussex-university",
+      "title": "University of Sussex",
+      "url": "https://www.sussex.ac.uk/news/",
+      "scope": "Research, university and city partnerships",
+      "automatic": false
+    },
+    {
+      "id": "sussexworld",
+      "title": "SussexWorld",
+      "url": "https://www.sussexexpress.co.uk/",
+      "scope": "Local Sussex reporting",
+      "automatic": false
+    },
+    {
+      "id": "brighton-source",
+      "title": "Brighton Source",
+      "url": "https://brightonsource.co.uk/",
+      "scope": "Local arts and culture",
+      "automatic": false
+    },
+    {
+      "id": "google-news",
+      "title": "Google News",
+      "url": "https://news.google.com/search?q=Brighton%20Hove&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "scope": "Reader search link; automatic RSS collection disabled",
+      "automatic": false,
+      "termsUrl": "https://policies.google.com/terms"
+    }
+  ],
+  "errors": [],
+  "mode": "snapshot",
+  "coverage": [
+    "Map news contains only specifically identified venues/sites with separate location provenance. Broad Brighton/Hove policies and stories without a verified subject location are excluded.",
+    "Google News RSS metadata was reviewed once on 10 December 2026. Its robots instructions disallow automated RSS access, so the runtime does not poll Google News.",
+    "Google feed dates are labelled Feed date; they are not independently verified publisher publication timestamps.",
+    "GDELT supplies permitted cached metadata discovery; only unambiguous named places in the reviewed gazetteer are mapped."
+  ]
+}

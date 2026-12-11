@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-10T09:02:13.157765+00:00",
+  "references": [
+    {
+      "name": "Helsinki Lens / Fintraffic",
+      "url": "https://www.digitraffic.fi/sovellukset/helsinki-lens.html",
+      "applied": "Contextual map layers and explicit freshness; no copied assets."
+    },
+    {
+      "name": "Holt Town digital-twin concept / MVRDV",
+      "url": "https://www.mvrdv.com/projects/1101/holt-town",
+      "applied": "Water/park contrast and map-first visual hierarchy, adapted to the existing 2D map; no copied artwork."
+    },
+    {
+      "name": "OneMap / Singapore Land Authority",
+      "url": "https://geospatial.sla.gov.sg/geospatial-for-you/onemap/",
+      "applied": "A small set of understandable location and transport tasks."
+    }
+  ],
+  "changes": [
+    "One horizontal category rail on every screen size",
+    "Coastal map palette and navy interface",
+    "Condensed summaries with direct source/event actions",
+    "Today omits explicitly ended activities unless requested; unknown ends stay visible",
+    "Optional illustrative scheduled-route flow and selected-point pulse",
+    "650ms display transitions between received vehicle reports; no predicted positions"
+  ],
+  "motionLimits": {
+    "minimumMovementMetres": 8,
+    "maximumMovementMetres": 300,
+    "maximumReportIntervalSeconds": 120,
+    "respectsReducedMotion": true,
+    "pausable": true,
+    "trafficSpeedMeasured": false,
+    "diversionPathInferred": false
+  },
+  "verification": {
+    "unitTestsPassed": 80,
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "rootHttpStatus": 200,
+    "browserVisualQA": "Unavailable: browser access host offline"
+  },
+  "publication": "Updated local project and downloadable preview; no public deployment."
+}

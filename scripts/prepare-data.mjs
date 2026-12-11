@@ -1,0 +1,10 @@
+import fs from "node:fs";
+import path from "node:path";
+import { buildPayload } from "../lib/grants.ts";
+const base = path.resolve(process.cwd(), "../research");
+const source = JSON.parse(fs.readFileSync(path.join(base,"grants-raw.json"),"utf8"));
+const payload = buildPayload(source.grants, source.audit.retrievedAt, source.audit.historicalRowsReturned);
+fs.mkdirSync("data", { recursive:true });
+fs.writeFileSync("data/grants.json", JSON.stringify(payload));
+fs.copyFileSync(path.join(base,"opportunities.json"),"data/opportunities.json");
+console.log(JSON.stringify({ records:payload.grants.length, recipients:payload.audit.recipients, publishers:payload.audit.publishers, duplicatesRemoved:payload.audit.duplicateIdsRemoved, fileBytes:fs.statSync("data/grants.json").size }));

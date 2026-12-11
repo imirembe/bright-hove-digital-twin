@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-10T17:08:55.403689+00:00",
+  "mobileBreakpointPx": 760,
+  "defaultState": "compact bottom preview",
+  "expandedState": "bounded scrollable sheet, at most 52dvh",
+  "newFilters": 0,
+  "desktop": "full existing side details",
+  "controls": [
+    "expand/collapse chevron",
+    "vertical grip/header swipe",
+    "save",
+    "close",
+    "Escape to collapse then close"
+  ],
+  "camera": "actual occupied inset; pan obscured selections without changing zoom; wait for active camera movement",
+  "validation": {
+    "testsPassed": 134,
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "localRootHttp": 200,
+    "legendCategories": 13,
+    "browser": "Browser access host unavailable; touch and GPU interaction unverified."
+  }
+}

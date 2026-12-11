@@ -1,0 +1,85 @@
+{
+  "checkedDate": "2026-12-09",
+  "scope": "Brighton & Hove real bus positions and traffic/roadworks feed feasibility",
+  "sources": [
+    {
+      "id": "bods-public-bulk",
+      "status": "verified-keyless-reusable",
+      "endpoint": "https://data.bus-data.dft.gov.uk/avl/download/bulk_archive",
+      "format": "ZIP containing siri.xml (SIRI-VM XML)",
+      "auth": "No key or account required for this published bulk download. The filtered BODS API is different and requires a free account/key.",
+      "bytesCompressedSample": 2501668,
+      "bytesXmlSample": 31663374,
+      "responseTimestampFirst": "2026-12-09T18:47:34.454+00:00",
+      "responseTimestampSecond": "2026-12-09T18:50:14.465+00:00",
+      "freshLocalBusCountSecond": 239,
+      "actualChangedBrightonHoveVehiclesBetweenSamples": 217,
+      "licence": "Open Government Licence v3.0",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: DfT Bus Open Data Service.",
+      "evidence": [
+        "https://www.gov.uk/guidance/find-and-use-bus-open-data",
+        "https://www.gov.uk/government/publications/bus-open-data-implementation-guide/bus-open-data-implementation-guide",
+        "https://github.com/damonchandio/uk-bus-skill/blob/main/scripts/bods_live.py"
+      ],
+      "pollingRecommendation": "Central server fetch at most once per 60 seconds, shared cache across all website visitors. BODS zip includes every bus in England: do not make each browser download it. Feed contains some very old vehicle records even when feed ResponseTimestamp is current.",
+      "freshnessPolicy": "Filter actual RecordedAtTime against wall clock: reject observations older than five minutes, more than two minutes in the future, and expired ValidUntilTime. Retain operatorRef+vehicleRef identity between refreshes; update to actual reported coordinates only. Remove stale positions. Never invent continuous movement.",
+      "coverage": "BBox [-0.3,50.79,0.1,50.93] includes Brighton & Hove and nearby approaches. Parent route applies exact city boundary filtering.",
+      "implementation": "brighton-funding/lib/buses.ts; bounded ZIP central-directory lookup and incremental DecompressionStream deflate-raw + VehicleActivity extraction, 16KB compressed input chunks. Size limits 16MB ZIP, 80MB XML, 128KB single record. No dependencies.",
+      "artifacts": ["bods-bulk-live.zip", "bods-bulk-latest.zip", "bods-brighton-sample.xml", "bods-brighton-latest.json", "verified-position-changes.json"]
+    },
+    {
+      "id": "bods-filtered-api",
+      "status": "free-account-key-required-not-configured",
+      "endpointTemplate": "https://data.bus-data.dft.gov.uk/api/v1/datafeed/?boundingBox=-0.3,50.79,0.1,50.93&api_key=YOUR_PRIVATE_KEY",
+      "bboxOrder": "minimumLongitude,minimumLatitude,maximumLongitude,maximumLatitude",
+      "format": "SIRI-VM XML, including VehicleActivity/RecordedAtTime and MonitoredVehicleJourney/VehicleLocation/{Longitude,Latitude}, VehicleRef, OperatorRef, PublishedLineName, LineRef, Bearing where supplied",
+      "optionalQueryParameters": ["operatorRef", "lineRef", "vehicleRef", "producerRef", "originRef", "destinationRef"],
+      "evidence": [
+        "https://github.com/department-for-transport-BODS/bods-data-extractor/blob/main/README.md",
+        "https://www.gov.uk/government/publications/bus-open-data-implementation-guide/bus-open-data-implementation-guide",
+        "https://www.gov.uk/government/publications/technical-guidance-publishing-location-data-using-the-bus-open-data-service-siri-vm/technical-guidance-siri-vm"
+      ],
+      "notes": "No account created, no third-party keys used. Feed endpoint template documented but not live-tested with a key. Bulk endpoint makes key unnecessary for current implementation. Private key belongs only on server if later configured. BODS also offers GTFS-RT protobuf; do not assume SIRI endpoint returns JSON. Website serves its own normalized GeoJSON."
+    },
+    {
+      "id": "passenger-public-vehicle-map",
+      "status": "excluded-operator-terms-prohibit-scraping",
+      "page": "https://www.buses.co.uk/services/BH/25",
+      "endpointObservedInPublicHtml": "https://www.buses.co.uk/_ajax/lines/vehicles?lines%5B0%5D=BH:N25&lines%5B1%5D=BH:25",
+      "format": "GeoJSON with route, bus ID, position and bearing; no observation timestamp in inspected response",
+      "notes": "Technically returned a keyless response, but buses.co.uk terms prohibit scraping. No polling or production integration. Published Passenger open-data catalogue licences network/stops/mobile-product downloads only; it does not identify this AJAX location data as a reusable open feed. Stopped operator extraction after finding terms. BODS is the proper alternative.",
+      "termsEvidence": "../broader-news/buses-terms-raw.txt",
+      "openDataCatalogue": "https://data.discoverpassenger.com/operator/brightonhove"
+    },
+    {
+      "id": "national-highways-live",
+      "status": "free-subscription-key-required-not-configured",
+      "coverage": "Strategic Road Network only (A27/A23 approaches); does not cover every local Brighton road.",
+      "registration": "https://developer.data.nationalhighways.co.uk/",
+      "data": "Road and lane closures v2 covers planned and unplanned closures; separate free data services include variable message signs and speed managed areas.",
+      "rateLimit": "10 API calls per subscription key per minute, shared across services",
+      "evidence": ["https://developer.data.nationalhighways.co.uk/faq", "https://nationalhighways.co.uk/our-contribution/innovation-and-technology/digital-lab/data-lab/"],
+      "notes": "No account created and no feed claimed verified. Historical mobile RSS endpoint https://m.highwaysengland.co.uk/feeds/rss/AllEvents.xml failed HTTPS certificate validation; HTTP returned 404. No functional current keyless official England traffic RSS feed verified, so none integrated. No TLS verification bypass used."
+    },
+    {
+      "id": "webtris",
+      "status": "verified-keyless-historical-context-only",
+      "endpoint": "https://webtris.nationalhighways.co.uk/api/v1.0/sites",
+      "recentQuery": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=6733&start_date=08122026&end_date=09122026&page=1&page_size=1000",
+      "recentQueryResult": "HTTP 204, no recent data for inspected A27 detector",
+      "format": "JSON",
+      "localSites": 47,
+      "localActiveStatusSites": 38,
+      "evidence": "https://webtris.nationalhighways.co.uk/api/swagger/ui/index",
+      "notes": "Official API docs explicitly allow use in applications/websites without registration or keys. Detector Active status is not evidence of a current traffic observation. These sites must not be presented as live congestion, flow or road closures. Not integrated into today's map.",
+      "artifacts": ["webtris-sites-raw.json", "webtris-local-sites.geojson", "webtris-a27-recent-headers.txt"]
+    },
+    {
+      "id": "street-manager",
+      "status": "free-registration-push-endpoint-required",
+      "data": "Current local highway authority roadworks and utility streetworks, including geometry, traffic management, work status and proposed/actual dates.",
+      "evidence": ["https://www.gov.uk/guidance/find-and-use-roadworks-data", "https://department-for-transport-streetmanager.github.io/street-manager-docs/"],
+      "notes": "Official live feed requires registration with organisation/contact details and receiving API endpoint. Public historical archive is not a current closure feed. No account registered, no current feed snapshot available. Public ArcGIS search hit Road_Closures_Public belonged to Dumfries & Galloway rather than Brighton, and was excluded."
+    }
+  ]
+}

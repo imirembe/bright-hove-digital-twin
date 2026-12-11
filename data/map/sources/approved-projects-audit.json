@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2026-12-10T13:56:22.626339Z",
+  "recordCount": 3,
+  "selectionRules": [
+    "An actual planning approval decision is required; officer recommendations and consultation alone are excluded.",
+    "A separate dated pre-construction/procurement/paused update is required.",
+    "Source site coordinates are reused without arbitrary map offsets.",
+    "Dates of approval, status reporting and actual construction remain separate.",
+    "No monetary total from these records is added to council spending or approved capital totals."
+  ],
+  "records": [
+    {
+      "id": "approved-project:oakley-house",
+      "approval": "https://democracy.brighton-hove.gov.uk/mgAi.aspx?ID=108532",
+      "statusAsOf": "2026-11-18",
+      "delivery": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=NOV679060&catID=",
+      "location": "https://www.planning.data.gov.uk/entity/1701939",
+      "limitations": [
+        "Status reflects a dated procurement notice, not a live site inspection.",
+        "The procurement description still says 23 flats / six storeys, while the October approved amended scheme says 20 flats / five storeys. No conflicting dwelling count or budget is promoted in the map card.",
+        "No actual expenditure, completion date or secured total funding is established by this record."
+      ]
+    },
+    {
+      "id": "approved-project:withdean-community-pool",
+      "approval": "https://democracy.brighton-hove.gov.uk/mgAi.aspx?ID=106143",
+      "statusAsOf": "2026-12-10",
+      "delivery": "https://democracy.brighton-hove.gov.uk/documents/s218879/Withdean%20Swimming%20Pool.html?CT=2",
+      "location": "https://www.openstreetmap.org/way/19785241",
+      "limitations": [
+        "Planning approval is verified, but today’s revised Cabinet decision and programme still require verification. Do not describe the budget decision as still pending without rechecking.",
+        "The previous spring 2027 completion target is not promoted as a current opening promise.",
+        "Status reflects the pre-construction council report, not a live site inspection."
+      ]
+    },
+    {
+      "id": "approved-project:brighton-gasworks",
+      "approval": "https://www.gov.uk/government/publications/recovered-appeal-brighton-gasworks-land-bounded-by-roedean-road-b2066-marina-way-and-boundary-road-brighton-and-hove-ref-3353409-22-septembe",
+      "statusAsOf": "2026-10-02",
+      "delivery": "https://chriswardmp.co.uk/brighton-gasworks-development-paused-as-chris-ward-mp-seeks-answers-for-residents/",
+      "location": "https://www.planning.data.gov.uk/entity/1701945",
+      "limitations": [
+        "A private development with planning permission; not a verified council-funded capital scheme.",
+        "Reported paused as of 2 October 2026, not a live determination of current site activity.",
+        "Planning permission does not establish delivery certainty or affordable housing funding."
+      ]
+    }
+  ],
+  "checks": {
+    "councilOakleyDecision": "Primary council agenda-item minutes accessed successfully via web; actual unanimous grant verified.",
+    "oakleyProcurement": "Welsh Government Sell2Wales republication of Brighton & Hove council tender accessed. Canonical Find a Tender URL https://www.find-tender.service.gov.uk/Notice/108882-2026 returned 403 in curl and was unavailable to web tool. Date differences across mirrors (17 vs 18 November) are retained as source-specific dates.",
+    "withdean": "Primary planning decision and current Cabinet report accessed. Official issue history still For Determination at check. Google/BBC headline dated today 13:34 reports go-ahead; source article and revised official decision were not verified, so the record says awaiting construction rather than awaiting a decision.",
+    "gasworks": "Government approval page and full ministerial PDF accessed: paragraphs 3–4 explicitly grant permission. MP’s direct publication of developer update accessed separately.",
+    "geometry": "Exact native source points from existing audited map/snapshot.json, latest source dates retained."
+  },
+  "excludedExamples": [
+    {
+      "site": "Moulsecoomb Hub and Housing",
+      "reason": "Latest 2026/27 mid-year council report states construction has started; not an approved-not-started example.",
+      "url": "https://democracy.brighton-hove.gov.uk/documents/s218875/202627%20Mid-year%20Council%20Plan%20progress%20update.html?CT=2"
+    },
+    {
+      "site": "Broadfields Road",
+      "reason": "Consultation and planning application forecast; planning permission not yet established."
+    },
+    {
+      "site": "King Alfred regeneration",
+      "reason": "Enabling works / demolition already underway; not presented as an entirely unstarted development."
+    },
+    {
+      "site": "Theobald House works",
+      "reason": "Budget forecast and future regulator/planning approvals alone do not establish an approved construction scheme."
+    }
+  ],
+  "licensing": "Original short factual metadata and source links; no article bodies/images copied. Planning Data source points OGL v3.0; OpenStreetMap representative point ODbL-1.0, attribution retained."
+}

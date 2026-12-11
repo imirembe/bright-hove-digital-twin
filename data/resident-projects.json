@@ -1,0 +1,273 @@
+{
+  "checkedAt": "2026-12-09",
+  "scope": "Three selected project or phase records for a resident-facing design. This is not the complete council capital programme. Dates reflect the linked evidence; unknown values remain null.",
+  "dateRules": "A YYYY-MM date has month precision. A YYYY date with a season label must retain that label. A reported-open-by date is not an exact opening or certified completion date. Reported milestones describe what a dated source says, not necessarily the date an event occurred.",
+  "projects": [
+    {
+      "id": "royal-pavilion-gardens",
+      "name": "Royal Pavilion Gardens restoration",
+      "serviceId": "city-services",
+      "serviceCategory": "Parks, culture and heritage",
+      "location": "Royal Pavilion Gardens, Brighton",
+      "description": "Restore the historic garden, improve access and public facilities, and support community use.",
+      "purpose": "The council says the work will conserve a significant heritage space, improve accessibility and strengthen community use.",
+      "purposeSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s217554/Royal%20Pavilion%20Gardens%20A%20Garden%20Fit%20for%20A%20King%20restoration%20project.html?CT=2",
+      "budgetTotal": 8038000,
+      "budgetKind": "approved project budget",
+      "budgetSourceUrl": "https://democracy.brighton-hove.gov.uk/ieDecisionDetails.aspx?AIId=108230",
+      "councilContribution": 750000,
+      "councilContributionSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s217554/Royal%20Pavilion%20Gardens%20A%20Garden%20Fit%20for%20A%20King%20restoration%20project.html?CT=2",
+      "actualSpent": null,
+      "financialNote": "The total project budget and the council's contribution are different measures. The October report sought no further direct council funding; grants and external contributions fund the balance, with some funding still conditional at that report date. No actual payment total is established here.",
+      "approvedBy": "Cabinet",
+      "approvalDate": "2026-10-15",
+      "approvalSourceUrl": "https://democracy.brighton-hove.gov.uk/ieDecisionDetails.aspx?AIId=108230",
+      "plannedStart": "2026-11-09",
+      "plannedStartPrecision": "day",
+      "plannedStartSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s217554/Royal%20Pavilion%20Gardens%20A%20Garden%20Fit%20for%20A%20King%20restoration%20project.html?CT=2",
+      "actualStart": null,
+      "originalCompletion": null,
+      "originalCompletionLabel": null,
+      "latestCompletion": "2027-11",
+      "latestCompletionLabel": "November 2027",
+      "latestCompletionPrecision": "month",
+      "latestCompletionSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s217554/Royal%20Pavilion%20Gardens%20A%20Garden%20Fit%20for%20A%20King%20restoration%20project.html?CT=2",
+      "actualCompletion": null,
+      "publicOpening": null,
+      "openBy": null,
+      "status": "underway",
+      "statusLabel": "Works reported underway",
+      "statusAsOf": "2026-11-12",
+      "statusEvidence": "The chair welcomed commencement of the restoration works in the 12 November Cabinet minutes. The exact actual start date was not confirmed by that wording.",
+      "statusSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s218964/Minutes%2012%20November%202026.html?CT=2",
+      "completionDateChanges": [],
+      "milestones": [
+        {
+          "label": "Revised project budget approved",
+          "date": "2026-10-15",
+          "dateType": "actual",
+          "sourceUrl": "https://democracy.brighton-hove.gov.uk/ieDecisionDetails.aspx?AIId=108230",
+          "note": "Cabinet approval, distinct from physical delivery."
+        },
+        {
+          "label": "Main contract execution",
+          "date": "2026-10-22",
+          "dateType": "planned",
+          "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s217554/Royal%20Pavilion%20Gardens%20A%20Garden%20Fit%20for%20A%20King%20restoration%20project.html?CT=2",
+          "note": "A programme date in the October report; actual signing is not confirmed here."
+        },
+        {
+          "label": "Construction start",
+          "date": "2026-11-09",
+          "dateType": "planned",
+          "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s217554/Royal%20Pavilion%20Gardens%20A%20Garden%20Fit%20for%20A%20King%20restoration%20project.html?CT=2",
+          "note": "Planned start, not an independently confirmed actual date."
+        },
+        {
+          "label": "Works reported underway",
+          "date": "2026-11-12",
+          "dateType": "reported",
+          "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s218964/Minutes%2012%20November%202026.html?CT=2",
+          "note": "Reporting date; does not establish the exact date work began."
+        },
+        {
+          "label": "Estimated completion",
+          "date": "2027-11",
+          "dateType": "planned",
+          "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s217554/Royal%20Pavilion%20Gardens%20A%20Garden%20Fit%20for%20A%20King%20restoration%20project.html?CT=2",
+          "note": "Month-level forecast in the October 2026 report; not a guaranteed opening date."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Restoration project report",
+          "url": "https://democracy.brighton-hove.gov.uk/documents/s217554/Royal%20Pavilion%20Gardens%20A%20Garden%20Fit%20for%20A%20King%20restoration%20project.html?CT=2",
+          "date": "2026-10-15",
+          "note": "Sections 1, 3.19 and 6 distinguish purpose, delivery programme and council contribution."
+        },
+        {
+          "title": "Cabinet approval decision",
+          "url": "https://democracy.brighton-hove.gov.uk/ieDecisionDetails.aspx?AIId=108230",
+          "date": "2026-10-15",
+          "note": "Approves the revised £8.038m budget."
+        },
+        {
+          "title": "Cabinet minutes",
+          "url": "https://democracy.brighton-hove.gov.uk/documents/s218964/Minutes%2012%20November%202026.html?CT=2",
+          "date": "2026-11-12",
+          "note": "Section 82.6 reports commencement; no exact actual start date."
+        }
+      ],
+      "limitations": [
+        "Original promised completion was not established from the linked evidence.",
+        "Actual expenditure, actual completion and measured delivered outcomes are not verified.",
+        "Status reflects the dated report, not a live site inspection.",
+        "Some external funding was conditional in the October report; do not label all project funding as council expenditure."
+      ]
+    },
+    {
+      "id": "madeira-terrace-phase-one",
+      "name": "Madeira Terrace restoration · Phase 1",
+      "serviceId": "city-services",
+      "serviceCategory": "Seafront, access and heritage",
+      "location": "Madeira Terrace, eastern seafront",
+      "description": "Restore a section of the listed terrace and provide new public space and an accessible lift.",
+      "purpose": "The council aims to bring the terrace back into public use, improve step-free access and test a restoration approach for later phases.",
+      "purposeSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s201730/Madeira%20Terrace%20Procurement%20Update.html?CT=2",
+      "budgetTotal": null,
+      "budgetKind": null,
+      "budgetSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s201730/Madeira%20Terrace%20Procurement%20Update.html?CT=2",
+      "councilContribution": null,
+      "councilContributionSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s201730/Madeira%20Terrace%20Procurement%20Update.html?CT=2",
+      "actualSpent": null,
+      "additionalBudgetApproved": 3000000,
+      "additionalBudgetApprovalDate": "2024-08-12",
+      "financialNote": "The verified August 2024 decision added £3m to the capital programme. This is an additional allocation, not the project's full budget or money already spent; a reliable current total contribution has not been established here.",
+      "approvedBy": "Cabinet",
+      "approvalDate": "2024-08-12",
+      "approvalSourceUrl": "https://democracy.brighton-hove.gov.uk/ieDecisionDetails.aspx?ID=7273",
+      "plannedStart": null,
+      "actualStart": null,
+      "originalCompletion": "2026",
+      "originalCompletionLabel": "Summer 2026",
+      "originalCompletionPrecision": "season",
+      "originalCompletionSourceUrl": "https://design.brighton-hove.gov.uk/news/2024/plans-madeira-terrace-progress-update-events-announced",
+      "latestCompletion": null,
+      "latestCompletionLabel": null,
+      "latestCompletionPrecision": null,
+      "latestCompletionSourceUrl": null,
+      "actualCompletion": null,
+      "publicOpening": null,
+      "openBy": null,
+      "status": "unknown",
+      "statusLabel": "Latest finish not verified",
+      "statusAsOf": "2024-12-20",
+      "statusEvidence": "A council update dated20 December 2024 reported that the first phase was underway and targeted summer 2026. A current replacement forecast was not verified from an accessible primary source. Passing the old target alone must not set an automatic 'delayed' status.",
+      "statusSourceUrl": "https://design.brighton-hove.gov.uk/news/2024/plans-madeira-terrace-progress-update-events-announced",
+      "completionDateChanges": [],
+      "milestones": [
+        {
+          "label": "Planning permission granted",
+          "date": "2022",
+          "dateType": "reported",
+          "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s201730/Madeira%20Terrace%20Procurement%20Update.html?CT=2",
+          "note": "The August 2024 report records planning permission in 2022; exact permission date is not asserted."
+        },
+        {
+          "label": "Additional budget approved",
+          "date": "2024-08-12",
+          "dateType": "actual",
+          "sourceUrl": "https://democracy.brighton-hove.gov.uk/ieDecisionDetails.aspx?ID=7273",
+          "note": "Cabinet approved an additional £3m and procurement authority."
+        },
+        {
+          "label": "Works reported underway",
+          "date": "2024-12-20",
+          "dateType": "reported",
+          "sourceUrl": "https://design.brighton-hove.gov.uk/news/2024/plans-madeira-terrace-progress-update-events-announced",
+          "note": "The report says the contractor had started on site; the exact actual start date is not given in this linked source."
+        },
+        {
+          "label": "Original published completion target",
+          "date": "2026",
+          "dateLabel": "Summer 2026",
+          "datePrecision": "season",
+          "dateType": "planned",
+          "sourceUrl": "https://design.brighton-hove.gov.uk/news/2024/plans-madeira-terrace-progress-update-events-announced",
+          "note": "Historical target. Current completion forecast is not verified."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Madeira Terrace procurement report",
+          "url": "https://democracy.brighton-hove.gov.uk/documents/s201730/Madeira%20Terrace%20Procurement%20Update.html?CT=2",
+          "date": "2024-08-12",
+          "note": "Accessible primary HTML; purpose, scope, options and financing are separate."
+        },
+        {
+          "title": "Cabinet decision",
+          "url": "https://democracy.brighton-hove.gov.uk/ieDecisionDetails.aspx?ID=7273",
+          "date": "2024-08-12",
+          "note": "Primary decision available in indexed text; direct retrieval intermittent."
+        },
+        {
+          "title": "Council progress-event announcement",
+          "url": "https://design.brighton-hove.gov.uk/news/2024/plans-madeira-terrace-progress-update-events-announced",
+          "date": "2024-12-20",
+          "note": "Council-owned design subdomain; primary indexed text states underway and summer 2026 target. Direct page retrieval unavailable."
+        }
+      ],
+      "limitations": [
+        "This record is Phase 1, not restoration of all 151 arches.",
+        "A current primary completion forecast and final project budget still need verification.",
+        "Do not infer delay solely because a historical target has passed.",
+        "Secondary reporting describes winter 2026/27 or early 2027, but those forecasts are not promoted to verified primary dates here.",
+        "The construction contract value would not establish actual spend or full project budget."
+      ]
+    },
+    {
+      "id": "hove-beach-park-wheeled-sports",
+      "name": "Hove Beach Park wheeled sports area",
+      "serviceId": "city-services",
+      "serviceCategory": "Parks, sport and leisure",
+      "location": "Western Hove Beach Park, beside Hove Lagoon",
+      "description": "A skate plaza, pump track and roller area designed for different ages and abilities.",
+      "purpose": "The council says the facilities respond to residents' priorities and support accessible sport, leisure, health and wellbeing.",
+      "purposeSourceUrl": "https://design.brighton-hove.gov.uk/news/2024/hove-beach-park-skatepark-pump-track-and-roller-area-open",
+      "budgetTotal": null,
+      "budgetKind": null,
+      "budgetSourceUrl": null,
+      "councilContribution": null,
+      "councilContributionSourceUrl": null,
+      "actualSpent": null,
+      "financialNote": "No verified phase-specific cost is available in this source. Do not assign the whole Hove Beach Park budget to this facility.",
+      "approvedBy": null,
+      "approvalDate": null,
+      "approvalSourceUrl": null,
+      "plannedStart": null,
+      "actualStart": null,
+      "originalCompletion": null,
+      "originalCompletionLabel": null,
+      "latestCompletion": null,
+      "latestCompletionLabel": null,
+      "actualCompletion": null,
+      "publicOpening": null,
+      "openBy": "2024-09-13",
+      "status": "open",
+      "statusLabel": "Reported open to the public",
+      "statusAsOf": "2024-09-13",
+      "statusEvidence": "Council news dated13 September 2024 says the wheeled sports area is now open. This establishes that it was open by that reporting date, not an exact opening date or certified project completion.",
+      "statusSourceUrl": "https://design.brighton-hove.gov.uk/news/2024/hove-beach-park-skatepark-pump-track-and-roller-area-open",
+      "completionDateChanges": [],
+      "milestones": [
+        {
+          "label": "Residents consulted on facilities",
+          "date": "2022",
+          "dateType": "reported",
+          "sourceUrl": "https://design.brighton-hove.gov.uk/news/2024/hove-beach-park-skatepark-pump-track-and-roller-area-open",
+          "note": "The council's September 2024 report refers to consultation in 2022."
+        },
+        {
+          "label": "Facility reported open",
+          "date": "2024-09-13",
+          "dateType": "reported",
+          "sourceUrl": "https://design.brighton-hove.gov.uk/news/2024/hove-beach-park-skatepark-pump-track-and-roller-area-open",
+          "note": "Open by this reporting date. Exact opening and certified completion dates remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Council report: wheeled sports area now open",
+          "url": "https://design.brighton-hove.gov.uk/news/2024/hove-beach-park-skatepark-pump-track-and-roller-area-open",
+          "date": "2024-09-13",
+          "note": "Primary council-owned design subdomain, available as indexed text. It explicitly separates this facility from later phases of the wider park."
+        }
+      ],
+      "limitations": [
+        "This is a completed/open facility phase, not a claim that every element of Hove Beach Park was completed on that date.",
+        "Actual opening date, certified completion, phase cost and measured outcomes were not established.",
+        "Open status is source-dated; current daily operating availability is not monitored."
+      ]
+    }
+  ]
+}

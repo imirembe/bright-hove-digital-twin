@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-12-10",
+  "scope": "Brighton & Hove coworking venues. Published offers and access information, not a claim that desks are available or a venue is open at this instant.",
+  "method": "Official venue pages checked for address, published day-pass offer and visitor hours. Named OSM venues/buildings geocoded through Nominatim; same-premises FSA coordinates used for WERKS. No street/postcode centroids or invented pin offsets.",
+  "locationLicences": [
+    {
+      "publisher": "OpenStreetMap contributors",
+      "licence": "Open Database Licence 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "geocoder": "https://nominatim.openstreetmap.org/"
+    },
+    {
+      "publisher": "Food Standards Agency",
+      "licence": "Open Government Licence v3.0",
+      "url": "https://www.food.gov.uk/about-us/open-data"
+    }
+  ],
+  "fieldPolicy": {
+    "dayPassLabel": "Only explicitly published current official price; VAT wording preserved. Null if absent, conflicting or members-only.",
+    "openingHours": "Official visitor/day-pass hours only, with relevant scope in label. Null when not confirmed. These are not holiday-aware opening-status calculations.",
+    "bookingUrl": "Official venue booking, day-pass, tour or contact page; no availability inferred.",
+    "geometry": "Point from a named venue/building or a regulator’s point at the exact premises. Building/shared-premises precision stated in locationNote.",
+    "amenities": "Short factual labels verified on official pages; no claims of independently assessed accessibility."
+  },
+  "records": [
+    {
+      "id": "coworking-platf9rm-brighton",
+      "officialSources": [
+        "https://platf9rm.com/contact/",
+        "https://platf9rm.com/day-passes/"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/node/6514796979",
+      "locationNote": "Named coworking venue at the official street address.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coworking-platf9rm-hove",
+      "officialSources": [
+        "https://platf9rm.com/contact/",
+        "https://platf9rm.com/day-passes/"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/relation/15746991",
+      "locationNote": "Hove Town Hall building location; use the venue’s Church Road entrance.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coworking-projects-nile-house",
+      "officialSources": [
+        "https://www.workatprojects.co.uk/nile-house",
+        "https://www.workatprojects.co.uk/day-pass"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/way/242184820",
+      "locationNote": "Named Nile House building, matching the official venue address.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coworking-wrap",
+      "officialSources": [
+        "https://wrap.space/day-passes"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/node/14368808246",
+      "locationNote": "Named coworking venue at the official street address.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coworking-plus-x-brighton",
+      "officialSources": [
+        "https://www.plusxinnovation.com/locations/brighton"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/way/1047305524",
+      "locationNote": "Named Plus X Innovation Hub building.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coworking-the-skiff",
+      "officialSources": [
+        "https://theskiff.org/contact"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/node/1906842890",
+      "locationNote": "Named coworking point at 30 Cheapside. Official address postcode used in preference to the older OSM postcode.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coworking-werks-central",
+      "officialSources": [
+        "https://www.werksgroup.org.uk/coworking/"
+      ],
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1392478",
+      "locationNote": "FSA point for Cafe Werks at the same 15–17 Middle Street premises.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coworking-werks-old-steine",
+      "officialSources": [
+        "https://www.werksgroup.org.uk/coworking/"
+      ],
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1204572",
+      "locationNote": "FSA point for Cafe Werks Ltd at the same 21–22 Old Steine premises.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coworking-foundry-hove",
+      "officialSources": [
+        "https://www.foundryuk.com/locations/hove",
+        "https://www.foundryuk.com/day-pass"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/way/1174851867",
+      "locationNote": "Hove Gardens building location. Official address and council licensing report identify FOUNDRY at 3 Ellen Street in this development.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coworking-queer-edge-brighton",
+      "officialSources": [
+        "https://www.queeredgebrighton.co.uk/about",
+        "https://www.queeredgebrighton.co.uk/"
+      ],
+      "locationSourceUrl": "https://www.openstreetmap.org/node/1906842890",
+      "locationNote": "Shared 30 Cheapside premises location from the named Skiff OSM point; this is not a separately surveyed entrance. Keep co-located venues together rather than inventing separate coordinates.",
+      "checkedAt": "2026-12-10"
+    }
+  ],
+  "verificationNotes": [
+    {
+      "ids": [
+        "coworking-platf9rm-brighton",
+        "coworking-platf9rm-hove"
+      ],
+      "note": "Current official day-passes page says £30 + VAT single pass, Mon–Fri 09:00–17:00; older search cache with £25 was not used. Address source https://platf9rm.com/contact/."
+    },
+    {
+      "ids": [
+        "coworking-projects-nile-house"
+      ],
+      "note": "Official Projects day-pass page offers half/full days for Nile House but no public price was confirmed. Ship Street is described as serviced offices and is excluded. Source https://www.workatprojects.co.uk/day-pass."
+    },
+    {
+      "ids": [
+        "coworking-werks-central",
+        "coworking-werks-old-steine"
+      ],
+      "note": "Official coworking page distinguishes Middle Street drop-in/members from Old Steine members-only. General £20/£10 day prices are not applied to the members-only venue. Exact premises addresses and points confirmed by FSA establishment API records 1392478 and 1204572."
+    },
+    {
+      "ids": [
+        "coworking-foundry-hove"
+      ],
+      "note": "Address 3 Ellen Street verified on official venue page and council licensing report. Open location is Hove Gardens building, not the unrelated Foundry pub in Brighton. Council source https://democracy.brighton-hove.gov.uk/documents/g12154/Public%2Breports%2Bpack%2B29th-Sep-2025%2B10.00%2BLicensing%2BPanel%2BLicensing%2BAct%2B2003%2BFunctions.pdf?T=10. Official day-pass page states £35 and 08:30–17:30 without specifying eligible weekdays in the retrieved text, so weekdays were not inferred."
+    },
+    {
+      "ids": [
+        "coworking-the-skiff",
+        "coworking-queer-edge-brighton"
+      ],
+      "note": "Both official sites state 30 Cheapside. Pins are co-located at the shared premises, not artificially offset. Skiff uses Blackman Street entrance and explicitly reports no step-free access; Queer Edge asks visitors to contact it about access. Do not transfer one venue’s access claim to the other."
+    },
+    {
+      "ids": [
+        "coworking-queer-edge-brighton"
+      ],
+      "note": "Current homepage and cached pricing disagreed (£10 versus £20/day); dayPassLabel deliberately remains null. Official About page verifies hours, address, tour/trial and facilities."
+    },
+    {
+      "ids": [
+        "coworking-plus-x-brighton"
+      ],
+      "note": "No official public day-pass price or drop-in opening hours confirmed. Third-party £25 listing was not adopted."
+    }
+  ],
+  "notMapped": [
+    {
+      "title": "Freedom Works Brighton, Barts House",
+      "sourceUrl": "https://www.freedomworks.space/locations/brighton-barts-house/",
+      "reason": "Official coworking and from £22.50 + VAT day offer verified, but no adequately verified open venue/building coordinate obtained within this pass. Excluded rather than assigning a street/postcode centroid."
+    }
+  ],
+  "importLimitations": [
+    "Point locations represent venue/building premises, not wheelchair-accessible entrance routing.",
+    "Manual facts require periodic rechecking; no live availability or open-now claim is made.",
+    "No copyrighted photos, venue logos or long directory descriptions are copied."
+  ]
+}

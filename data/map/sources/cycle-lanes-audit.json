@@ -1,0 +1,83 @@
+{
+  "checkedAt": "2026-12-10T13:57:29.036494+00:00",
+  "result": "896 actual OSM line segments; native way geometries, no invented route connectors",
+  "sourceDate": "2026-12-08T21:21:32Z",
+  "dateMeaning": "PBF header replication timestamp. Not the date each facility was surveyed, opened or confirmed clear.",
+  "sources": [
+    {
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex-latest.osm.pbf",
+      "localResearchFile": "research/map-places/west-sussex-latest.osm.pbf",
+      "sourceDate": "2026-12-08T21:21:32Z",
+      "sha256": "8bd835dffa96dc23400da4792abf50af659561e81492938dc8449c951a407c41",
+      "use": "Native OSM ways and coordinates; largest city coverage"
+    },
+    {
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/east-sussex-latest.osm.pbf",
+      "localResearchFile": "research/map-places/east-sussex-latest.osm.pbf",
+      "sourceDate": "2026-12-08T21:21:32Z",
+      "sha256": "2f91f9c50943a9bcf7712b498c36aa55324b0e88d7a300d2ebbd817727b524e4",
+      "use": "Eastern overlap, deduplicated by OSM way ID"
+    },
+    {
+      "url": "https://www.openstreetmap.org/copyright",
+      "use": "Attribution and ODbL licence terms, checked 10 Dec 2026"
+    },
+    {
+      "url": "https://www.geofabrik.de/data/download.html",
+      "use": "Geofabrik extract licence and omitted contributor metadata, checked 10 Dec 2026"
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Key:cycleway",
+      "use": "Distinguish lanes, tracks, shared lanes and separate mapped paths"
+    },
+    {
+      "url": "https://gis.brighton-hove.gov.uk/server/rest/services/Highways/Cycle_Information/MapServer",
+      "use": "Research only: public native council line layers found; metadata had blank copyright/description and no dataset-specific reuse licence. Council lines not included."
+    },
+    {
+      "url": "https://www.brightonandhovecyclemap.co.uk/",
+      "use": "Research only: corroborates physical categories. OS-based copyrighted map geometry not copied."
+    }
+  ],
+  "licence": {
+    "name": "Open Database Licence (ODbL) 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "\u00a9 OpenStreetMap contributors. Contains data from Geofabrik extracts, ODbL 1.0.",
+    "derivedData": "The cycle GeoJSON remains under ODbL; per-way source links retained."
+  },
+  "processing": [
+    "Reused bounded dependency-free OSM PBF reader from research/map-places/extract_places.py. No network geocoding or coordinate invention.",
+    "First pass selected cycling-tagged ways. Second pass obtained exact referenced node coordinates. Complete node sets required.",
+    "Only consecutive original nodes inside the actual ONS E06000043 city polygon retained. Outside-city nodes split a way into separate line parts; no reconnecting across missing parts.",
+    "Native LineString or MultiLineString geometry retained and exact OSM IDs kept. Road-tagged lane geometry is road centreline, not exact lane edge.",
+    "Proposed/construction/disused/private/no access, bicycle=no, parking/hire and shared-lane sharrows excluded. cycleway=separate roads omitted because the physical track is independently mapped.",
+    "Dedicated lanes, tracks and pedestrian-shared paths have different facilityType labels. No claim that an entire street, junction or route is protected or currently open.",
+    "Extract public tags only; no contributor identities, contacts or private addresses included."
+  ],
+  "counts": {
+    "total": 896,
+    "lane": 252,
+    "track": 292,
+    "shared-use": 352
+  },
+  "summedSegmentLengthM": {
+    "lane": 20989,
+    "track": 26484,
+    "shared-use": 74062
+  },
+  "lengthCaution": "Segment totals are geometry lengths, not unique route distances; opposite carriageways and separate directions can both be represented.",
+  "integration": {
+    "helper": "lib/cycle-lanes.ts exports cycleLaneItems(snapshot)",
+    "serviceType": "cycle",
+    "markerIcon": "cycle",
+    "layerId": "cycle-lanes",
+    "recommendedDisplay": "Solid blue on-road lanes; solid teal tracks; solid purple shared-use with concise visual key. No dashed paint required."
+  },
+  "validation": {
+    "tests": "4 focused tests pass",
+    "typecheck": "Passed at 2026-12-10T13:56Z",
+    "cityBoundary": "All published line coordinates checked against actual city polygon",
+    "pointMarkers": "None; all published geometries are lines",
+    "unconfirmedDirections": "Kept as Direction not specified; no directional bearing guessed"
+  }
+}

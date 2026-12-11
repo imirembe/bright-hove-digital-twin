@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-10T07:58:00Z",
+  "sourceUrl": "https://www.buses.co.uk/service-updates",
+  "mode": "manual-review",
+  "periodConvention": "Published dates are inclusive in Europe/London. The machine end is exclusive midnight after the published final date; the source gives no exact clock time. These December dates are UTC.",
+  "records": [
+    {
+      "id": "reviewed:bhbc:montefiore-road:2026-12-08",
+      "title": "Montefiore Road stops suspended",
+      "summary": "Brighton & Hove Buses reports both Montefiore Road stops suspended for roadworks. Use Lyon Close or Osmond Road. Confirm the latest notice before travelling.",
+      "operatorRefs": ["BHBC"],
+      "routes": ["7", "93", "N7"],
+      "periods": [{"start": "2026-12-08T00:00:00Z", "end": "2026-12-12T00:00:00Z"}],
+      "sourcePeriodText": "8th–11th Dec 2026; published date range, no exact clock times supplied.",
+      "planned": null,
+      "reason": "roadworks",
+      "conditions": [],
+      "mode": "manual-review",
+      "sourceUrl": "https://www.buses.co.uk/service-updates",
+      "checkedAt": "2026-12-10T07:58:00Z"
+    },
+    {
+      "id": "reviewed:bhbc:lustrells-crescent:2026-12-07",
+      "title": "Route 27 diversion at Lustrells Crescent",
+      "summary": "Brighton & Hove Buses reports route 27 diverted during a partial closure of Lustrells Crescent, Saltdean. Diversion directions differ towards Brighton and Coombe Vale. The operator notice lists affected Saxon Close and Arlington Gardens stops; follow its written advice.",
+      "operatorRefs": ["BHBC"],
+      "routes": ["27"],
+      "periods": [{"start": "2026-12-07T00:00:00Z", "end": "2026-12-12T00:00:00Z"}],
+      "sourcePeriodText": "7th–11th Dec 2026; published date range, no exact clock times supplied.",
+      "planned": null,
+      "reason": "roadworks",
+      "conditions": ["diverted"],
+      "mode": "manual-review",
+      "sourceUrl": "https://www.buses.co.uk/service-updates",
+      "checkedAt": "2026-12-10T07:58:00Z"
+    }
+  ],
+  "omittedNotices": [
+    {"title": "Lewes Road Bus Garage stop suspension", "sourcePeriodText": "Today 07:30 (10 December 2026)", "operatorRefs": ["BHBC"], "routes": ["20", "23", "24", "25", "25X", "28", "29", "29A", "29B", "48", "49", "78"], "reason": "No confirmed end was supplied; omitted from active reviewed data.", "sourceUrl": "https://www.buses.co.uk/service-updates", "checkedAt": "2026-12-10T07:58:00Z"},
+    {"title": "Whitehawk Bus Garage stop suspension", "sourcePeriodText": "Today 07:22 (10 December 2026)", "operatorRefs": ["BHBC"], "routes": ["1", "21", "23"], "reason": "No confirmed end was supplied; omitted from active reviewed data.", "sourceUrl": "https://www.buses.co.uk/service-updates", "checkedAt": "2026-12-10T07:58:00Z"}
+  ]
+}

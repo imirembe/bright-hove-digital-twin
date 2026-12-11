@@ -1,0 +1,598 @@
+{
+  "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+  "sources": [
+    {
+      "id": "dome-programme",
+      "title": "Brighton Dome",
+      "url": "https://brightondome.org/",
+      "termsUrl": "https://brightondome.org/website-terms-and-conditions/",
+      "coverage": "Four separately dated performances on 10–13 December 2026, manually verified from native event pages.",
+      "autoRefreshAllowed": false,
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "refreshMinutes": 1440,
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "manualSnapshot": true,
+      "technicalStatus": "manual-dated-listings"
+    },
+    {
+      "id": "komedia-programme",
+      "title": "Komedia Brighton",
+      "url": "https://www.komedia.co.uk/",
+      "coverage": "Five separately dated shows on 10–17 December 2026. Native show eids retained; show starts and doors are kept separate.",
+      "autoRefreshAllowed": false,
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "refreshMinutes": 1440,
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "manualSnapshot": true,
+      "technicalStatus": "manual-dated-listings"
+    },
+    {
+      "id": "fabrica-official-expansion",
+      "title": "Fabrica official calendar",
+      "url": "https://fabrica.org.uk/whats-on",
+      "coverage": "Two newly verified dates on 13 and 17 December 2026. Existing Come Alone NightFair/Chorale/Tokyo Godfathers records deliberately not duplicated.",
+      "autoRefreshAllowed": false,
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "refreshMinutes": 1440,
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "manualSnapshot": true,
+      "technicalStatus": "manual-dated-listings"
+    },
+    {
+      "id": "one-garden-official-expansion",
+      "title": "One Garden Brighton official calendar",
+      "url": "https://www.onegardenbrighton.com/visit/workshops-and-events/",
+      "termsUrl": "https://www.onegardenbrighton.com/terms-and-conditions-shop/",
+      "coverage": "Three native Winter Festival occurrences,11–13 December 2026, 12:00–17:30. Updated first-party time replaces older third-party 19:00 listings.",
+      "autoRefreshAllowed": false,
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "refreshMinutes": 1440,
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "manualSnapshot": true,
+      "technicalStatus": "manual-dated-listings"
+    }
+  ],
+  "items": [
+    {
+      "id": "venue-expansion:dome:L1N:2026-12-10",
+      "kind": "event",
+      "title": "Brighton’s Big Drag Pageant",
+      "summary": "Cabaret at Brighton Dome Concert Hall.",
+      "sourceName": "Brighton Dome",
+      "sourceId": "dome-programme",
+      "sourceUrl": "https://brightondome.org/whats-on/L1N-brightons-big-drag-pageant/",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-10T19:15:00Z",
+      "endsAt": "2026-12-10T22:30:00Z",
+      "datePrecision": "time",
+      "locationName": "Brighton Dome Concert Hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.138296,
+          50.823347
+        ]
+      },
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/31836045",
+      "locationNote": "Historic England listed-building point for The Corn Exchange and Dome Theatre; representative building location, not an entrance or room outline. Contains OS data © Crown copyright and database right 2026.",
+      "tags": [
+        "event",
+        "cabaret",
+        "drag",
+        "BSL interpreted"
+      ],
+      "isFree": false,
+      "priceLabel": "Advertised tickets £15–£40",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Brighton Dome; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-10T18:30:00Z",
+      "ageRestriction": "18+",
+      "timingNote": "Visible performance running order gives 22:30 end; generic Event JSON-LD says 23:00. Use visible programme; all times approximate.",
+      "nativeEventId": "L1N"
+    },
+    {
+      "id": "venue-expansion:dome:L0j:2026-12-11",
+      "kind": "event",
+      "title": "Gaudete! · GreenMatthews",
+      "summary": "Live music at Brighton Dome Studio Theatre.",
+      "sourceName": "Brighton Dome",
+      "sourceId": "dome-programme",
+      "sourceUrl": "https://brightondome.org/whats-on/L0j-gaudete/",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-11T19:30:00Z",
+      "endsAt": "2026-12-11T21:30:00Z",
+      "datePrecision": "time",
+      "locationName": "Brighton Dome Studio Theatre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.139083,
+          50.823557
+        ]
+      },
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/31835756",
+      "locationNote": "Historic England listed-building point for Pavilion Theatre and Booking Office; representative venue building location. Contains OS data © Crown copyright and database right 2026.",
+      "tags": [
+        "event",
+        "live music",
+        "folk",
+        "Christmas"
+      ],
+      "isFree": false,
+      "priceLabel": "£18; under 25 £16",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Brighton Dome; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-11T18:45:00Z",
+      "ageRestriction": "Under 14s accompanied by adult",
+      "timingNote": "Visible running order ends 21:30; generic Event JSON-LD says 23:00. Programme times are approximate.",
+      "nativeEventId": "L0j"
+    },
+    {
+      "id": "venue-expansion:dome:LgN:2026-12-12",
+      "kind": "event",
+      "title": "Paddy Young: Will Sir Be Laughing Alone?",
+      "summary": "Comedy at Brighton Dome Corn Exchange.",
+      "sourceName": "Brighton Dome",
+      "sourceId": "dome-programme",
+      "sourceUrl": "https://brightondome.org/whats-on/LgN-paddy-young-will-sir-be-laughing-alone/",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-12T19:30:00Z",
+      "endsAt": null,
+      "datePrecision": "time",
+      "locationName": "Brighton Dome Corn Exchange",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.138296,
+          50.823347
+        ]
+      },
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/31836045",
+      "locationNote": "Historic England listed-building point for The Corn Exchange and Dome Theatre; representative combined venue building location. Contains OS data © Crown copyright and database right 2026.",
+      "tags": [
+        "event",
+        "comedy",
+        "stand-up"
+      ],
+      "isFree": false,
+      "priceLabel": "£24.50 advertised",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Brighton Dome; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-12T18:45:00Z",
+      "ageRestriction": "16+",
+      "timingNote": "Visible price £24.50 conflicts with JSON-LD 29.50. No independently verified performance end time; generic 23:00 omitted.",
+      "nativeEventId": "LgN"
+    },
+    {
+      "id": "venue-expansion:dome:LGW:2026-12-13",
+      "kind": "event",
+      "title": "Christmas with the Royal Philharmonic Orchestra",
+      "summary": "Classical music at Brighton Dome Concert Hall.",
+      "sourceName": "Brighton Dome",
+      "sourceId": "dome-programme",
+      "sourceUrl": "https://brightondome.org/whats-on/LGW-christmas-with-the-royal-philharmonic-orchestra/",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-13T16:00:00Z",
+      "endsAt": null,
+      "datePrecision": "time",
+      "locationName": "Brighton Dome Concert Hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.138296,
+          50.823347
+        ]
+      },
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/31836045",
+      "locationNote": "Historic England listed-building point for The Corn Exchange and Dome Theatre; representative building location, not an entrance or room outline. Contains OS data © Crown copyright and database right 2026.",
+      "tags": [
+        "event",
+        "classical music",
+        "orchestra",
+        "Christmas"
+      ],
+      "isFree": false,
+      "priceLabel": "Advertised tickets £20–£50; under 16s half price",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Brighton Dome; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-13T15:15:00Z",
+      "ageRestriction": "Under 14s accompanied by adult",
+      "timingNote": "Visible page confirms 16:00 show; no running-order end verified, so generic 20:00 JSON-LD end omitted.",
+      "nativeEventId": "LGW"
+    },
+    {
+      "id": "venue-expansion:komedia:20788:2026-12-10",
+      "kind": "event",
+      "title": "Christian Jegard’s Christmas Bedsit Party",
+      "summary": "Comedy at Komedia Studio.",
+      "sourceName": "Komedia Brighton",
+      "sourceId": "komedia-programme",
+      "sourceUrl": "https://www.komedia.co.uk/shows/christian-jegards-christmas-bedsit-party/?eid=20788",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-10T19:30:00Z",
+      "endsAt": null,
+      "datePrecision": "time",
+      "locationName": "Komedia Studio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13939,
+          50.825044
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/206143",
+      "locationNote": "FSA published Komedia premises geocode; representative venue building point, not the room location. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "event",
+        "comedy",
+        "Christmas"
+      ],
+      "isFree": null,
+      "priceLabel": "Check current tickets",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Komedia Brighton; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-10T19:00:00Z",
+      "ageRestriction": "16+",
+      "nativeEventId": "20788"
+    },
+    {
+      "id": "venue-expansion:komedia:20159:2026-12-11",
+      "kind": "event",
+      "title": "Adam Riches is Sean Bean: How the Bean Saved Christmas",
+      "summary": "Comedy at Komedia Studio.",
+      "sourceName": "Komedia Brighton",
+      "sourceId": "komedia-programme",
+      "sourceUrl": "https://www.komedia.co.uk/shows/adam-riches-is-sean-bean-in-how-the-bean-saved-christmas/?eid=20159",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-11T19:30:00Z",
+      "endsAt": null,
+      "datePrecision": "time",
+      "locationName": "Komedia Studio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13939,
+          50.825044
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/206143",
+      "locationNote": "FSA published Komedia premises geocode; representative venue building point, not the room location. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "event",
+        "comedy",
+        "Christmas"
+      ],
+      "isFree": null,
+      "priceLabel": "Check current tickets",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Komedia Brighton; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-11T19:00:00Z",
+      "ageRestriction": "16+",
+      "nativeEventId": "20159"
+    },
+    {
+      "id": "venue-expansion:komedia:18273:2026-12-12",
+      "kind": "event",
+      "title": "Comedy Club 4 Kids",
+      "summary": "Comedy at Komedia Studio.",
+      "sourceName": "Komedia Brighton",
+      "sourceId": "komedia-programme",
+      "sourceUrl": "https://www.komedia.co.uk/shows/comedy-club-4-kids/?eid=18273",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-12T13:00:00Z",
+      "endsAt": null,
+      "datePrecision": "time",
+      "locationName": "Komedia Studio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13939,
+          50.825044
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/206143",
+      "locationNote": "FSA published Komedia premises geocode; representative venue building point, not the room location. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "event",
+        "comedy",
+        "family",
+        "children"
+      ],
+      "isFree": null,
+      "priceLabel": "Check current tickets",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Komedia Brighton; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-12T12:30:00Z",
+      "ageRestriction": "6+; under 16s accompanied, maximum 4 children per adult",
+      "timingNote": "Published duration 60 minutes. No inferred end stored.",
+      "nativeEventId": "18273"
+    },
+    {
+      "id": "venue-expansion:komedia:21033:2026-12-14",
+      "kind": "event",
+      "title": "Comedy at Christmas: The Best of Edinburgh Fringe",
+      "summary": "Comedy at Komedia Basement.",
+      "sourceName": "Komedia Brighton",
+      "sourceId": "komedia-programme",
+      "sourceUrl": "https://www.komedia.co.uk/shows/comedy-at-christmas-the-best-of-edinburgh-fringe/?eid=21033",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-14T19:30:00Z",
+      "endsAt": null,
+      "datePrecision": "time",
+      "locationName": "Komedia Basement",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13939,
+          50.825044
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/206143",
+      "locationNote": "FSA published Komedia premises geocode; representative venue building point, not the room location. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "event",
+        "comedy",
+        "stand-up",
+        "Christmas"
+      ],
+      "isFree": null,
+      "priceLabel": "Check current tickets",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Komedia Brighton; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-14T18:30:00Z",
+      "ageRestriction": "16+",
+      "nativeEventId": "21033"
+    },
+    {
+      "id": "venue-expansion:komedia:20375:2026-12-17",
+      "kind": "event",
+      "title": "The Witchcraft and Vagrancy Act: A Folk Horror Christmas",
+      "summary": "Live music at Komedia Studio.",
+      "sourceName": "Komedia Brighton",
+      "sourceId": "komedia-programme",
+      "sourceUrl": "https://www.komedia.co.uk/shows/the-witchcraft-and-vagrancy-act-folk-horror-christmas/?eid=20375",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-17T20:00:00Z",
+      "endsAt": null,
+      "datePrecision": "time",
+      "locationName": "Komedia Studio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13939,
+          50.825044
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/206143",
+      "locationNote": "FSA published Komedia premises geocode; representative venue building point, not the room location. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "event",
+        "live music",
+        "folk",
+        "Christmas"
+      ],
+      "isFree": null,
+      "priceLabel": "Check current tickets",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Komedia Brighton; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-17T19:30:00Z",
+      "ageRestriction": "14+; under 16s accompanied by adult",
+      "nativeEventId": "20375"
+    },
+    {
+      "id": "venue-expansion:fabrica:family-film-ernest:2026-12-13",
+      "kind": "event",
+      "title": "Ernest and Celestine · Family Film and Workshop",
+      "summary": "Film at Fabrica · 40 Duke Street.",
+      "sourceName": "Fabrica official calendar",
+      "sourceId": "fabrica-official-expansion",
+      "sourceUrl": "https://fabrica.org.uk/events/family-film-workshop-ernest",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-13T13:45:00Z",
+      "endsAt": null,
+      "datePrecision": "time",
+      "locationName": "Fabrica · 40 Duke Street",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.14201024525861156,
+          50.822738
+        ]
+      },
+      "locationSourceUrl": "https://www.openstreetmap.org/way/137526152",
+      "locationNote": "Verified existing venue point for Fabrica at 40 Duke Street. © OpenStreetMap contributors, ODbL.",
+      "tags": [
+        "event",
+        "film",
+        "family",
+        "art workshop"
+      ],
+      "isFree": null,
+      "priceLabel": "£7.50 / £5.50 / pay what you can",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Fabrica official calendar; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "ageRestriction": "Film certificate U",
+      "timingNote": "Workshop and doors 13:45, film 14:30–16:00. Page header gives event end 16:30; inconsistent end omitted.",
+      "nativeEventId": "family-film-workshop-ernest"
+    },
+    {
+      "id": "venue-expansion:fabrica:christmas-ceilidh:2026-12-17",
+      "kind": "event",
+      "title": "Christmas Ceilidh · Brighton Ceilidh Collective",
+      "summary": "Live music at Fabrica · 40 Duke Street.",
+      "sourceName": "Fabrica official calendar",
+      "sourceId": "fabrica-official-expansion",
+      "sourceUrl": "https://fabrica.org.uk/events/christmas-ceilidh-26",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-17T19:30:00Z",
+      "endsAt": "2026-12-17T22:30:00Z",
+      "datePrecision": "time",
+      "locationName": "Fabrica · 40 Duke Street",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.14201024525861156,
+          50.822738
+        ]
+      },
+      "locationSourceUrl": "https://www.openstreetmap.org/way/137526152",
+      "locationNote": "Verified existing venue point for Fabrica at 40 Duke Street. © OpenStreetMap contributors, ODbL.",
+      "tags": [
+        "event",
+        "live music",
+        "dance",
+        "Christmas"
+      ],
+      "isFree": false,
+      "priceLabel": "£15 early allocation / £18.50 advance / £20 door",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against Fabrica official calendar; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "doorsAt": "2026-12-17T19:30:00Z",
+      "ageRestriction": "14+",
+      "timingNote": "Native event window 19:30–22:30; doors and bar open 19:30. No separate first dance time published.",
+      "nativeEventId": "christmas-ceilidh-26"
+    },
+    {
+      "id": "venue-expansion:one-garden:winter-festival:2026-12-11",
+      "kind": "event",
+      "title": "Winter Festival at One Garden Brighton",
+      "summary": "Market at One Garden Brighton ·StanmerPark.",
+      "sourceName": "One Garden Brighton official calendar",
+      "sourceId": "one-garden-official-expansion",
+      "sourceUrl": "https://www.onegardenbrighton.com/visit/workshops-and-events/winter-festival/date/1256/2026-12-11/2026-12-11",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-11T12:00:00Z",
+      "endsAt": "2026-12-11T17:30:00Z",
+      "datePrecision": "time",
+      "locationName": "One Garden Brighton ·StanmerPark",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.10394,
+          50.86938
+        ]
+      },
+      "locationSourceUrl": "https://www.onegardenbrighton.com/plan-your-visit/",
+      "locationNote": "First-party journey-planner destination lat 50.86938 / lon -0.10394 labelled Stanmer Park – One Garden. Representative arrival point; not a stage, stall or garden boundary.",
+      "tags": [
+        "event",
+        "market",
+        "family",
+        "live music",
+        "Christmas"
+      ],
+      "isFree": true,
+      "priceLabel": "Free entry; purchases and workshops extra",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against One Garden Brighton official calendar; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "timingNote": "Native current index and dated occurrence publish 12:00–17:30. Older third-party 19:00 end is superseded. Weekend entertainment acts/times not yet published; no individual performances invented.",
+      "nativeEventId": "1256"
+    },
+    {
+      "id": "venue-expansion:one-garden:winter-festival:2026-12-12",
+      "kind": "event",
+      "title": "Winter Festival at One Garden Brighton",
+      "summary": "Market at One Garden Brighton ·StanmerPark.",
+      "sourceName": "One Garden Brighton official calendar",
+      "sourceId": "one-garden-official-expansion",
+      "sourceUrl": "https://www.onegardenbrighton.com/visit/workshops-and-events/winter-festival/date/1257/2026-12-12/2026-12-12",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-12T12:00:00Z",
+      "endsAt": "2026-12-12T17:30:00Z",
+      "datePrecision": "time",
+      "locationName": "One Garden Brighton ·StanmerPark",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.10394,
+          50.86938
+        ]
+      },
+      "locationSourceUrl": "https://www.onegardenbrighton.com/plan-your-visit/",
+      "locationNote": "First-party journey-planner destination lat 50.86938 / lon -0.10394 labelled Stanmer Park – One Garden. Representative arrival point; not a stage, stall or garden boundary.",
+      "tags": [
+        "event",
+        "market",
+        "family",
+        "live music",
+        "Christmas"
+      ],
+      "isFree": true,
+      "priceLabel": "Free entry; purchases and workshops extra",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against One Garden Brighton official calendar; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "timingNote": "Native current index and dated occurrence publish 12:00–17:30. Older third-party 19:00 end is superseded. Weekend entertainment acts/times not yet published; no individual performances invented.",
+      "nativeEventId": "1257"
+    },
+    {
+      "id": "venue-expansion:one-garden:winter-festival:2026-12-13",
+      "kind": "event",
+      "title": "Winter Festival at One Garden Brighton",
+      "summary": "Market at One Garden Brighton ·StanmerPark.",
+      "sourceName": "One Garden Brighton official calendar",
+      "sourceId": "one-garden-official-expansion",
+      "sourceUrl": "https://www.onegardenbrighton.com/visit/workshops-and-events/winter-festival/date/1258/2026-12-13/2026-12-13",
+      "checkedAt": "2026-12-10T18:12:04.482013+00:00",
+      "startsAt": "2026-12-13T12:00:00Z",
+      "endsAt": "2026-12-13T17:30:00Z",
+      "datePrecision": "time",
+      "locationName": "One Garden Brighton ·StanmerPark",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.10394,
+          50.86938
+        ]
+      },
+      "locationSourceUrl": "https://www.onegardenbrighton.com/plan-your-visit/",
+      "locationNote": "First-party journey-planner destination lat 50.86938 / lon -0.10394 labelled Stanmer Park – One Garden. Representative arrival point; not a stage, stall or garden boundary.",
+      "tags": [
+        "event",
+        "market",
+        "family",
+        "live music",
+        "Christmas"
+      ],
+      "isFree": true,
+      "priceLabel": "Free entry; purchases and workshops extra",
+      "licence": "Selected factual event title, native date/time, venue and source link, manually checked. Original publisher retains content rights. No descriptions, reviews, images or inferred recurrences reproduced; automatic collection/republication permission is not established.",
+      "attribution": "Event facts verified against One Garden Brighton official calendar; original event linked.",
+      "collectionMode": "manual-review",
+      "nativeOccurrenceVerified": true,
+      "timingNote": "Native current index and dated occurrence publish 12:00–17:30. Older third-party 19:00 end is superseded. Weekend entertainment acts/times not yet published; no individual performances invented.",
+      "nativeEventId": "1258"
+    }
+  ],
+  "coverage": [
+    "Fourteen separately verified occurrences on 10–17 December 2026 from four official venue/organiser calendars. No museum seeds, existing tickts/BNJC/PLOT22/SussexDigital or existing Come Alone/Fabrica occurrences duplicated.",
+    "Europe/London local times are GMT for all listed dates. Doors retained separately from advertised event starts. Exact source dates are never inferred from recurrence or listing ranges.",
+    "Native JSON-LD can contain boilerplate end times and conflicting prices; visible running orders take precedence. Missing or disputed times remain unknown.",
+    "This is a bounded manually reviewed factual snapshot, not a live feed or a declaration of an open reuse licence. Automatic collection remains disabled."
+  ]
+}

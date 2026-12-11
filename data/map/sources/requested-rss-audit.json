@@ -1,0 +1,432 @@
+{
+  "checkedAt": "2026-12-10T15:28:02.591187+00:00",
+  "requestedPages": [
+    "https://blogs.brighton.ac.uk/studentnewsandevents/subscribe-to-rss/",
+    "https://www.theargus.co.uk/rss/?googsrc=ai-uk",
+    "https://feeder.co/discover/ba97952dd5/brightonandhovenews-org?googsrc=ai-uk"
+  ],
+  "canonicalPages": [
+    "https://blogs.brighton.ac.uk/studentnewsandevents/subscribe-to-rss/",
+    "https://www.theargus.co.uk/rss/",
+    "https://feeder.co/discover/ba97952dd5/brightonandhovenews-org"
+  ],
+  "conclusion": "All three supplied pages lead to genuine technically usable RSS feeds. The Argus explicitly offers personal/non-commercial RSS reader use and can support a guarded local personal preview. The Student News feeds work but are archival. Brighton and Hove News works technically but automated collection/public reuse needs publisher permission under its published terms. No public/commercial headline redistribution licence was established for these requested sources.",
+  "sources": [
+    {
+      "id": "brighton-students-rss",
+      "title": "University of Brighton · Student News and Events",
+      "siteUrl": "https://blogs.brighton.ac.uk/studentnewsandevents/",
+      "feedUrl": "https://blogs.brighton.ac.uk/studentnewsandevents/feed/",
+      "scope": "University student notices/events; archival, not a current city newsroom",
+      "usage": "personal-reader",
+      "termsUrl": "https://blogs.brighton.ac.uk/studentnewsandevents/subscribe-to-rss/",
+      "evidence": "The supplied publisher page explicitly invites RSS-newsreader subscriptions for automatic new-post updates and links this endpoint. It grants reader use; no feed-specific public/commercial republication licence is stated. General University www-site terms are separate context, not assumed to override the blog invitation.",
+      "lastPublishedAt": "2024-05-15T09:31:11+00:00",
+      "itemCount": 10,
+      "checkedAt": "2026-12-10T15:28:02.591187+00:00",
+      "todayItemCount": 0,
+      "httpStatus": 200,
+      "format": "rss-2.0",
+      "feedTitle": "Student News and Events",
+      "feedLastBuildDate": "Mon, 09 Sep 2024 10:31:19 +0000",
+      "oldestPublishedAt": "2024-03-13T11:31:22+00:00",
+      "bytes": 81096,
+      "fields": [
+        "category",
+        "comments",
+        "description",
+        "guid",
+        "link",
+        "pubDate",
+        "title",
+        "{com-wordpress:feed-additions:1}post-id",
+        "{http://purl.org/dc/elements/1.1/}creator",
+        "{http://purl.org/rss/1.0/modules/content/}encoded",
+        "{http://purl.org/rss/1.0/modules/slash/}comments",
+        "{http://search.yahoo.com/mrss/}content",
+        "{http://search.yahoo.com/mrss/}thumbnail",
+        "{http://wellformedweb.org/CommentAPI/}commentRss"
+      ],
+      "geoFields": [],
+      "samplePath": "unbundled-research/rss-student.xml",
+      "headersPath": "unbundled-research/rss-student-headers.txt",
+      "httpMetadata": {
+        "date": "Thu, 10 Dec 2026 15:25:11 GMT",
+        "content-type": "application/rss+xml; charset=UTF-8",
+        "last-modified": "Fri, 16 Oct 2026 14:03:56 GMT",
+        "etag": "\"342c8c854dc674e5a9dfa590a478f7bb\""
+      },
+      "automaticPersonalReader": true,
+      "automaticPublicSite": false,
+      "initialRegistryEnabled": false,
+      "retainFields": [
+        "title",
+        "link",
+        "guid",
+        "pubDate",
+        "publisher/sourceName"
+      ],
+      "discardFields": [
+        "description and content:encoded bodies",
+        "media:content and thumbnails",
+        "comments feeds",
+        "author/contact fields"
+      ],
+      "mapPotential": "No coordinates supplied. Require an explicitly named, separately verified venue/street/site in the headline or limited metadata. Generic Brighton/Hove/campus/company references do not justify a map pin.",
+      "freshnessStatus": "archival",
+      "recommendedCacheSeconds": 3600
+    },
+    {
+      "id": "brighton-students-services-rss",
+      "title": "University of Brighton · Student service updates",
+      "siteUrl": "https://blogs.brighton.ac.uk/studentnewsandevents/",
+      "feedUrl": "https://blogs.brighton.ac.uk/studentnewsandevents/category/serviceupdates/feed/",
+      "scope": "University service notices; older archival feed",
+      "usage": "personal-reader",
+      "termsUrl": "https://blogs.brighton.ac.uk/studentnewsandevents/subscribe-to-rss/",
+      "evidence": "The supplied RSS subscription page directly advertises the Service updates feed for automatic RSS-newsreader updates. No public-site redistribution licence was found; latest original item is from 2023.",
+      "lastPublishedAt": "2023-06-26T13:11:13+00:00",
+      "itemCount": 6,
+      "checkedAt": "2026-12-10T15:28:02.591187+00:00",
+      "todayItemCount": 0,
+      "httpStatus": 200,
+      "format": "rss-2.0",
+      "feedTitle": "News\tService updates | Student News and Events",
+      "feedLastBuildDate": "Fri, 30 Jun 2023 12:38:48 +0000",
+      "oldestPublishedAt": "2021-07-20T11:31:16+00:00",
+      "bytes": 29501,
+      "fields": [
+        "category",
+        "comments",
+        "description",
+        "guid",
+        "link",
+        "pubDate",
+        "title",
+        "{com-wordpress:feed-additions:1}post-id",
+        "{http://purl.org/dc/elements/1.1/}creator",
+        "{http://purl.org/rss/1.0/modules/content/}encoded",
+        "{http://purl.org/rss/1.0/modules/slash/}comments",
+        "{http://search.yahoo.com/mrss/}content",
+        "{http://search.yahoo.com/mrss/}thumbnail",
+        "{http://wellformedweb.org/CommentAPI/}commentRss"
+      ],
+      "geoFields": [],
+      "samplePath": "unbundled-research/rss-student-services.xml",
+      "headersPath": "unbundled-research/rss-student-services-headers.txt",
+      "httpMetadata": {
+        "date": "Thu, 10 Dec 2026 15:25:11 GMT",
+        "content-type": "application/rss+xml; charset=UTF-8",
+        "last-modified": "Fri, 16 Oct 2026 14:03:56 GMT",
+        "etag": "\"342c8c854dc674e5a9dfa590a478f7bb\"",
+        "cache-control": "max-age=3600, must-revalidate"
+      },
+      "automaticPersonalReader": true,
+      "automaticPublicSite": false,
+      "initialRegistryEnabled": false,
+      "retainFields": [
+        "title",
+        "link",
+        "guid",
+        "pubDate",
+        "publisher/sourceName"
+      ],
+      "discardFields": [
+        "description and content:encoded bodies",
+        "media:content and thumbnails",
+        "comments feeds",
+        "author/contact fields"
+      ],
+      "mapPotential": "No coordinates supplied. Require an explicitly named, separately verified venue/street/site in the headline or limited metadata. Generic Brighton/Hove/campus/company references do not justify a map pin.",
+      "freshnessStatus": "archival",
+      "recommendedCacheSeconds": 3600
+    },
+    {
+      "id": "argus-news-rss",
+      "title": "The Argus · News",
+      "siteUrl": "https://www.theargus.co.uk/",
+      "feedUrl": "https://www.theargus.co.uk/news/rss/",
+      "scope": "Broad Argus news across Brighton, Hove and wider Sussex; not city-only",
+      "usage": "personal-reader",
+      "termsUrl": "https://www.theargus.co.uk/rss/",
+      "evidence": "The supplied publisher RSS directory explicitly offers free RSS/newsreader subscriptions and automatic updates. The same page expressly limits feeds to personal, non-commercial purposes and directs commercial feed requests to the publisher. Suitable for an exact-loopback personal non-commercial reader mode; public/commercial aggregation is not covered.",
+      "lastPublishedAt": "2026-12-10T14:56:19+00:00",
+      "itemCount": 50,
+      "checkedAt": "2026-12-10T15:28:02.591187+00:00",
+      "todayItemCount": 48,
+      "httpStatus": 200,
+      "format": "rss-2.0",
+      "feedTitle": "The Argus | News",
+      "feedLastBuildDate": "Thu, 10 Dec 2026 15:19:35 +0000",
+      "oldestPublishedAt": "2026-12-09T13:11:54+00:00",
+      "bytes": 54083,
+      "fields": [
+        "author",
+        "description",
+        "guid",
+        "link",
+        "pubDate",
+        "title",
+        "{http://search.yahoo.com/mrss/}content",
+        "{http://search.yahoo.com/mrss/}description",
+        "{http://search.yahoo.com/mrss/}thumbnail"
+      ],
+      "geoFields": [],
+      "samplePath": "unbundled-research/rss-argus-news.xml",
+      "headersPath": "unbundled-research/rss-argus-news-headers.txt",
+      "httpMetadata": {
+        "date": "Thu, 10 Dec 2026 15:25:11 GMT",
+        "content-type": "text/xml; charset=UTF-8",
+        "last-modified": "Thu, 10 Dec 2026 15:19:35 GMT",
+        "cache-control": "public, max-age=120",
+        "etag": "W/\"380a6890dbcdf10c0d7c7105de5413cc\""
+      },
+      "automaticPersonalReader": true,
+      "automaticPublicSite": false,
+      "initialRegistryEnabled": true,
+      "retainFields": [
+        "title",
+        "link",
+        "guid",
+        "pubDate",
+        "publisher/sourceName"
+      ],
+      "discardFields": [
+        "description and content:encoded bodies",
+        "media:content and thumbnails",
+        "comments feeds",
+        "author/contact fields"
+      ],
+      "mapPotential": "No coordinates supplied. Require an explicitly named, separately verified venue/street/site in the headline or limited metadata. Generic Brighton/Hove/campus/company references do not justify a map pin.",
+      "freshnessStatus": "current",
+      "recommendedCacheSeconds": 1800
+    },
+    {
+      "id": "argus-local-rss",
+      "title": "The Argus · Local",
+      "siteUrl": "https://www.theargus.co.uk/",
+      "feedUrl": "https://www.theargus.co.uk/news/by_location/rss/",
+      "scope": "Local-location section across the Argus coverage area; Brighton/Hove relevance still requires filtering",
+      "usage": "personal-reader",
+      "termsUrl": "https://www.theargus.co.uk/rss/",
+      "evidence": "Advertised as Local in the supplied RSS directory. The directory explicitly permits personal RSS subscriptions and automatic updates, with a personal/non-commercial restriction. It does not license a public city website merely by adding attribution.",
+      "lastPublishedAt": "2026-12-10T12:00:00+00:00",
+      "itemCount": 50,
+      "checkedAt": "2026-12-10T15:28:02.591187+00:00",
+      "todayItemCount": 11,
+      "httpStatus": 200,
+      "format": "rss-2.0",
+      "feedTitle": "The Argus | Local",
+      "feedLastBuildDate": "Thu, 10 Dec 2026 15:25:11 +0000",
+      "oldestPublishedAt": "2026-12-08T05:00:00+00:00",
+      "bytes": 54443,
+      "fields": [
+        "author",
+        "description",
+        "guid",
+        "link",
+        "pubDate",
+        "title",
+        "{http://search.yahoo.com/mrss/}content",
+        "{http://search.yahoo.com/mrss/}description",
+        "{http://search.yahoo.com/mrss/}thumbnail"
+      ],
+      "geoFields": [],
+      "samplePath": "unbundled-research/rss-argus-places.xml",
+      "headersPath": "unbundled-research/rss-argus-places-headers.txt",
+      "httpMetadata": {
+        "date": "Thu, 10 Dec 2026 15:25:12 GMT",
+        "content-type": "text/xml; charset=UTF-8",
+        "last-modified": "Thu, 10 Dec 2026 15:25:11 GMT",
+        "cache-control": "public, max-age=3900",
+        "etag": "W/\"c167d08022aa17d7f65e6c30da0971a4\""
+      },
+      "automaticPersonalReader": true,
+      "automaticPublicSite": false,
+      "initialRegistryEnabled": true,
+      "retainFields": [
+        "title",
+        "link",
+        "guid",
+        "pubDate",
+        "publisher/sourceName"
+      ],
+      "discardFields": [
+        "description and content:encoded bodies",
+        "media:content and thumbnails",
+        "comments feeds",
+        "author/contact fields"
+      ],
+      "mapPotential": "No coordinates supplied. Require an explicitly named, separately verified venue/street/site in the headline or limited metadata. Generic Brighton/Hove/campus/company references do not justify a map pin.",
+      "freshnessStatus": "current",
+      "recommendedCacheSeconds": 3900
+    },
+    {
+      "id": "argus-crime-rss",
+      "title": "The Argus · Crime",
+      "siteUrl": "https://www.theargus.co.uk/",
+      "feedUrl": "https://www.theargus.co.uk/news/crime_courts/rss/",
+      "scope": "Crime and court reports across Sussex, including many outside Brighton/Hove",
+      "usage": "personal-reader",
+      "termsUrl": "https://www.theargus.co.uk/rss/",
+      "evidence": "Advertised as Crime in the supplied RSS directory; subject to the directory’s explicit personal/non-commercial restriction. Keep disabled on public/commercial hosts without a licence.",
+      "lastPublishedAt": "2026-12-10T13:21:21+00:00",
+      "itemCount": 50,
+      "checkedAt": "2026-12-10T15:28:02.591187+00:00",
+      "todayItemCount": 2,
+      "httpStatus": 200,
+      "format": "rss-2.0",
+      "feedTitle": "The Argus | Crime",
+      "feedLastBuildDate": "Thu, 10 Dec 2026 13:40:47 +0000",
+      "oldestPublishedAt": "2026-11-26T20:00:00+00:00",
+      "bytes": 53853,
+      "fields": [
+        "author",
+        "description",
+        "guid",
+        "link",
+        "pubDate",
+        "title",
+        "{http://search.yahoo.com/mrss/}content",
+        "{http://search.yahoo.com/mrss/}description",
+        "{http://search.yahoo.com/mrss/}thumbnail"
+      ],
+      "geoFields": [],
+      "samplePath": "unbundled-research/rss-argus-crime.xml",
+      "headersPath": "unbundled-research/rss-argus-crime-headers.txt",
+      "httpMetadata": {
+        "date": "Thu, 10 Dec 2026 15:25:11 GMT",
+        "content-type": "text/xml; charset=UTF-8",
+        "last-modified": "Thu, 10 Dec 2026 13:40:47 GMT",
+        "cache-control": "public, max-age=3900",
+        "etag": "W/\"84cfb108288c1c057e77df85c44febe4\""
+      },
+      "automaticPersonalReader": true,
+      "automaticPublicSite": false,
+      "initialRegistryEnabled": true,
+      "retainFields": [
+        "title",
+        "link",
+        "guid",
+        "pubDate",
+        "publisher/sourceName"
+      ],
+      "discardFields": [
+        "description and content:encoded bodies",
+        "media:content and thumbnails",
+        "comments feeds",
+        "author/contact fields"
+      ],
+      "mapPotential": "No coordinates supplied. Require an explicitly named, separately verified venue/street/site in the headline or limited metadata. Generic Brighton/Hove/campus/company references do not justify a map pin.",
+      "freshnessStatus": "current",
+      "recommendedCacheSeconds": 3900
+    },
+    {
+      "id": "brighton-hove-news-rss",
+      "title": "Brighton and Hove News",
+      "siteUrl": "https://www.brightonandhovenews.org/",
+      "feedUrl": "https://www.brightonandhovenews.org/feed/",
+      "scope": "Local news, politics, arts, music and sport; many stories are citywide rather than pinpointable",
+      "usage": "permission-needed",
+      "termsUrl": "https://www.brightonandhovenews.org/terms-conditions/",
+      "evidence": "The exact supplied Feeder directory identifies this canonical publisher feed, and live XML succeeds. Feeder is a reader/discovery service and does not grant publisher republication rights. Publisher terms require express written consent for systematic/automated data collection; no feed-specific exception was found. This is a technically working feed, not a broken or absent feed.",
+      "lastPublishedAt": "2026-12-10T10:25:39+00:00",
+      "itemCount": 10,
+      "checkedAt": "2026-12-10T15:28:02.591187+00:00",
+      "todayItemCount": 3,
+      "httpStatus": 200,
+      "format": "rss-2.0",
+      "feedTitle": "Brighton and Hove News",
+      "feedLastBuildDate": "Thu, 10 Dec 2026 10:25:39 +0000",
+      "oldestPublishedAt": "2026-12-09T14:27:10+00:00",
+      "bytes": 15433,
+      "fields": [
+        "category",
+        "comments",
+        "description",
+        "guid",
+        "link",
+        "pubDate",
+        "title",
+        "{com-wordpress:feed-additions:1}post-id",
+        "{http://purl.org/dc/elements/1.1/}creator",
+        "{http://purl.org/rss/1.0/modules/slash/}comments",
+        "{http://wellformedweb.org/CommentAPI/}commentRss"
+      ],
+      "geoFields": [],
+      "samplePath": "unbundled-research/rss-bhn.xml",
+      "headersPath": "unbundled-research/rss-bhn-headers.txt",
+      "httpMetadata": {
+        "date": "Thu, 10 Dec 2026 15:25:11 GMT",
+        "content-type": "application/rss+xml; charset=UTF-8",
+        "last-modified": "Thu, 10 Dec 2026 11:53:30 GMT",
+        "etag": "W/\"24b9e56d57156dd79b1ec9ac48b21f8f-gzip\""
+      },
+      "automaticPersonalReader": false,
+      "automaticPublicSite": false,
+      "initialRegistryEnabled": false,
+      "retainFields": [
+        "title",
+        "link",
+        "guid",
+        "pubDate",
+        "publisher/sourceName"
+      ],
+      "discardFields": [
+        "description and content:encoded bodies",
+        "media:content and thumbnails",
+        "comments feeds",
+        "author/contact fields"
+      ],
+      "mapPotential": "No coordinates supplied. Require an explicitly named, separately verified venue/street/site in the headline or limited metadata. Generic Brighton/Hove/campus/company references do not justify a map pin.",
+      "freshnessStatus": "current",
+      "recommendedCacheSeconds": 3600
+    }
+  ],
+  "feedSpecificEvidence": [
+    {
+      "site": "University of Brighton student blog",
+      "url": "https://blogs.brighton.ac.uk/studentnewsandevents/subscribe-to-rss/",
+      "quotation": "subscribe to the following feeds from this blog in order to receive new posts automatically",
+      "scope": "Explicit RSS-newsreader invitation. No commercial/public republishing statement on that page."
+    },
+    {
+      "site": "The Argus",
+      "url": "https://www.theargus.co.uk/rss/",
+      "quotation": "strictly for personal, non-commercial purposes only",
+      "scope": "This statement is on the supplied publisher RSS directory itself, alongside instructions for automatic reader updates.",
+      "advertisedExtraTermsUrl": "https://www.theargus.co.uk/rss/rsstermsandconditions/",
+      "advertisedExtraTermsHttpStatus": 404,
+      "extraTermsNote": "Do not claim this missing subpage was successfully read. The explicit restriction is already stated on /rss/.",
+      "generalTermsUrl": "https://www.newsquest.co.uk/legal/terms-conditions/"
+    },
+    {
+      "site": "Brighton and Hove News",
+      "url": "https://www.brightonandhovenews.org/terms-conditions/",
+      "quotation": "without our express written consent",
+      "scope": "Qualifies the prohibition on systematic/automated collection. No RSS-specific licence/exception found in reviewed terms."
+    },
+    {
+      "site": "Feeder",
+      "url": "https://feeder.co/discover/ba97952dd5/brightonandhovenews-org",
+      "finding": "Its FAQ names https://www.brightonandhovenews.org/feed/ and tells readers to paste it into an RSS reader. This is discovery/reader guidance, not a licence from Brighton and Hove News."
+    }
+  ],
+  "universityContext": {
+    "url": "https://www.brighton.ac.uk/siteinfo/terms-of-use/index.aspx",
+    "finding": "The general www.brighton.ac.uk terms reserve commercial use/republication and refer reuse requests to the University web team. Those general www-site terms are not presented as a new feed-specific exception or an established governing licence for every blog; the exact blog’s explicit RSS-reader invitation is recorded separately.",
+    "publicReuseStatus": "No explicit public/commercial blog redistribution licence established."
+  },
+  "implementationGuidance": {
+    "registrySchema": "id,title,siteUrl,feedUrl,scope,usage,termsUrl,evidence,lastPublishedAt,itemCount,checkedAt",
+    "modes": {
+      "personalLoopback": "For Argus only, require exact localhost/127.0.0.1/::1 request hostname, explicit personal non-commercial preview, no advertising; keep response/cache mode isolated. Student feeds may be subscribed to but stay archival and excluded from Today.",
+      "public": "Do not poll or emit Argus feed-derived entries without appropriate permission/licence. Do not use Feeder as a proxy around publisher conditions. Retain source links and request/licensing details in source registry."
+    },
+    "parser": "Bound response bytes, entries and time; reject external entities/DOCTYPE and invalid XML; preserve pubDate independently of fetch/Last-Modified timestamps; canonicalize ref=rss tracking and deduplicate cross-feed links.",
+    "coordinates": "None of the tested feeds supplies geo fields. Use only source-evidenced specific place matching, and fail closed for ambiguous/missing locations.",
+    "credit": "Display publisher name and canonical original article link; a credit does not expand the licence.",
+    "imagesBodies": "Do not persist, display or fetch article bodies or media assets. Ignore RSS content:encoded, descriptions, thumbnails and media fields after technical field inspection."
+  },
+  "sampleFiles": "Live RSS XML and HTTP headers are in /private/tmp paths recorded per source; no article pages/images fetched for this audit."
+}

@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-10",
+  "newsLocationsWithPhotos": 5,
+  "coverage": [
+    "blatchington-mill-school",
+    "brighthelm",
+    "royal-pavilion",
+    "livingwell",
+    "prince-albert"
+  ],
+  "association": "Exact named location plus verified map point within 150–300m; independent of publisher URL",
+  "scope": "Historical location context, year and credit shown; no claim to depict a current incident or event",
+  "excluded": [
+    "Imperial Arcade image not used for Alphabet venue pin",
+    "No verified Green Door Store exterior supplied"
+  ],
+  "rendering": "Both compact thumbnail and expanded details; original-source retry on local image failure",
+  "liveVerification": {
+    "localRoot": 200,
+    "stylesheet": 200,
+    "updatedImageModule": 200,
+    "schoolImage": 200,
+    "fullTestSuite": "154 passed",
+    "schoolCardRenderTests": "2 passed; both image views, credit and swipe instructions verified",
+    "standalonePreview": "Rebuilt successfully;18WebP covers and6JPEG context photos embedded",
+    "cssContentType": "text/css",
+    "moduleContentType": "text/javascript"
+  },
+  "resizeRepair": "Map, toolbar and card layout callbacks deferred to animation frames; duplicate dimensions/insets ignored;2regression tests pass",
+  "footer": "Visible result count and Now & next removed. Browse, scale and attribution centres align with safe-area offsets.",
+  "limits": "Browser access host unavailable. TypeScript and full production checks stalled on cloud-backed dependencies and were stopped; no pass claimed."
+}

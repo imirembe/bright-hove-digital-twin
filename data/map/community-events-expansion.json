@@ -1,0 +1,373 @@
+{
+  "checkedAt": "2026-12-10T18:11:28Z",
+  "sources": [
+    {
+      "id": "brighton-museums-programme",
+      "title": "Brighton & Hove Museums dated public activities",
+      "url": "https://brightonmuseums.org.uk/whats-on/",
+      "feedType": "html-jsonld",
+      "feedUrl": "https://brightonmuseums.org.uk/whats-on/",
+      "seedUrls": [
+        "https://brightonmuseums.org.uk/event/carol-concert/",
+        "https://brightonmuseums.org.uk/event/storytimefatherchristmas/",
+        "https://brightonmuseums.org.uk/event/christmas-regency-cream-teas/"
+      ],
+      "robotsUrl": "https://brightonmuseums.org.uk/robots.txt",
+      "termsUrl": "https://brightonmuseums.org.uk/about-us/policies-statements/terms-and-conditions/",
+      "autoRefreshAllowed": false,
+      "manualSnapshot": true,
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "coverage": "Five new exact occurrences for 12, 13, 15 and 16 December, complementing the existing exhibitions rather than duplicating them.",
+      "machineFormat": {
+        "collection": "Public HTML event links; individual pages embed schema.org Event in an application/ld+json @graph.",
+        "fields": [
+          "name",
+          "url",
+          "startDate",
+          "endDate",
+          "eventStatus",
+          "location.name",
+          "location.address",
+          "offers.url",
+          "offers.availability"
+        ],
+        "important": "JSON-LD series start/end are an envelope, not daily recurrence. Visible dated session list overrides envelope. Prices and times are currently visible HTML facts, not consistently machine fields.",
+        "venueUrl": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/",
+        "venueCoordinates": [
+          -0.137969,
+          50.822443
+        ],
+        "venueGeoPath": "application/ld+json @graph item of @type Museum/TouristAttraction, geo.longitude/geo.latitude"
+      },
+      "reuseEvidence": "Publisher terms cover booking, visits and photography but do not grant a blanket content syndication licence. Robots allow public pages and llms.txt points to the programme; neither establishes republication rights. Factual manually reviewed metadata only.",
+      "robotsResult": "HTTP 200; User-agent:* Disallow: empty. llms.txt is a venue/visit directory, not a restrictive reuse licence.",
+      "limitations": [
+        "No inferred daily occurrences within 5–24 or 15–22 December date envelopes.",
+        "Cream teas are only 15 and 22 December at 14:00 and 16:00. This seed file includes only 15 December in the requested window.",
+        "Storytime explicitly runs 12 and 13 December; time slots vary from 10:15. Dates retained as day precision; no invented slot or finish."
+      ]
+    },
+    {
+      "id": "brighton-ceilidh-calendar",
+      "title": "Brighton Ceilidh Collective calendar export",
+      "url": "https://brightonceilidh.co.uk/rant/",
+      "feedType": "ical",
+      "feedUrl": "https://brightonceilidh.co.uk/?etn_action=download_ics&event_id=16772",
+      "calendarUrl": "https://brightonceilidh.co.uk/?etn_action=download_ics&event_id=16772",
+      "seedUrls": [
+        "https://brightonceilidh.co.uk/etn/christmas-rant-saturday-december-12th-2026/"
+      ],
+      "robotsUrl": "https://brightonceilidh.co.uk/robots.txt",
+      "termsUrl": "https://brightonceilidh.co.uk/tickets-terms-and-conditions/",
+      "autoRefreshAllowed": false,
+      "manualSnapshot": true,
+      "minimumRequestSpacingSeconds": 60,
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "coverage": "One exact dated ceilidh at One Church Gloucester Place on 12 December. Public per-event Apple/ICS export works; no aggregate events-feed completeness claim.",
+      "machineFormat": {
+        "format": "VCALENDAR 2.0 / VEVENT",
+        "httpStatus": 200,
+        "UID": "ffedb06aa38c77ff9cfdfa6cb0ce1502@brightonceilidh.co.uk",
+        "DTSTART": "20261212T194500Z",
+        "DTEND": "20261212T230000Z",
+        "LOCATION": "One Church, Gloucester Place, Brighton BN1 4AA",
+        "note": "ICS contains a long source DESCRIPTION and embedded ticket-widget text; discard this prose. Use bounded factual fields only."
+      },
+      "reuseEvidence": "Public event page explicitly offers Apple/ICS calendar export. Terms cover ticket refunds/resale/photography and provide no open website syndication licence. Manual factual seed is usable; automatic public ingestion requires a separate source-policy decision.",
+      "robotsResult": "HTTP 200; user-agent:* disallow:empty; crawl-delay:60 respected between direct requests.",
+      "limitations": [
+        "Ticket price was not established; unknown retained.",
+        "Official venue page confirms Gloucester Place address. An independent open-licensed coordinate is not yet in the local data, so this seed has geometry:null.",
+        "Venue direction-link Google Maps coordinates were not copied into the map dataset."
+      ]
+    },
+    {
+      "id": "grace-eyre-public-announcements",
+      "title": "Grace Eyre public community announcements",
+      "url": "https://www.grace-eyre.org/",
+      "feedType": "html-first-party",
+      "feedUrl": null,
+      "seedUrls": [
+        "https://www.grace-eyre.org/2026/11/06/join-us-at-grace-eyres-annual-christmas-concert/"
+      ],
+      "robotsUrl": "https://www.grace-eyre.org/robots.txt",
+      "autoRefreshAllowed": false,
+      "manualSnapshot": true,
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "coverage": "One current charity concert on 10 December, starting at 19:00.",
+      "reuseEvidence": "Selected manually reviewed event facts from the organising charity. No open-content licence or reusable aggregate event calendar verified.",
+      "robotsResult": "HTTP 200; User-agent:* Disallow:empty.",
+      "limitations": [
+        "Article RSS advertised in its head is a comments feed, not an events calendar; do not ingest comments as event records.",
+        "Event publication date 6 November is separate from event occurrence 10 December."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "brighton-museums-programme:carol-concert:2026-12-16T19:30",
+      "kind": "event",
+      "title": "Carol Concert",
+      "summary": "Choir concert in the Royal Pavilion Music Room.",
+      "sourceName": "Brighton & Hove Museums",
+      "sourceId": "brighton-museums-programme",
+      "sourceUrl": "https://brightonmuseums.org.uk/event/carol-concert/",
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "startsAt": "2026-12-16T19:30:00Z",
+      "endsAt": "2026-12-16T21:30:00Z",
+      "timeZone": "Europe/London",
+      "locationName": "Royal Pavilion · Pavilion Buildings",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.137969,
+          50.822443
+        ]
+      },
+      "locationSourceUrl": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/",
+      "locationNote": "Official Royal Pavilion venue JSON-LD geo point, verified on the primary venue page. Representative venue point; not a room location.",
+      "tags": [
+        "Christmas",
+        "culture"
+      ],
+      "isFree": false,
+      "priceLabel": "£38; members 15% discount",
+      "datePrecision": "time",
+      "manualSnapshot": true,
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "attribution": "Event facts from Brighton & Hove Museums. Original event and venue linked; no publisher prose or image reproduced.",
+      "doorsAt": "2026-12-16T19:00:00Z",
+      "bookingRequired": true
+    },
+    {
+      "id": "brighton-museums-programme:storytime-father-christmas:2026-12-12",
+      "kind": "activity",
+      "title": "Storytime with Father Christmas",
+      "summary": "Family story sessions in the Royal Pavilion Red Drawing Room.",
+      "sourceName": "Brighton & Hove Museums",
+      "sourceId": "brighton-museums-programme",
+      "sourceUrl": "https://brightonmuseums.org.uk/event/storytimefatherchristmas/",
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "startsAt": "2026-12-12",
+      "endsAt": null,
+      "timeZone": "Europe/London",
+      "locationName": "Royal Pavilion · Pavilion Buildings",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.137969,
+          50.822443
+        ]
+      },
+      "locationSourceUrl": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/",
+      "locationNote": "Official Royal Pavilion venue JSON-LD geo point, verified on the primary venue page. Representative venue point; not a room location.",
+      "tags": [
+        "Christmas",
+        "family",
+        "storytelling"
+      ],
+      "isFree": false,
+      "priceLabel": "£10 child · £8 adult; members 15% discount",
+      "datePrecision": "day",
+      "manualSnapshot": true,
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "attribution": "Event facts from Brighton & Hove Museums. Original event and venue linked; no publisher prose or image reproduced.",
+      "timeNote": "Sessions from 10:15; booked time slots vary. Approximate duration 45 minutes; no single slot/end inferred.",
+      "audience": "Recommended ages 2–8; children with accompanying adults.",
+      "bookingRequired": true
+    },
+    {
+      "id": "brighton-museums-programme:storytime-father-christmas:2026-12-13",
+      "kind": "activity",
+      "title": "Storytime with Father Christmas",
+      "summary": "Family story sessions in the Royal Pavilion Red Drawing Room.",
+      "sourceName": "Brighton & Hove Museums",
+      "sourceId": "brighton-museums-programme",
+      "sourceUrl": "https://brightonmuseums.org.uk/event/storytimefatherchristmas/",
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "startsAt": "2026-12-13",
+      "endsAt": null,
+      "timeZone": "Europe/London",
+      "locationName": "Royal Pavilion · Pavilion Buildings",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.137969,
+          50.822443
+        ]
+      },
+      "locationSourceUrl": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/",
+      "locationNote": "Official Royal Pavilion venue JSON-LD geo point, verified on the primary venue page. Representative venue point; not a room location.",
+      "tags": [
+        "Christmas",
+        "family",
+        "storytelling"
+      ],
+      "isFree": false,
+      "priceLabel": "£10 child · £8 adult; members 15% discount",
+      "datePrecision": "day",
+      "manualSnapshot": true,
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "attribution": "Event facts from Brighton & Hove Museums. Original event and venue linked; no publisher prose or image reproduced.",
+      "timeNote": "Sessions from 10:15; booked time slots vary. Approximate duration 45 minutes; no single slot/end inferred.",
+      "audience": "Recommended ages 2–8; children with accompanying adults.",
+      "bookingRequired": true
+    },
+    {
+      "id": "brighton-museums-programme:christmas-regency-cream-tea:2026-12-15T14:00",
+      "kind": "activity",
+      "title": "Christmas Regency Cream Tea",
+      "summary": "Booked cream tea sitting at the Royal Pavilion.",
+      "sourceName": "Brighton & Hove Museums",
+      "sourceId": "brighton-museums-programme",
+      "sourceUrl": "https://brightonmuseums.org.uk/event/christmas-regency-cream-teas/",
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "startsAt": "2026-12-15T14:00:00Z",
+      "endsAt": null,
+      "timeZone": "Europe/London",
+      "locationName": "Royal Pavilion · Pavilion Buildings",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.137969,
+          50.822443
+        ]
+      },
+      "locationSourceUrl": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/",
+      "locationNote": "Official Royal Pavilion venue JSON-LD geo point, verified on the primary venue page. Representative venue point; not a room location.",
+      "tags": [
+        "Christmas",
+        "culture",
+        "food"
+      ],
+      "isFree": false,
+      "priceLabel": "£32, includes Royal Pavilion admission; members 15% discount",
+      "datePrecision": "time",
+      "manualSnapshot": true,
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "attribution": "Event facts from Brighton & Hove Museums. Original event and venue linked; no publisher prose or image reproduced.",
+      "bookingRequired": true,
+      "availabilityNote": "King William IV Room is accessible by stairs only."
+    },
+    {
+      "id": "brighton-museums-programme:christmas-regency-cream-tea:2026-12-15T16:00",
+      "kind": "activity",
+      "title": "Christmas Regency Cream Tea",
+      "summary": "Booked cream tea sitting at the Royal Pavilion.",
+      "sourceName": "Brighton & Hove Museums",
+      "sourceId": "brighton-museums-programme",
+      "sourceUrl": "https://brightonmuseums.org.uk/event/christmas-regency-cream-teas/",
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "startsAt": "2026-12-15T16:00:00Z",
+      "endsAt": null,
+      "timeZone": "Europe/London",
+      "locationName": "Royal Pavilion · Pavilion Buildings",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.137969,
+          50.822443
+        ]
+      },
+      "locationSourceUrl": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/",
+      "locationNote": "Official Royal Pavilion venue JSON-LD geo point, verified on the primary venue page. Representative venue point; not a room location.",
+      "tags": [
+        "Christmas",
+        "culture",
+        "food"
+      ],
+      "isFree": false,
+      "priceLabel": "£32, includes Royal Pavilion admission; members 15% discount",
+      "datePrecision": "time",
+      "manualSnapshot": true,
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "attribution": "Event facts from Brighton & Hove Museums. Original event and venue linked; no publisher prose or image reproduced.",
+      "bookingRequired": true,
+      "availabilityNote": "King William IV Room is accessible by stairs only."
+    },
+    {
+      "id": "brighton-ceilidh-calendar:christmas-rant:2026-12-12T19:45",
+      "kind": "event",
+      "title": "Christmas Rant ceilidh",
+      "summary": "Community ceilidh with Brighton Ceilidh Collective at One Church Gloucester Place.",
+      "sourceName": "Brighton Ceilidh Collective",
+      "sourceId": "brighton-ceilidh-calendar",
+      "sourceUrl": "https://brightonceilidh.co.uk/etn/christmas-rant-saturday-december-12th-2026/",
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "startsAt": "2026-12-12T19:45:00Z",
+      "endsAt": "2026-12-12T23:00:00Z",
+      "timeZone": "Europe/London",
+      "datePrecision": "time",
+      "locationName": "One Church · Gloucester Place, Brighton BN1 4AA",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.135885998606682,
+          50.8263893127441
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1152126",
+      "locationNote": "Representative One Church venue point from Food Standards Agency open data (OGL v3), independently matched to the organiser and One Church Gloucester Place address. Not an event entrance or room position.",
+      "timeNote": "Event/calendar start 19:45; organiser states dancing begins 20:00.",
+      "tags": [
+        "Christmas",
+        "dance",
+        "community"
+      ],
+      "audience": "Organiser recommends ages 12+.",
+      "bookingRequired": true,
+      "manualSnapshot": true,
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "attribution": "Venue coordinates: Food Standards Agency open data, OGL v3. Event date/time: Brighton Ceilidh Collective public calendar; original linked."
+    },
+    {
+      "id": "grace-eyre-public-announcements:christmas-concert:2026-12-10T19:00",
+      "kind": "event",
+      "title": "Grace Eyre Christmas Concert",
+      "summary": "Charity concert at St Nicholas’ Church with the Grace Eyre Performance Group, Qukelele and Patcham Silver Band.",
+      "sourceName": "Grace Eyre",
+      "sourceId": "grace-eyre-public-announcements",
+      "sourceUrl": "https://www.grace-eyre.org/2026/11/06/join-us-at-grace-eyres-annual-christmas-concert/",
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "publishedAt": "2026-11-06",
+      "startsAt": "2026-12-10T19:00:00Z",
+      "endsAt": "2026-12-10T21:00:00Z",
+      "doorsAt": "2026-12-10T18:45:00Z",
+      "timeZone": "Europe/London",
+      "datePrecision": "time",
+      "locationName": "St Nicholas’ Church · Church Street, Brighton BN1 3LJ",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.144906,
+          50.825314
+        ]
+      },
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/31836100",
+      "locationNote": "Organiser names St Nicholas’ Church on Church Street. Official Historic England listed-building point for Church of St Nicholas of Myra; representative building point, not entry door.",
+      "tags": [
+        "Christmas",
+        "music",
+        "community"
+      ],
+      "isFree": false,
+      "priceLabel": "£12 full · £8 concessions · children 12 and under free",
+      "bookingRequired": true,
+      "manualSnapshot": true,
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "locationLicence": "Open Government Licence v3.0",
+      "attribution": "Event facts from Grace Eyre. Venue point © Historic England 2026; contains OS data © Crown copyright and database right 2026. Historic England GIS data obtained 9 December 2026. Original organiser linked; no article prose or image reproduced."
+    }
+  ],
+  "coverage": [
+    "Seven explicitly dated first-party event/activity seeds in 10–17 December 2026; six mapped to verified primary-source venue points and one exact-address item intentionally unpinned.",
+    "Five museum occurrences add workshops, storytime and a concert to existing exhibition coverage. Match by original source URL plus occurrence start to avoid duplicates.",
+    "Unknown ends/prices remain unknown. Series date envelopes never imply daily recurrence.",
+    "These selected factual snapshots do not establish general open-content rights or complete automated city coverage."
+  ],
+  "errors": [],
+  "mode": "snapshot"
+}

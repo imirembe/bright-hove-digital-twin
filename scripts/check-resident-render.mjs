@@ -1,0 +1,16 @@
+import fs from "node:fs/promises";
+import { createRequire } from "node:module";
+import { execFileSync } from "node:child_process";
+const require=createRequire(import.meta.url);
+const { build }=require(require.resolve("esbuild",{paths:[new URL("../node_modules/wrangler",import.meta.url).pathname]}));
+await fs.mkdir("outputs",{recursive:true});
+const entry=`import React from 'react';import{renderToStaticMarkup}from'react-dom/server';import assert from'node:assert/strict';import ResidentDashboard from './components/resident-dashboard';import CityApp from './components/city-app';import ProjectPage from './components/project-page';import CityServiceDetails from './components/city-service-details';import railSnapshot from './data/map/rail.json';import {stationItem}from'./lib/city-services';import{projects,spendingViews}from'./lib/resident-content';import{reconciles}from'./lib/resident';
+const map=renderToStaticMarkup(React.createElement(CityApp));assert.ok(map.includes('City in view'));assert.ok(map.includes('Today in your city'));assert.ok(map.includes('role="search"'));assert.ok(map.includes('Filters'));assert.ok(map.includes('More options'));assert.ok(map.includes('Browse results'));assert.ok(!map.includes('class="cm-results"'));assert.ok(!map.includes('class="cm-show-results"'));assert.ok(!map.includes('class="cm-interest-row"'));assert.ok(!map.includes('class="cm-city-layer-row"'));assert.ok(!map.includes('class="cm-map-caption"'));assert.ok(!map.includes('mapped results'));assert.ok(!map.includes('£663.8 million'));assert.ok(map.includes('href="#home"'));
+for(const s of railSnapshot.stations){const html=renderToStaticMarkup(React.createElement(CityServiceDetails,{item:stationItem(s),gauges:[],now:new Date(),local:false,onGauge:()=>{}}));assert.ok(html.includes('Departures'));assert.ok(html.includes('Arrivals'));assert.ok(html.includes('Scheduled'));assert.ok(html.includes(railSnapshot.boards[s.crs].departures.services[0].scheduled));}
+const home=renderToStaticMarkup(React.createElement(ResidentDashboard));
+assert.ok(home.includes('£663.8 million'));assert.ok(home.includes('What did the money support?'));assert.ok(!home.includes('Published grant records'));assert.ok(home.includes('November 2027'));assert.ok(home.includes('No current forecast')===false);
+for(const view of spendingViews)assert.ok(reconciles(view),view.id+' must reconcile');
+for(const project of projects){const html=renderToStaticMarkup(React.createElement(ProjectPage,{project,onBack:()=>{}}));assert.ok(html.includes('When will it be finished?'));assert.ok(html.includes('Confirmed actual completion'));assert.ok(html.includes('Not confirmed'));assert.ok(!html.includes('1 Nov 2027'));assert.ok(!html.includes('100%'));}
+console.log(JSON.stringify({mapDefaultRendered:true,homeRendered:true,projectPages:projects.length,reconciledViews:spendingViews.length,forecastIsNotActual:true}));`;
+await build({stdin:{contents:entry,resolveDir:process.cwd(),sourcefile:"resident-render-check.tsx",loader:"tsx"},bundle:true,format:"cjs",platform:"node",target:"node22",jsx:"automatic",outfile:"outputs/check-resident-render.cjs",define:{"process.env.NODE_ENV":'"production"'}});
+process.stdout.write(execFileSync(process.execPath,["outputs/check-resident-render.cjs"],{encoding:"utf8"}));

@@ -1,0 +1,445 @@
+{
+  "checkedAt": "2026-12-09",
+  "authority": "Brighton and Hove",
+  "gssCode": "E06000043",
+  "boundaryEntity": 8600040,
+  "licence": "Open Government Licence v3.0",
+  "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "spatialFilter": "Official Planning Data API intersects statistical-geography:E06000043 (entity 8600040). Full native geometries retained, so intersecting designations can extend outside the city.",
+  "layers": [
+    {
+      "id": "brownfield-sites",
+      "title": "Brownfield sites",
+      "dataset": "brownfield-land",
+      "file": "brownfield-sites.geojson",
+      "featureCount": 155,
+      "geometryTypes": [
+        "Point"
+      ],
+      "historicalFeatureCount": 98,
+      "historicalFile": "brownfield-sites-historical.geojson",
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/brownfield-land",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=brownfield-land&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2021-12-15",
+        "2025-12-01"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Crown copyright and database right 2026",
+      "checkedAt": "2026-12-09",
+      "description": "Brownfield register sites. Permission status is the status recorded in the dated source, not a live decision feed.",
+      "recommendedDefault": true,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "conservation-areas",
+      "title": "Conservation areas",
+      "dataset": "conservation-area",
+      "file": "conservation-areas.geojson",
+      "featureCount": 34,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/conservation-area",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=conservation-area&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2026-10-10",
+        "2026-10-10"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Historic England 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. The Historic England GIS Data contained in this material was obtained on 9 December 2026. The most publicly available up to date Historic England GIS Data can be obtained from HistoricEngland.org.uk.",
+      "checkedAt": "2026-12-09",
+      "description": "Conservation designations. Planning Data warns that the national dataset is incomplete and may contain duplicates.",
+      "recommendedDefault": true,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "listed-buildings",
+      "title": "Listed buildings",
+      "dataset": "listed-building",
+      "file": "listed-buildings.geojson",
+      "featureCount": 1225,
+      "geometryTypes": [
+        "Point"
+      ],
+      "historicalFeatureCount": 8,
+      "historicalFile": "listed-buildings-historical.geojson",
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/listed-building",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=listed-building&geometry_entity=8600040&geometry_relation=intersects&limit=500",
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=listed-building&geometry_entity=8600040&geometry_relation=intersects&limit=500&offset=500",
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=listed-building&geometry_entity=8600040&geometry_relation=intersects&limit=500&offset=1000"
+      ],
+      "sourceDateRange": [
+        "1952-10-13",
+        "2026-12-09"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Historic England 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. The Historic England GIS Data contained in this material was obtained on 9 December 2026. The most publicly available up to date Historic England GIS Data can be obtained from HistoricEngland.org.uk.",
+      "checkedAt": "2026-12-09",
+      "description": "Listed-building points. A point lies within a listed building and does not define the extent of the listing.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "scheduled-monuments",
+      "title": "Scheduled monuments",
+      "dataset": "scheduled-monument",
+      "file": "scheduled-monuments.geojson",
+      "featureCount": 16,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/scheduled-monument",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=scheduled-monument&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "1990-08-22",
+        "2026-11-03"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Historic England 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. The Historic England GIS Data contained in this material was obtained on 9 December 2026. The most publicly available up to date Historic England GIS Data can be obtained from HistoricEngland.org.uk.",
+      "checkedAt": "2026-12-09",
+      "description": "Scheduled ancient monuments and protected archaeological sites.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "historic-parks-gardens",
+      "title": "Historic parks and gardens",
+      "dataset": "park-and-garden",
+      "file": "historic-parks-gardens.geojson",
+      "featureCount": 6,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/park-and-garden",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=park-and-garden&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2026-10-07",
+        "2026-10-07"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Historic England 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. The Historic England GIS Data contained in this material was obtained on 9 December 2026. The most publicly available up to date Historic England GIS Data can be obtained from HistoricEngland.org.uk.",
+      "checkedAt": "2026-12-09",
+      "description": "Historic England registered parks and gardens.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "local-nature-reserves",
+      "title": "Local nature reserves",
+      "dataset": "local-nature-reserve",
+      "file": "local-nature-reserves.geojson",
+      "featureCount": 8,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/local-nature-reserve",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=local-nature-reserve&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Crown copyright and database right 2026",
+      "checkedAt": "2026-12-09",
+      "description": "Statutorily designated local nature reserves.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "sssi",
+      "title": "Sites of special scientific interest",
+      "dataset": "site-of-special-scientific-interest",
+      "file": "sssi.geojson",
+      "featureCount": 2,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/site-of-special-scientific-interest",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=site-of-special-scientific-interest&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2026-12-01",
+        "2026-12-01"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Natural England copyright. Contains Ordnance Survey data © Crown copyright and database right 2026.",
+      "checkedAt": "2026-12-09",
+      "description": "Nationally protected sites for wildlife or geology. Source boundaries can extend beyond the city.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "ancient-woodland",
+      "title": "Ancient woodland",
+      "dataset": "ancient-woodland",
+      "file": "ancient-woodland.geojson",
+      "featureCount": 20,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/ancient-woodland",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=ancient-woodland&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2026-09-30",
+        "2026-09-30"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Natural England copyright. Contains Ordnance Survey data © Crown copyright and database right 2026.",
+      "checkedAt": "2026-12-09",
+      "description": "Natural England ancient woodland inventory. Source status codes are retained without interpretation.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "national-nature-reserves",
+      "title": "National nature reserves",
+      "dataset": "national-nature-reserve",
+      "file": "national-nature-reserves.geojson",
+      "featureCount": 1,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/national-nature-reserve",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=national-nature-reserve&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Crown copyright and database right 2026",
+      "checkedAt": "2026-12-09",
+      "description": "Areas designated by Natural England as key places for wildlife and natural features.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "national-park",
+      "title": "South Downs National Park",
+      "dataset": "national-park",
+      "file": "national-park.geojson",
+      "featureCount": 1,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/national-park",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=national-park&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2025-12-31",
+        "2025-12-31"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains OS data © Crown copyright and database right 2026",
+      "checkedAt": "2026-12-09",
+      "description": "ONS administrative boundary of the South Downs National Park. The full native boundary extends beyond the city.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "air-quality-management-areas",
+      "title": "Air quality management areas",
+      "dataset": "air-quality-management-area",
+      "file": "air-quality-management-areas.geojson",
+      "featureCount": 6,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/air-quality-management-area",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=air-quality-management-area&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Crown copyright and database rights 2026 licenced under Defra's Public Sector Mapping Agreement with Ordnance Survey (licence No. 100022861)",
+      "checkedAt": "2026-12-09",
+      "description": "Air quality management designations. These polygons do not report current air quality measurements.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "heritage-at-risk-snapshot",
+      "title": "Heritage at risk — register snapshot",
+      "dataset": "heritage-at-risk",
+      "file": "heritage-at-risk-snapshot.geojson",
+      "featureCount": 21,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/heritage-at-risk",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=heritage-at-risk&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2021-12-01",
+        "2025-09-30"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Historic England 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. The Historic England GIS Data contained in this material was obtained on 9 December 2026. The most publicly available up to date Historic England GIS Data can be obtained from HistoricEngland.org.uk.",
+      "checkedAt": "2026-12-09",
+      "description": "Historic England Heritage at Risk register snapshot. Planning Data last found new data in September 2025; check the linked register for current condition.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "special-areas-of-conservation",
+      "title": "Special areas of conservation",
+      "dataset": "special-area-of-conservation",
+      "file": "special-areas-of-conservation.geojson",
+      "featureCount": 1,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/special-area-of-conservation",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=special-area-of-conservation&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2024-09-18",
+        "2024-09-18"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Natural England copyright. Contains Ordnance Survey data © Crown copyright and database right 2026.",
+      "checkedAt": "2026-12-09",
+      "description": "Natural England special areas of conservation. Source boundaries may extend beyond the city.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "nature-improvement-areas",
+      "title": "Nature improvement areas",
+      "dataset": "nature-improvement-area",
+      "file": "nature-improvement-areas.geojson",
+      "featureCount": 1,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/nature-improvement-area",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=nature-improvement-area&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2024-07-17",
+        "2024-07-17"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Natural England copyright. Contains Ordnance Survey data © Crown copyright and database right 2026.",
+      "checkedAt": "2026-12-09",
+      "description": "Natural England landscape-scale nature improvement area. The full native boundary extends beyond the city.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "flood-risk-zones-2023",
+      "title": "Flood risk zones — 2023 snapshot",
+      "dataset": "flood-risk-zone",
+      "file": "flood-risk-zones-2023.geojson",
+      "featureCount": 7,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/flood-risk-zone",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=flood-risk-zone&geometry_entity=8600040&geometry_relation=intersects&limit=500"
+      ],
+      "sourceDateRange": [
+        "2023-08-24",
+        "2023-08-24"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "© Crown copyright and database right 2026",
+      "checkedAt": "2026-12-09",
+      "description": "Historical Environment Agency river and sea flood zones, last source entry 2023-08-24. This is context, not a live flood warning or current assessment.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    },
+    {
+      "id": "city-boundary",
+      "title": "Brighton & Hove boundary",
+      "dataset": "local-authority-district",
+      "file": "city-boundary.geojson",
+      "featureCount": 1,
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "historicalFeatureCount": 0,
+      "historicalFile": null,
+      "sourceUrl": "https://www.planning.data.gov.uk/dataset/local-authority-district",
+      "downloadUrls": [
+        "https://www.planning.data.gov.uk/entity.geojson?dataset=local-authority-district&reference=E06000043&limit=10"
+      ],
+      "sourceDateRange": [
+        "2026-06-06",
+        "2026-06-06"
+      ],
+      "licence": "Open Government Licence v3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains OS data © Crown copyright and database right 2026",
+      "checkedAt": "2026-12-09",
+      "description": "Official statistical local authority district boundary E06000043.",
+      "recommendedDefault": false,
+      "refreshRecommendation": "Monthly; use period=current or exclude records with end-date. Retain source entry date rather than claiming live updates."
+    }
+  ]
+}

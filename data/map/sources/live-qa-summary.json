@@ -1,0 +1,72 @@
+{
+  "liveUrl": "http://localhost:5173",
+  "pageStatus": 200,
+  "busSamples": {
+    "firstSourceTime": "2026-12-09T19:21:35.017+00:00",
+    "secondSourceTime": "2026-12-09T19:23:14.937+00:00",
+    "changedVehiclePositions": 168,
+    "secondCityVehicles": 181
+  },
+  "railStations": [
+    {
+      "station": "fmr",
+      "departures": 10,
+      "arrivals": 10,
+      "errors": []
+    },
+    {
+      "station": "agt",
+      "departures": 10,
+      "arrivals": 10,
+      "errors": []
+    },
+    {
+      "station": "pld",
+      "departures": 10,
+      "arrivals": 10,
+      "errors": []
+    },
+    {
+      "station": "mcb",
+      "departures": 10,
+      "arrivals": 10,
+      "errors": []
+    },
+    {
+      "station": "hov",
+      "departures": 10,
+      "arrivals": 10,
+      "errors": []
+    },
+    {
+      "station": "btn",
+      "departures": 10,
+      "arrivals": 10,
+      "errors": []
+    },
+    {
+      "station": "lrb",
+      "departures": 10,
+      "arrivals": 10,
+      "errors": []
+    },
+    {
+      "station": "prp",
+      "departures": 10,
+      "arrivals": 10,
+      "errors": []
+    }
+  ],
+  "roadworks": {
+    "active": 64,
+    "planned": 92,
+    "completionUnknown": 17,
+    "activeClosures": 8,
+    "plannedClosures": 7
+  },
+  "feedErrors": [
+    "Brighton Neurodivergent Community could not be checked; its previous dated records were kept."
+  ],
+  "healthLayerRecords": 96,
+  "browserQA": "Unavailable: browser access host offline"
+}

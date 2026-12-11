@@ -1,0 +1,288 @@
+{
+  "checkedAt": "2026-12-10T18:17:38.586018+00:00",
+  "sources": [
+    {
+      "id": "birdcage-official-social-calendar",
+      "title": "The Birdcage · official calendar",
+      "url": "https://birdcagebar.com/events",
+      "licence": "Manually verified factual event title, dates, venue and original link only. No social captions, photos, personal participant information or article text copied. Original publisher retains rights; public social visibility does not establish automated collection or republication permission.",
+      "checkedAt": "2026-12-10T18:17:38.586018+00:00",
+      "refreshMinutes": 1440,
+      "coverage": "Five explicit native occurrences on 11–17 December 2026. Social profiles are verified from the organiser’s public website; dates come from official calendar pages and JSON-LD.",
+      "autoRefreshAllowed": false,
+      "socialUrl": "https://www.instagram.com/birdcagebarbrighton/",
+      "facebookUrl": "https://www.facebook.com/birdcagebar",
+      "manualSnapshot": true
+    },
+    {
+      "id": "bhfood-social-discovery",
+      "title": "Brighton & Hove Food Partnership",
+      "url": "https://bhfood.org.uk/",
+      "licence": "Manually verified factual event title, dates, venue and original link only. No social captions, photos, personal participant information or article text copied. Original publisher retains rights; public social visibility does not establish automated collection or republication permission.",
+      "checkedAt": "2026-12-10T18:17:38.586018+00:00",
+      "refreshMinutes": 1440,
+      "coverage": "One separately dated public booking page for a volunteer/compost-monitor celebration. @btnkitchen organiser profile was identified via an official tourism Instagram embed; event date is verified from organiser’s SimpleTix listing.",
+      "autoRefreshAllowed": false,
+      "socialUrl": "https://www.instagram.com/btnkitchen/",
+      "manualSnapshot": true
+    }
+  ],
+  "items": [
+    {
+      "id": "social-expansion:birdcage:cabaret-with-carmel-fleur7",
+      "kind": "event",
+      "title": "Cabaret with Carmel Fleur",
+      "summary": "Free performance at The Birdcage, Kemptown.",
+      "sourceName": "The Birdcage",
+      "sourceId": "birdcage-official-social-calendar",
+      "sourceUrl": "https://birdcagebar.com/events/cabaret-with-carmel-fleur7",
+      "checkedAt": "2026-12-10T18:17:38.586018+00:00",
+      "startsAt": "2026-12-11T20:00:00+00:00",
+      "endsAt": "2026-12-11T21:00:00+00:00",
+      "datePrecision": "time",
+      "locationName": "The Birdcage · 11–12 Marine Parade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1349755,
+          50.8201012
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1969152",
+      "locationNote": "FSA published premises point for The Birdcage. First-party listing confirms 11–12 Marine Parade; representative venue point, not a stage outline. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "event",
+        "cabaret",
+        "performance",
+        "LGBTQ+"
+      ],
+      "isFree": true,
+      "priceLabel": "Free entry",
+      "ageRestriction": "18+; photo ID may be requested",
+      "collectionMode": "manual-review",
+      "socialDiscoveryMode": "organiser-public-social-links-to-official-calendar",
+      "socialSourceUrl": "https://www.instagram.com/birdcagebarbrighton/",
+      "socialHandle": "@birdcagebarbrighton",
+      "socialPostUrl": null,
+      "nativeOccurrenceVerified": true,
+      "licence": "Manually verified factual event title, dates, venue and original link only. No social captions, photos, personal participant information or article text copied. Original publisher retains rights; public social visibility does not establish automated collection or republication permission.",
+      "attribution": "Event dates and entry from The Birdcage official calendar. Social handle verified from its website; no individual social post was read or copied."
+    },
+    {
+      "id": "social-expansion:birdcage:cabaret-with-dolly-rocket4",
+      "kind": "event",
+      "title": "Cabaret with Dolly Rocket",
+      "summary": "Free performance at The Birdcage, Kemptown.",
+      "sourceName": "The Birdcage",
+      "sourceId": "birdcage-official-social-calendar",
+      "sourceUrl": "https://birdcagebar.com/events/cabaret-with-dolly-rocket4",
+      "checkedAt": "2026-12-10T18:17:38.586018+00:00",
+      "startsAt": "2026-12-11T22:00:00+00:00",
+      "endsAt": "2026-12-11T23:00:00+00:00",
+      "datePrecision": "time",
+      "locationName": "The Birdcage · 11–12 Marine Parade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1349755,
+          50.8201012
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1969152",
+      "locationNote": "FSA published premises point for The Birdcage. First-party listing confirms 11–12 Marine Parade; representative venue point, not a stage outline. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "event",
+        "cabaret",
+        "performance",
+        "LGBTQ+"
+      ],
+      "isFree": true,
+      "priceLabel": "Free entry",
+      "ageRestriction": "18+; photo ID may be requested",
+      "collectionMode": "manual-review",
+      "socialDiscoveryMode": "organiser-public-social-links-to-official-calendar",
+      "socialSourceUrl": "https://www.instagram.com/birdcagebarbrighton/",
+      "socialHandle": "@birdcagebarbrighton",
+      "socialPostUrl": null,
+      "nativeOccurrenceVerified": true,
+      "licence": "Manually verified factual event title, dates, venue and original link only. No social captions, photos, personal participant information or article text copied. Original publisher retains rights; public social visibility does not establish automated collection or republication permission.",
+      "attribution": "Event dates and entry from The Birdcage official calendar. Social handle verified from its website; no individual social post was read or copied."
+    },
+    {
+      "id": "social-expansion:birdcage:brighton-queer-social-2026-12-14",
+      "kind": "activity",
+      "title": "Brighton Queer Social & Movie Night",
+      "summary": "Queer community social and film evening at The Birdcage.",
+      "sourceName": "The Birdcage",
+      "sourceId": "birdcage-official-social-calendar",
+      "sourceUrl": "https://birdcagebar.com/events/brighton-queer-social-2026-12-14",
+      "checkedAt": "2026-12-10T18:17:38.586018+00:00",
+      "startsAt": "2026-12-14T19:00:00+00:00",
+      "endsAt": "2026-12-14T22:00:00+00:00",
+      "datePrecision": "time",
+      "locationName": "The Birdcage · 11–12 Marine Parade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1349755,
+          50.8201012
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1969152",
+      "locationNote": "FSA published premises point for The Birdcage. First-party listing confirms 11–12 Marine Parade; representative venue point, not a stage outline. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "meetup",
+        "social",
+        "film",
+        "LGBTQ+"
+      ],
+      "isFree": true,
+      "priceLabel": "Free entry",
+      "ageRestriction": "18+; photo ID may be requested",
+      "collectionMode": "manual-review",
+      "socialDiscoveryMode": "organiser-public-social-links-to-official-calendar",
+      "socialSourceUrl": "https://www.instagram.com/birdcagebarbrighton/",
+      "socialHandle": "@birdcagebarbrighton",
+      "socialPostUrl": null,
+      "nativeOccurrenceVerified": true,
+      "licence": "Manually verified factual event title, dates, venue and original link only. No social captions, photos, personal participant information or article text copied. Original publisher retains rights; public social visibility does not establish automated collection or republication permission.",
+      "attribution": "Event dates and entry from The Birdcage official calendar. Social handle verified from its website; no individual social post was read or copied.",
+      "communityActivity": true,
+      "markerIcon": "meetup"
+    },
+    {
+      "id": "social-expansion:birdcage:cue-the-music8",
+      "kind": "event",
+      "title": "Cue The Music",
+      "summary": "Free performance at The Birdcage, Kemptown.",
+      "sourceName": "The Birdcage",
+      "sourceId": "birdcage-official-social-calendar",
+      "sourceUrl": "https://birdcagebar.com/events/cue-the-music8",
+      "checkedAt": "2026-12-10T18:17:38.586018+00:00",
+      "startsAt": "2026-12-16T20:30:00+00:00",
+      "endsAt": "2026-12-16T21:30:00+00:00",
+      "datePrecision": "time",
+      "locationName": "The Birdcage · 11–12 Marine Parade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1349755,
+          50.8201012
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1969152",
+      "locationNote": "FSA published premises point for The Birdcage. First-party listing confirms 11–12 Marine Parade; representative venue point, not a stage outline. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "event",
+        "cabaret",
+        "performance",
+        "LGBTQ+"
+      ],
+      "isFree": true,
+      "priceLabel": "Free entry",
+      "ageRestriction": "18+; photo ID may be requested",
+      "collectionMode": "manual-review",
+      "socialDiscoveryMode": "organiser-public-social-links-to-official-calendar",
+      "socialSourceUrl": "https://www.instagram.com/birdcagebarbrighton/",
+      "socialHandle": "@birdcagebarbrighton",
+      "socialPostUrl": null,
+      "nativeOccurrenceVerified": true,
+      "licence": "Manually verified factual event title, dates, venue and original link only. No social captions, photos, personal participant information or article text copied. Original publisher retains rights; public social visibility does not establish automated collection or republication permission.",
+      "attribution": "Event dates and entry from The Birdcage official calendar. Social handle verified from its website; no individual social post was read or copied."
+    },
+    {
+      "id": "social-expansion:birdcage:cabaret-with-marsha-mallow8",
+      "kind": "event",
+      "title": "Cabaret with Marsha Mallow",
+      "summary": "Free performance at The Birdcage, Kemptown.",
+      "sourceName": "The Birdcage",
+      "sourceId": "birdcage-official-social-calendar",
+      "sourceUrl": "https://birdcagebar.com/events/cabaret-with-marsha-mallow8",
+      "checkedAt": "2026-12-10T18:17:38.586018+00:00",
+      "startsAt": "2026-12-17T20:30:00+00:00",
+      "endsAt": "2026-12-17T21:30:00+00:00",
+      "datePrecision": "time",
+      "locationName": "The Birdcage · 11–12 Marine Parade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1349755,
+          50.8201012
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1969152",
+      "locationNote": "FSA published premises point for The Birdcage. First-party listing confirms 11–12 Marine Parade; representative venue point, not a stage outline. Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "event",
+        "cabaret",
+        "performance",
+        "LGBTQ+"
+      ],
+      "isFree": true,
+      "priceLabel": "Free entry",
+      "ageRestriction": "18+; photo ID may be requested",
+      "collectionMode": "manual-review",
+      "socialDiscoveryMode": "organiser-public-social-links-to-official-calendar",
+      "socialSourceUrl": "https://www.instagram.com/birdcagebarbrighton/",
+      "socialHandle": "@birdcagebarbrighton",
+      "socialPostUrl": null,
+      "nativeOccurrenceVerified": true,
+      "licence": "Manually verified factual event title, dates, venue and original link only. No social captions, photos, personal participant information or article text copied. Original publisher retains rights; public social visibility does not establish automated collection or republication permission.",
+      "attribution": "Event dates and entry from The Birdcage official calendar. Social handle verified from its website; no individual social post was read or copied."
+    },
+    {
+      "id": "social-expansion:bhfood:community-composters:2026-12-16",
+      "kind": "activity",
+      "title": "Community Composters Festive Party",
+      "summary": "Volunteer celebration for community compost monitors. Free RSVP requested.",
+      "sourceName": "Brighton & Hove Food Partnership",
+      "sourceId": "bhfood-social-discovery",
+      "sourceUrl": "https://www.simpletix.com/e/community-composters-festive-party-tickets-301018",
+      "checkedAt": "2026-12-10T18:17:38.586018+00:00",
+      "startsAt": "2026-12-16T18:30:00Z",
+      "endsAt": "2026-12-16T20:30:00Z",
+      "datePrecision": "time",
+      "locationName": "Community Kitchen · 113 Queens Road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1422295,
+          50.8258468
+        ]
+      },
+      "locationSourceUrl": "https://ratings.food.gov.uk/business/1382344",
+      "primaryVenueUrl": "https://bhfood.org.uk/venue/how-to-find-the-community-kitchen/",
+      "locationNote": "FSA published Brighton And Hove Food Partnership premises geocode. Official venue page confirms Community Kitchen at 113 Queens Road. Representative premises point; Food Standards Agency open data, OGL v3.",
+      "tags": [
+        "meetup",
+        "volunteering",
+        "community composting",
+        "food",
+        "Christmas"
+      ],
+      "isFree": true,
+      "priceLabel": "Free ticket / RSVP requested",
+      "audience": "Community compost monitors and volunteers",
+      "eligibility": "Volunteer celebration; confirm eligibility with organiser before attending.",
+      "bookingRequired": true,
+      "collectionMode": "manual-review",
+      "socialDiscoveryMode": "public-organiser-profile-discovery-then-official-booking-verification",
+      "socialSourceUrl": "https://www.instagram.com/btnkitchen/",
+      "socialHandle": "@btnkitchen",
+      "socialPostUrl": null,
+      "relatedOrganiserPostUrl": "https://www.instagram.com/p/DfQB-6QF-ud/",
+      "relatedOrganiserPostEvidenceUrl": "https://www.visitbrighton.com/blog/read/2026/12/christmas-events-in-brighton-b366",
+      "nativeOccurrenceVerified": true,
+      "licence": "Manually verified factual event title, dates, venue and original link only. No social captions, photos, personal participant information or article text copied. Original publisher retains rights; public social visibility does not establish automated collection or republication permission.",
+      "attribution": "Event date, audience and venue from Brighton & Hove Food Partnership’s public SimpleTix booking page. @btnkitchen profile identified via official VisitBrighton embed; that generic party post is not claimed to advertise this particular volunteer event.",
+      "communityActivity": true,
+      "markerIcon": "meetup"
+    }
+  ],
+  "coverage": [
+    "Six separately verified occurrences on 11–17 December 2026, with four performances and two meetups. Each occurs once in one category. No invented recurrence.",
+    "Blocked Instagram/Facebook profiles were not retried, logged into or scraped. Organiser booking pages provide event dates and venues.",
+    "The four requested profile candidates are catalogued separately where no actual current dated occurrence was verifiable.",
+    "Exact embedded Instagram post references are retained in source audit; unknown publication dates remain unknown. Generic organiser posts are not passed off as specific event announcements."
+  ]
+}

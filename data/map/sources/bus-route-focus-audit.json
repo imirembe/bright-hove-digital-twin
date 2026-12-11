@@ -1,0 +1,109 @@
+{
+  "checkedAt": "2026-12-10T14:16:55.338560+00:00",
+  "zipBytes": 5347889,
+  "sha256": "cc94cb7c328adbbf7529eb3322476ed1d9024652d79475d4072669c258435fcb",
+  "GTFSsourceUrl": "https://data.discoverpassenger.com/operator/brightonhove/dataset/current/download/gtfs",
+  "nocSourceUrl": "https://www.travelinedata.org.uk/noc/api/1.0/nocrecords.xml",
+  "agencies": [
+    {
+      "agency_id": "BH",
+      "agency_name": "Brighton & Hove",
+      "agency_url": "https://www.BH.co.uk",
+      "agency_timezone": "Europe/London",
+      "agency_lang": "en",
+      "agency_phone": "",
+      "agency_fare_url": ""
+    },
+    {
+      "agency_id": "COMT",
+      "agency_name": "Compass Travel (Sussex) Ltd",
+      "agency_url": "https://www.COMT.co.uk",
+      "agency_timezone": "Europe/London",
+      "agency_lang": "en",
+      "agency_phone": "",
+      "agency_fare_url": ""
+    },
+    {
+      "agency_id": "MB",
+      "agency_name": "Metrobus",
+      "agency_url": "https://www.MB.co.uk",
+      "agency_timezone": "Europe/London",
+      "agency_lang": "en",
+      "agency_phone": "",
+      "agency_fare_url": ""
+    }
+  ],
+  "nocRecords": [
+    {
+      "NOCCODE": "BHBC",
+      "OperatorPublicName": "Brighton & Hove Bus and Coach Company",
+      "VOSA_PSVLicenseName": "Brighton & Hove Bus & Coach Co Ltd",
+      "OpId": "135778",
+      "DateCeased": null
+    },
+    {
+      "NOCCODE": "COMT",
+      "OperatorPublicName": "Compass Travel",
+      "VOSA_PSVLicenseName": "Compass Travel (Sussex) Ltd",
+      "OpId": "136005",
+      "DateCeased": null
+    },
+    {
+      "NOCCODE": "METR",
+      "OperatorPublicName": "Metrobus",
+      "VOSA_PSVLicenseName": "Metrobus Ltd",
+      "OpId": "137122",
+      "DateCeased": null
+    }
+  ],
+  "agencyToBodsOperatorRef": {
+    "BH": "BHBC",
+    "COMT": "COMT",
+    "MB": "METR"
+  },
+  "route52": {
+    "routes": [
+      {
+        "route_id": "COMT:52",
+        "agency_id": "COMT",
+        "route_short_name": "52",
+        "route_long_name": "",
+        "route_desc": "",
+        "route_type": "3",
+        "route_url": "",
+        "route_color": "FFFFFF",
+        "route_text_color": "000000"
+      }
+    ],
+    "activeDate": "2026-12-10",
+    "activeTrips": 33,
+    "activeShapes": 9,
+    "activeHeadsigns": [
+      "Ladies' Mile",
+      "Patcham",
+      "West Blatchington",
+      "Woodingdean "
+    ],
+    "directionIds": {
+      "0": 16,
+      "1": 17
+    },
+    "officialServiceUrl": "https://www.buses.co.uk/services/COMT/52",
+    "officialOperatorStatement": "Citybuzz service operated by Compass Travel",
+    "separate52AInCurrentGTFS": false
+  },
+  "cautions": [
+    "GTFS agency URLs www.BH.co.uk/www.COMT.co.uk/www.MB.co.uk are placeholders; do not use them as operator website links.",
+    "COMT52 route_colorFFFFFF is white: apply a visible fallback colour for route display.",
+    "CurrentGTFSroute52 includes school-tripvariations but no route52A row; do not invent a52Aline.",
+    "GTFSdirection0/1 are schedule identifiers, not a verified mapping to BODSinbound/outbound; use reported destination and bearing."
+  ],
+  "implementation": {
+    "currentRoutes": 76,
+    "liveCheckedAt": "2026-12-10T14:19:43.968Z",
+    "fleetPresentation": "All vehicles retain full opacity; selected operator and route are highlighted together.",
+    "routeSwitching": "Operator-aware route identity; selected vehicle directly determines scheduled lines.",
+    "tests": 113,
+    "visualVerification": "Unavailable: browser access host offline"
+  }
+}

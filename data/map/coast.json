@@ -1,0 +1,2104 @@
+{
+  "checkedAt": "2026-12-09T19:21:59.354Z",
+  "observations": [
+    {
+      "id": "ea-sea-level-E71739",
+      "title": "Newhaven",
+      "kind": "observed-sea-level",
+      "source": "Environment Agency",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.057004,
+          50.781775
+        ]
+      },
+      "stationId": "E71739",
+      "measureId": "E71739-level-tidal_level-Mean-15_min-mAOD",
+      "sourceUrl": "https://environment.data.gov.uk/flood-monitoring/id/stations/E71739.html",
+      "apiUrl": "https://environment.data.gov.uk/flood-monitoring/id/stations/E71739/measures",
+      "historyApiUrl": "https://environment.data.gov.uk/flood-monitoring/id/stations/E71739/readings?today&_sorted&_limit=150",
+      "measureUrl": "https://environment.data.gov.uk/flood-monitoring/id/measures/E71739-level-tidal_level-Mean-15_min-mAOD",
+      "observedAt": "2026-12-09T18:45:00Z",
+      "value": -1.585,
+      "unit": "mAOD",
+      "unitLabel": "metres above Ordnance Datum (Newlyn)",
+      "datum": "Ordnance Datum Newlyn",
+      "datumCode": "mAOD",
+      "valueType": "mean",
+      "periodSeconds": 900,
+      "description": "Observed 15-minute mean sea level at the nearby Newhaven gauge. This is not a Brighton reading or a tide prediction.",
+      "locationNote": "Nearby coastal gauge outside Brighton & Hove; show at its published coordinates.",
+      "checkedAt": "2026-12-09T19:21:59.354Z",
+      "refreshSeconds": 900,
+      "staleAfterSeconds": 3600,
+      "licence": "OGL-3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "This uses Environment Agency tide gauge data from the real-time data API (Beta)",
+      "history": [
+        {
+          "observedAt": "2026-12-08T07:30:00Z",
+          "value": -0.026
+        },
+        {
+          "observedAt": "2026-12-08T07:45:00Z",
+          "value": 0.3
+        },
+        {
+          "observedAt": "2026-12-08T08:00:00Z",
+          "value": 0.622
+        },
+        {
+          "observedAt": "2026-12-08T08:15:00Z",
+          "value": 0.962
+        },
+        {
+          "observedAt": "2026-12-08T08:30:00Z",
+          "value": 1.3
+        },
+        {
+          "observedAt": "2026-12-08T08:45:00Z",
+          "value": 1.633
+        },
+        {
+          "observedAt": "2026-12-08T09:00:00Z",
+          "value": 1.933
+        },
+        {
+          "observedAt": "2026-12-08T09:15:00Z",
+          "value": 2.182
+        },
+        {
+          "observedAt": "2026-12-08T09:30:00Z",
+          "value": 2.376
+        },
+        {
+          "observedAt": "2026-12-08T09:45:00Z",
+          "value": 2.511
+        },
+        {
+          "observedAt": "2026-12-08T10:00:00Z",
+          "value": 2.604
+        },
+        {
+          "observedAt": "2026-12-08T10:15:00Z",
+          "value": 2.643
+        },
+        {
+          "observedAt": "2026-12-08T10:30:00Z",
+          "value": 2.652
+        },
+        {
+          "observedAt": "2026-12-08T10:45:00Z",
+          "value": 2.624
+        },
+        {
+          "observedAt": "2026-12-08T11:00:00Z",
+          "value": 2.559
+        },
+        {
+          "observedAt": "2026-12-08T11:15:00Z",
+          "value": 2.459
+        },
+        {
+          "observedAt": "2026-12-08T11:30:00Z",
+          "value": 2.314
+        },
+        {
+          "observedAt": "2026-12-08T11:45:00Z",
+          "value": 2.13
+        },
+        {
+          "observedAt": "2026-12-08T12:00:00Z",
+          "value": 1.91
+        },
+        {
+          "observedAt": "2026-12-08T12:15:00Z",
+          "value": 1.648
+        },
+        {
+          "observedAt": "2026-12-08T12:30:00Z",
+          "value": 1.383
+        },
+        {
+          "observedAt": "2026-12-08T12:45:00Z",
+          "value": 1.109
+        },
+        {
+          "observedAt": "2026-12-08T13:00:00Z",
+          "value": 0.838
+        },
+        {
+          "observedAt": "2026-12-08T13:15:00Z",
+          "value": 0.534
+        },
+        {
+          "observedAt": "2026-12-08T13:30:00Z",
+          "value": 0.236
+        },
+        {
+          "observedAt": "2026-12-08T13:45:00Z",
+          "value": -0.063
+        },
+        {
+          "observedAt": "2026-12-08T14:00:00Z",
+          "value": -0.363
+        },
+        {
+          "observedAt": "2026-12-08T14:15:00Z",
+          "value": -0.645
+        },
+        {
+          "observedAt": "2026-12-08T14:30:00Z",
+          "value": -0.927
+        },
+        {
+          "observedAt": "2026-12-08T14:45:00Z",
+          "value": -1.184
+        },
+        {
+          "observedAt": "2026-12-08T15:00:00Z",
+          "value": -1.434
+        },
+        {
+          "observedAt": "2026-12-08T15:15:00Z",
+          "value": -1.657
+        },
+        {
+          "observedAt": "2026-12-08T15:30:00Z",
+          "value": -1.846
+        },
+        {
+          "observedAt": "2026-12-08T15:45:00Z",
+          "value": -1.995
+        },
+        {
+          "observedAt": "2026-12-08T16:00:00Z",
+          "value": -2.118
+        },
+        {
+          "observedAt": "2026-12-08T16:15:00Z",
+          "value": -2.209
+        },
+        {
+          "observedAt": "2026-12-08T16:30:00Z",
+          "value": -2.288
+        },
+        {
+          "observedAt": "2026-12-08T16:45:00Z",
+          "value": -2.329
+        },
+        {
+          "observedAt": "2026-12-08T17:00:00Z",
+          "value": -2.335
+        },
+        {
+          "observedAt": "2026-12-08T17:15:00Z",
+          "value": -2.294
+        },
+        {
+          "observedAt": "2026-12-08T17:30:00Z",
+          "value": -2.206
+        },
+        {
+          "observedAt": "2026-12-08T17:45:00Z",
+          "value": -2.095
+        },
+        {
+          "observedAt": "2026-12-08T18:00:00Z",
+          "value": -1.932
+        },
+        {
+          "observedAt": "2026-12-08T18:15:00Z",
+          "value": -1.756
+        },
+        {
+          "observedAt": "2026-12-08T18:30:00Z",
+          "value": -1.559
+        },
+        {
+          "observedAt": "2026-12-08T18:45:00Z",
+          "value": -1.356
+        },
+        {
+          "observedAt": "2026-12-08T19:00:00Z",
+          "value": -1.135
+        },
+        {
+          "observedAt": "2026-12-08T19:15:00Z",
+          "value": -0.878
+        },
+        {
+          "observedAt": "2026-12-08T19:30:00Z",
+          "value": -0.595
+        },
+        {
+          "observedAt": "2026-12-08T19:45:00Z",
+          "value": -0.292
+        },
+        {
+          "observedAt": "2026-12-08T20:00:00Z",
+          "value": 0.035
+        },
+        {
+          "observedAt": "2026-12-08T20:15:00Z",
+          "value": 0.364
+        },
+        {
+          "observedAt": "2026-12-08T20:30:00Z",
+          "value": 0.708
+        },
+        {
+          "observedAt": "2026-12-08T20:45:00Z",
+          "value": 1.061
+        },
+        {
+          "observedAt": "2026-12-08T21:00:00Z",
+          "value": 1.399
+        },
+        {
+          "observedAt": "2026-12-08T21:15:00Z",
+          "value": 1.728
+        },
+        {
+          "observedAt": "2026-12-08T21:30:00Z",
+          "value": 2
+        },
+        {
+          "observedAt": "2026-12-08T21:45:00Z",
+          "value": 2.229
+        },
+        {
+          "observedAt": "2026-12-08T22:00:00Z",
+          "value": 2.388
+        },
+        {
+          "observedAt": "2026-12-08T22:15:00Z",
+          "value": 2.494
+        },
+        {
+          "observedAt": "2026-12-08T22:30:00Z",
+          "value": 2.572
+        },
+        {
+          "observedAt": "2026-12-08T22:45:00Z",
+          "value": 2.601
+        },
+        {
+          "observedAt": "2026-12-08T23:00:00Z",
+          "value": 2.586
+        },
+        {
+          "observedAt": "2026-12-08T23:15:00Z",
+          "value": 2.553
+        },
+        {
+          "observedAt": "2026-12-08T23:30:00Z",
+          "value": 2.465
+        },
+        {
+          "observedAt": "2026-12-08T23:45:00Z",
+          "value": 2.344
+        },
+        {
+          "observedAt": "2026-12-09T00:00:00Z",
+          "value": 2.19
+        },
+        {
+          "observedAt": "2026-12-09T00:15:00Z",
+          "value": 1.98
+        },
+        {
+          "observedAt": "2026-12-09T00:30:00Z",
+          "value": 1.751
+        },
+        {
+          "observedAt": "2026-12-09T00:45:00Z",
+          "value": 1.51
+        },
+        {
+          "observedAt": "2026-12-09T01:00:00Z",
+          "value": 1.234
+        },
+        {
+          "observedAt": "2026-12-09T01:15:00Z",
+          "value": 0.963
+        },
+        {
+          "observedAt": "2026-12-09T01:30:00Z",
+          "value": 0.689
+        },
+        {
+          "observedAt": "2026-12-09T01:45:00Z",
+          "value": 0.399
+        },
+        {
+          "observedAt": "2026-12-09T02:00:00Z",
+          "value": 0.105
+        },
+        {
+          "observedAt": "2026-12-09T02:15:00Z",
+          "value": -0.202
+        },
+        {
+          "observedAt": "2026-12-09T02:30:00Z",
+          "value": -0.476
+        },
+        {
+          "observedAt": "2026-12-09T02:45:00Z",
+          "value": -0.753
+        },
+        {
+          "observedAt": "2026-12-09T03:00:00Z",
+          "value": -1.007
+        },
+        {
+          "observedAt": "2026-12-09T03:15:00Z",
+          "value": -1.249
+        },
+        {
+          "observedAt": "2026-12-09T03:30:00Z",
+          "value": -1.491
+        },
+        {
+          "observedAt": "2026-12-09T03:45:00Z",
+          "value": -1.68
+        },
+        {
+          "observedAt": "2026-12-09T04:00:00Z",
+          "value": -1.828
+        },
+        {
+          "observedAt": "2026-12-09T04:15:00Z",
+          "value": -1.967
+        },
+        {
+          "observedAt": "2026-12-09T04:30:00Z",
+          "value": -2.063
+        },
+        {
+          "observedAt": "2026-12-09T04:45:00Z",
+          "value": -2.121
+        },
+        {
+          "observedAt": "2026-12-09T05:00:00Z",
+          "value": -2.17
+        },
+        {
+          "observedAt": "2026-12-09T05:15:00Z",
+          "value": -2.179
+        },
+        {
+          "observedAt": "2026-12-09T05:30:00Z",
+          "value": -2.139
+        },
+        {
+          "observedAt": "2026-12-09T05:45:00Z",
+          "value": -2.042
+        },
+        {
+          "observedAt": "2026-12-09T06:00:00Z",
+          "value": -1.921
+        },
+        {
+          "observedAt": "2026-12-09T06:15:00Z",
+          "value": -1.766
+        },
+        {
+          "observedAt": "2026-12-09T06:30:00Z",
+          "value": -1.584
+        },
+        {
+          "observedAt": "2026-12-09T06:45:00Z",
+          "value": -1.396
+        },
+        {
+          "observedAt": "2026-12-09T07:00:00Z",
+          "value": -1.175
+        },
+        {
+          "observedAt": "2026-12-09T07:15:00Z",
+          "value": -0.956
+        },
+        {
+          "observedAt": "2026-12-09T07:30:00Z",
+          "value": -0.692
+        },
+        {
+          "observedAt": "2026-12-09T07:45:00Z",
+          "value": -0.392
+        },
+        {
+          "observedAt": "2026-12-09T08:00:00Z",
+          "value": -0.055
+        },
+        {
+          "observedAt": "2026-12-09T08:15:00Z",
+          "value": 0.273
+        },
+        {
+          "observedAt": "2026-12-09T08:30:00Z",
+          "value": 0.618
+        },
+        {
+          "observedAt": "2026-12-09T08:45:00Z",
+          "value": 0.973
+        },
+        {
+          "observedAt": "2026-12-09T09:00:00Z",
+          "value": 1.307
+        },
+        {
+          "observedAt": "2026-12-09T09:15:00Z",
+          "value": 1.682
+        },
+        {
+          "observedAt": "2026-12-09T09:30:00Z",
+          "value": 2.004
+        },
+        {
+          "observedAt": "2026-12-09T09:45:00Z",
+          "value": 2.295
+        },
+        {
+          "observedAt": "2026-12-09T10:00:00Z",
+          "value": 2.51
+        },
+        {
+          "observedAt": "2026-12-09T10:15:00Z",
+          "value": 2.674
+        },
+        {
+          "observedAt": "2026-12-09T10:30:00Z",
+          "value": 2.771
+        },
+        {
+          "observedAt": "2026-12-09T10:45:00Z",
+          "value": 2.849
+        },
+        {
+          "observedAt": "2026-12-09T11:00:00Z",
+          "value": 2.882
+        },
+        {
+          "observedAt": "2026-12-09T11:15:00Z",
+          "value": 2.879
+        },
+        {
+          "observedAt": "2026-12-09T11:30:00Z",
+          "value": 2.835
+        },
+        {
+          "observedAt": "2026-12-09T11:45:00Z",
+          "value": 2.73
+        },
+        {
+          "observedAt": "2026-12-09T12:00:00Z",
+          "value": 2.606
+        },
+        {
+          "observedAt": "2026-12-09T12:15:00Z",
+          "value": 2.438
+        },
+        {
+          "observedAt": "2026-12-09T12:30:00Z",
+          "value": 2.228
+        },
+        {
+          "observedAt": "2026-12-09T12:45:00Z",
+          "value": 1.999
+        },
+        {
+          "observedAt": "2026-12-09T13:00:00Z",
+          "value": 1.737
+        },
+        {
+          "observedAt": "2026-12-09T13:15:00Z",
+          "value": 1.46
+        },
+        {
+          "observedAt": "2026-12-09T13:30:00Z",
+          "value": 1.176
+        },
+        {
+          "observedAt": "2026-12-09T13:45:00Z",
+          "value": 0.901
+        },
+        {
+          "observedAt": "2026-12-09T14:00:00Z",
+          "value": 0.609
+        },
+        {
+          "observedAt": "2026-12-09T14:15:00Z",
+          "value": 0.311
+        },
+        {
+          "observedAt": "2026-12-09T14:30:00Z",
+          "value": -0.001
+        },
+        {
+          "observedAt": "2026-12-09T14:45:00Z",
+          "value": -0.292
+        },
+        {
+          "observedAt": "2026-12-09T15:00:00Z",
+          "value": -0.566
+        },
+        {
+          "observedAt": "2026-12-09T15:15:00Z",
+          "value": -0.817
+        },
+        {
+          "observedAt": "2026-12-09T15:30:00Z",
+          "value": -1.077
+        },
+        {
+          "observedAt": "2026-12-09T15:45:00Z",
+          "value": -1.304
+        },
+        {
+          "observedAt": "2026-12-09T16:00:00Z",
+          "value": -1.501
+        },
+        {
+          "observedAt": "2026-12-09T16:15:00Z",
+          "value": -1.671
+        },
+        {
+          "observedAt": "2026-12-09T16:30:00Z",
+          "value": -1.798
+        },
+        {
+          "observedAt": "2026-12-09T16:45:00Z",
+          "value": -1.911
+        },
+        {
+          "observedAt": "2026-12-09T17:00:00Z",
+          "value": -1.99
+        },
+        {
+          "observedAt": "2026-12-09T17:15:00Z",
+          "value": -2.043
+        },
+        {
+          "observedAt": "2026-12-09T17:30:00Z",
+          "value": -2.071
+        },
+        {
+          "observedAt": "2026-12-09T17:45:00Z",
+          "value": -2.06
+        },
+        {
+          "observedAt": "2026-12-09T18:00:00Z",
+          "value": -1.994
+        },
+        {
+          "observedAt": "2026-12-09T18:15:00Z",
+          "value": -1.883
+        },
+        {
+          "observedAt": "2026-12-09T18:30:00Z",
+          "value": -1.753
+        },
+        {
+          "observedAt": "2026-12-09T18:45:00Z",
+          "value": -1.585
+        }
+      ]
+    },
+    {
+      "id": "ea-sea-level-E8980",
+      "title": "Shoreham Harbour",
+      "kind": "observed-sea-level",
+      "source": "Environment Agency",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.24883,
+          50.828848
+        ]
+      },
+      "stationId": "E8980",
+      "measureId": "E8980-level-tidal_level-i-15_min-mAOD",
+      "sourceUrl": "https://environment.data.gov.uk/flood-monitoring/id/stations/E8980.html",
+      "apiUrl": "https://environment.data.gov.uk/flood-monitoring/id/stations/E8980/measures",
+      "historyApiUrl": "https://environment.data.gov.uk/flood-monitoring/id/stations/E8980/readings?today&_sorted&_limit=150",
+      "measureUrl": "https://environment.data.gov.uk/flood-monitoring/id/measures/E8980-level-tidal_level-i-15_min-mAOD",
+      "observedAt": "2026-12-09T19:00:00Z",
+      "value": -1.25,
+      "unit": "mAOD",
+      "unitLabel": "metres above Ordnance Datum (Newlyn)",
+      "datum": "Ordnance Datum Newlyn",
+      "datumCode": "mAOD",
+      "valueType": "instantaneous",
+      "periodSeconds": 900,
+      "description": "Observed instantaneous tidal level at Shoreham Harbour on the River Adur. This is not a Brighton reading or a tide prediction.",
+      "locationNote": "Nearby coastal gauge outside Brighton & Hove; show at its published coordinates.",
+      "checkedAt": "2026-12-09T19:21:59.354Z",
+      "refreshSeconds": 900,
+      "staleAfterSeconds": 3600,
+      "licence": "OGL-3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "This uses Environment Agency flood and river level data from the real-time data API (Beta)",
+      "history": [
+        {
+          "observedAt": "2026-12-08T07:30:00Z",
+          "value": -0.003
+        },
+        {
+          "observedAt": "2026-12-08T07:45:00Z",
+          "value": 0.329
+        },
+        {
+          "observedAt": "2026-12-08T08:00:00Z",
+          "value": 0.609
+        },
+        {
+          "observedAt": "2026-12-08T08:15:00Z",
+          "value": 0.881
+        },
+        {
+          "observedAt": "2026-12-08T08:30:00Z",
+          "value": 1.214
+        },
+        {
+          "observedAt": "2026-12-08T08:45:00Z",
+          "value": 1.435
+        },
+        {
+          "observedAt": "2026-12-08T09:00:00Z",
+          "value": 1.732
+        },
+        {
+          "observedAt": "2026-12-08T09:15:00Z",
+          "value": 2.012
+        },
+        {
+          "observedAt": "2026-12-08T09:30:00Z",
+          "value": 2.231
+        },
+        {
+          "observedAt": "2026-12-08T09:45:00Z",
+          "value": 2.379
+        },
+        {
+          "observedAt": "2026-12-08T10:00:00Z",
+          "value": 2.453
+        },
+        {
+          "observedAt": "2026-12-08T10:15:00Z",
+          "value": 2.525
+        },
+        {
+          "observedAt": "2026-12-08T10:30:00Z",
+          "value": 2.495
+        },
+        {
+          "observedAt": "2026-12-08T10:45:00Z",
+          "value": 2.468
+        },
+        {
+          "observedAt": "2026-12-08T11:00:00Z",
+          "value": 2.436
+        },
+        {
+          "observedAt": "2026-12-08T11:15:00Z",
+          "value": 2.35
+        },
+        {
+          "observedAt": "2026-12-08T11:30:00Z",
+          "value": 2.26
+        },
+        {
+          "observedAt": "2026-12-08T11:45:00Z",
+          "value": 2.06
+        },
+        {
+          "observedAt": "2026-12-08T12:00:00Z",
+          "value": 1.867
+        },
+        {
+          "observedAt": "2026-12-08T12:15:00Z",
+          "value": 1.688
+        },
+        {
+          "observedAt": "2026-12-08T12:30:00Z",
+          "value": 1.456
+        },
+        {
+          "observedAt": "2026-12-08T12:45:00Z",
+          "value": 1.116
+        },
+        {
+          "observedAt": "2026-12-08T13:00:00Z",
+          "value": 0.845
+        },
+        {
+          "observedAt": "2026-12-08T13:15:00Z",
+          "value": 0.558
+        },
+        {
+          "observedAt": "2026-12-08T13:30:00Z",
+          "value": 0.288
+        },
+        {
+          "observedAt": "2026-12-08T13:45:00Z",
+          "value": -0.037
+        },
+        {
+          "observedAt": "2026-12-08T14:00:00Z",
+          "value": -0.331
+        },
+        {
+          "observedAt": "2026-12-08T14:15:00Z",
+          "value": -0.604
+        },
+        {
+          "observedAt": "2026-12-08T14:30:00Z",
+          "value": -0.887
+        },
+        {
+          "observedAt": "2026-12-08T14:45:00Z",
+          "value": -1.1
+        },
+        {
+          "observedAt": "2026-12-08T15:00:00Z",
+          "value": -1.34
+        },
+        {
+          "observedAt": "2026-12-08T15:15:00Z",
+          "value": -1.564
+        },
+        {
+          "observedAt": "2026-12-08T15:30:00Z",
+          "value": -1.77
+        },
+        {
+          "observedAt": "2026-12-08T15:45:00Z",
+          "value": -1.91
+        },
+        {
+          "observedAt": "2026-12-08T16:00:00Z",
+          "value": -1.992
+        },
+        {
+          "observedAt": "2026-12-08T16:15:00Z",
+          "value": -1.971
+        },
+        {
+          "observedAt": "2026-12-08T16:30:00Z",
+          "value": -1.989
+        },
+        {
+          "observedAt": "2026-12-08T16:45:00Z",
+          "value": -1.974
+        },
+        {
+          "observedAt": "2026-12-08T17:00:00Z",
+          "value": -1.974
+        },
+        {
+          "observedAt": "2026-12-08T17:15:00Z",
+          "value": -1.984
+        },
+        {
+          "observedAt": "2026-12-08T17:30:00Z",
+          "value": -1.976
+        },
+        {
+          "observedAt": "2026-12-08T17:45:00Z",
+          "value": -1.924
+        },
+        {
+          "observedAt": "2026-12-08T18:00:00Z",
+          "value": -1.753
+        },
+        {
+          "observedAt": "2026-12-08T18:15:00Z",
+          "value": -1.595
+        },
+        {
+          "observedAt": "2026-12-08T18:30:00Z",
+          "value": -1.402
+        },
+        {
+          "observedAt": "2026-12-08T18:45:00Z",
+          "value": -1.257
+        },
+        {
+          "observedAt": "2026-12-08T19:00:00Z",
+          "value": -1.058
+        },
+        {
+          "observedAt": "2026-12-08T19:15:00Z",
+          "value": -0.812
+        },
+        {
+          "observedAt": "2026-12-08T19:30:00Z",
+          "value": -0.546
+        },
+        {
+          "observedAt": "2026-12-08T19:45:00Z",
+          "value": -0.255
+        },
+        {
+          "observedAt": "2026-12-08T20:00:00Z",
+          "value": 0.033
+        },
+        {
+          "observedAt": "2026-12-08T20:15:00Z",
+          "value": 0.337
+        },
+        {
+          "observedAt": "2026-12-08T20:30:00Z",
+          "value": 0.645
+        },
+        {
+          "observedAt": "2026-12-08T20:45:00Z",
+          "value": 0.952
+        },
+        {
+          "observedAt": "2026-12-08T21:00:00Z",
+          "value": 1.267
+        },
+        {
+          "observedAt": "2026-12-08T21:15:00Z",
+          "value": 1.539
+        },
+        {
+          "observedAt": "2026-12-08T21:30:00Z",
+          "value": 1.822
+        },
+        {
+          "observedAt": "2026-12-08T21:45:00Z",
+          "value": 2.093
+        },
+        {
+          "observedAt": "2026-12-08T22:00:00Z",
+          "value": 2.258
+        },
+        {
+          "observedAt": "2026-12-08T22:15:00Z",
+          "value": 2.353
+        },
+        {
+          "observedAt": "2026-12-08T22:30:00Z",
+          "value": 2.403
+        },
+        {
+          "observedAt": "2026-12-08T22:45:00Z",
+          "value": 2.452
+        },
+        {
+          "observedAt": "2026-12-08T23:00:00Z",
+          "value": 2.448
+        },
+        {
+          "observedAt": "2026-12-08T23:15:00Z",
+          "value": 2.388
+        },
+        {
+          "observedAt": "2026-12-08T23:30:00Z",
+          "value": 2.348
+        },
+        {
+          "observedAt": "2026-12-08T23:45:00Z",
+          "value": 2.269
+        },
+        {
+          "observedAt": "2026-12-09T00:00:00Z",
+          "value": 2.118
+        },
+        {
+          "observedAt": "2026-12-09T00:15:00Z",
+          "value": 1.961
+        },
+        {
+          "observedAt": "2026-12-09T00:30:00Z",
+          "value": 1.746
+        },
+        {
+          "observedAt": "2026-12-09T00:45:00Z",
+          "value": 1.475
+        },
+        {
+          "observedAt": "2026-12-09T01:00:00Z",
+          "value": 1.255
+        },
+        {
+          "observedAt": "2026-12-09T01:15:00Z",
+          "value": 1
+        },
+        {
+          "observedAt": "2026-12-09T01:30:00Z",
+          "value": 0.672
+        },
+        {
+          "observedAt": "2026-12-09T01:45:00Z",
+          "value": 0.437
+        },
+        {
+          "observedAt": "2026-12-09T02:00:00Z",
+          "value": 0.139
+        },
+        {
+          "observedAt": "2026-12-09T02:15:00Z",
+          "value": -0.189
+        },
+        {
+          "observedAt": "2026-12-09T02:30:00Z",
+          "value": -0.454
+        },
+        {
+          "observedAt": "2026-12-09T02:45:00Z",
+          "value": -0.736
+        },
+        {
+          "observedAt": "2026-12-09T03:00:00Z",
+          "value": -0.949
+        },
+        {
+          "observedAt": "2026-12-09T03:15:00Z",
+          "value": -1.173
+        },
+        {
+          "observedAt": "2026-12-09T03:30:00Z",
+          "value": -1.446
+        },
+        {
+          "observedAt": "2026-12-09T03:45:00Z",
+          "value": -1.641
+        },
+        {
+          "observedAt": "2026-12-09T04:00:00Z",
+          "value": -1.788
+        },
+        {
+          "observedAt": "2026-12-09T04:15:00Z",
+          "value": -1.939
+        },
+        {
+          "observedAt": "2026-12-09T04:30:00Z",
+          "value": -1.962
+        },
+        {
+          "observedAt": "2026-12-09T04:45:00Z",
+          "value": -1.985
+        },
+        {
+          "observedAt": "2026-12-09T05:00:00Z",
+          "value": -1.97
+        },
+        {
+          "observedAt": "2026-12-09T05:15:00Z",
+          "value": -1.994
+        },
+        {
+          "observedAt": "2026-12-09T05:30:00Z",
+          "value": -1.997
+        },
+        {
+          "observedAt": "2026-12-09T05:45:00Z",
+          "value": -1.886
+        },
+        {
+          "observedAt": "2026-12-09T06:00:00Z",
+          "value": -1.725
+        },
+        {
+          "observedAt": "2026-12-09T06:15:00Z",
+          "value": -1.567
+        },
+        {
+          "observedAt": "2026-12-09T06:30:00Z",
+          "value": -1.416
+        },
+        {
+          "observedAt": "2026-12-09T06:45:00Z",
+          "value": -1.261
+        },
+        {
+          "observedAt": "2026-12-09T07:00:00Z",
+          "value": -1.087
+        },
+        {
+          "observedAt": "2026-12-09T07:15:00Z",
+          "value": -0.917
+        },
+        {
+          "observedAt": "2026-12-09T07:30:00Z",
+          "value": -0.636
+        },
+        {
+          "observedAt": "2026-12-09T07:45:00Z",
+          "value": -0.334
+        },
+        {
+          "observedAt": "2026-12-09T08:00:00Z",
+          "value": -0.029
+        },
+        {
+          "observedAt": "2026-12-09T08:15:00Z",
+          "value": 0.351
+        },
+        {
+          "observedAt": "2026-12-09T08:30:00Z",
+          "value": 0.598
+        },
+        {
+          "observedAt": "2026-12-09T08:45:00Z",
+          "value": 0.912
+        },
+        {
+          "observedAt": "2026-12-09T09:00:00Z",
+          "value": 1.228
+        },
+        {
+          "observedAt": "2026-12-09T09:15:00Z",
+          "value": 1.514
+        },
+        {
+          "observedAt": "2026-12-09T09:30:00Z",
+          "value": 1.843
+        },
+        {
+          "observedAt": "2026-12-09T09:45:00Z",
+          "value": 2.143
+        },
+        {
+          "observedAt": "2026-12-09T10:00:00Z",
+          "value": 2.341
+        },
+        {
+          "observedAt": "2026-12-09T10:15:00Z",
+          "value": 2.535
+        },
+        {
+          "observedAt": "2026-12-09T10:30:00Z",
+          "value": 2.615
+        },
+        {
+          "observedAt": "2026-12-09T10:45:00Z",
+          "value": 2.675
+        },
+        {
+          "observedAt": "2026-12-09T11:00:00Z",
+          "value": 2.709
+        },
+        {
+          "observedAt": "2026-12-09T11:15:00Z",
+          "value": 2.743
+        },
+        {
+          "observedAt": "2026-12-09T11:30:00Z",
+          "value": 2.683
+        },
+        {
+          "observedAt": "2026-12-09T11:45:00Z",
+          "value": 2.615
+        },
+        {
+          "observedAt": "2026-12-09T12:00:00Z",
+          "value": 2.528
+        },
+        {
+          "observedAt": "2026-12-09T12:15:00Z",
+          "value": 2.37
+        },
+        {
+          "observedAt": "2026-12-09T12:30:00Z",
+          "value": 2.181
+        },
+        {
+          "observedAt": "2026-12-09T12:45:00Z",
+          "value": 2
+        },
+        {
+          "observedAt": "2026-12-09T13:00:00Z",
+          "value": 1.717
+        },
+        {
+          "observedAt": "2026-12-09T13:15:00Z",
+          "value": 1.455
+        },
+        {
+          "observedAt": "2026-12-09T13:30:00Z",
+          "value": 1.193
+        },
+        {
+          "observedAt": "2026-12-09T13:45:00Z",
+          "value": 0.91
+        },
+        {
+          "observedAt": "2026-12-09T14:00:00Z",
+          "value": 0.614
+        },
+        {
+          "observedAt": "2026-12-09T14:15:00Z",
+          "value": 0.35
+        },
+        {
+          "observedAt": "2026-12-09T14:30:00Z",
+          "value": -0.014
+        },
+        {
+          "observedAt": "2026-12-09T14:45:00Z",
+          "value": -0.258
+        },
+        {
+          "observedAt": "2026-12-09T15:00:00Z",
+          "value": -0.581
+        },
+        {
+          "observedAt": "2026-12-09T15:15:00Z",
+          "value": -0.832
+        },
+        {
+          "observedAt": "2026-12-09T15:30:00Z",
+          "value": -1.044
+        },
+        {
+          "observedAt": "2026-12-09T15:45:00Z",
+          "value": -1.259
+        },
+        {
+          "observedAt": "2026-12-09T16:00:00Z",
+          "value": -1.509
+        },
+        {
+          "observedAt": "2026-12-09T16:15:00Z",
+          "value": -1.595
+        },
+        {
+          "observedAt": "2026-12-09T16:30:00Z",
+          "value": -1.751
+        },
+        {
+          "observedAt": "2026-12-09T16:45:00Z",
+          "value": -1.813
+        },
+        {
+          "observedAt": "2026-12-09T17:00:00Z",
+          "value": -1.874
+        },
+        {
+          "observedAt": "2026-12-09T17:15:00Z",
+          "value": -1.979
+        },
+        {
+          "observedAt": "2026-12-09T17:30:00Z",
+          "value": -1.908
+        },
+        {
+          "observedAt": "2026-12-09T17:45:00Z",
+          "value": -1.88
+        },
+        {
+          "observedAt": "2026-12-09T18:00:00Z",
+          "value": -1.887
+        },
+        {
+          "observedAt": "2026-12-09T18:15:00Z",
+          "value": -1.731
+        },
+        {
+          "observedAt": "2026-12-09T18:30:00Z",
+          "value": -1.591
+        },
+        {
+          "observedAt": "2026-12-09T18:45:00Z",
+          "value": -1.404
+        },
+        {
+          "observedAt": "2026-12-09T19:00:00Z",
+          "value": -1.25
+        }
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "palace-pier",
+      "title": "Brighton Palace Pier",
+      "kind": "landmark",
+      "contextOnly": true,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1370512,
+          50.8152357
+        ]
+      },
+      "outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1366057,
+              50.8191287
+            ],
+            [
+              -0.1366076,
+              50.819116
+            ],
+            [
+              -0.1366187,
+              50.8191216
+            ],
+            [
+              -0.13664,
+              50.819121800000005
+            ],
+            [
+              -0.1366553,
+              50.8191124
+            ],
+            [
+              -0.13665560000000002,
+              50.8190989
+            ],
+            [
+              -0.1366407,
+              50.8190893
+            ],
+            [
+              -0.1366194,
+              50.81908910000001
+            ],
+            [
+              -0.136611,
+              50.819092600000005
+            ],
+            [
+              -0.1366125,
+              50.8190826
+            ],
+            [
+              -0.13659960000000002,
+              50.8190819
+            ],
+            [
+              -0.1365866,
+              50.8190626
+            ],
+            [
+              -0.1365898,
+              50.81902710000001
+            ],
+            [
+              -0.136609,
+              50.8188995
+            ],
+            [
+              -0.136612,
+              50.818877500000006
+            ],
+            [
+              -0.1366438,
+              50.8186417
+            ],
+            [
+              -0.1366592,
+              50.818629800000004
+            ],
+            [
+              -0.13672620000000002,
+              50.818634700000004
+            ],
+            [
+              -0.1367432,
+              50.8184473
+            ],
+            [
+              -0.13676270000000001,
+              50.8183225
+            ],
+            [
+              -0.13678010000000002,
+              50.818305
+            ],
+            [
+              -0.13681690000000002,
+              50.81830720000001
+            ],
+            [
+              -0.1368464,
+              50.8181154
+            ],
+            [
+              -0.1368126,
+              50.8181134
+            ],
+            [
+              -0.1367961,
+              50.8180994
+            ],
+            [
+              -0.1368462,
+              50.817784200000006
+            ],
+            [
+              -0.1367902,
+              50.817638800000005
+            ],
+            [
+              -0.13680900000000001,
+              50.817517
+            ],
+            [
+              -0.1368142,
+              50.817486900000006
+            ],
+            [
+              -0.1368966,
+              50.8174915
+            ],
+            [
+              -0.13690650000000001,
+              50.8174191
+            ],
+            [
+              -0.1369165,
+              50.8173467
+            ],
+            [
+              -0.13692390000000002,
+              50.817293400000004
+            ],
+            [
+              -0.1368415,
+              50.8172889
+            ],
+            [
+              -0.136888,
+              50.8169954
+            ],
+            [
+              -0.13689230000000002,
+              50.816963300000005
+            ],
+            [
+              -0.13699150000000002,
+              50.816830800000005
+            ],
+            [
+              -0.136994,
+              50.8168135
+            ],
+            [
+              -0.1370926,
+              50.8166741
+            ],
+            [
+              -0.13712570000000002,
+              50.816479900000004
+            ],
+            [
+              -0.13706890000000002,
+              50.8163272
+            ],
+            [
+              -0.1370715,
+              50.816309800000006
+            ],
+            [
+              -0.1370075,
+              50.8161725
+            ],
+            [
+              -0.13706580000000002,
+              50.8158108
+            ],
+            [
+              -0.13706580000000002,
+              50.8158107
+            ],
+            [
+              -0.1373328,
+              50.8158198
+            ],
+            [
+              -0.13767990000000002,
+              50.8155956
+            ],
+            [
+              -0.1376844,
+              50.815501000000005
+            ],
+            [
+              -0.1377219,
+              50.8152741
+            ],
+            [
+              -0.13773480000000002,
+              50.815220000000004
+            ],
+            [
+              -0.13777830000000002,
+              50.8148963
+            ],
+            [
+              -0.1377919,
+              50.8147966
+            ],
+            [
+              -0.137514,
+              50.81453440000001
+            ],
+            [
+              -0.13677150000000002,
+              50.8144946
+            ],
+            [
+              -0.1364388,
+              50.8146989
+            ],
+            [
+              -0.1363232,
+              50.815521200000006
+            ],
+            [
+              -0.1365831,
+              50.8157811
+            ],
+            [
+              -0.1368654,
+              50.815797200000006
+            ],
+            [
+              -0.1368635,
+              50.8158091
+            ],
+            [
+              -0.1368464,
+              50.8159925
+            ],
+            [
+              -0.1368204,
+              50.8161664
+            ],
+            [
+              -0.1367292,
+              50.816284200000005
+            ],
+            [
+              -0.1367221,
+              50.816313900000004
+            ],
+            [
+              -0.13661620000000002,
+              50.816450700000004
+            ],
+            [
+              -0.1365912,
+              50.816644600000004
+            ],
+            [
+              -0.1366539,
+              50.8167947
+            ],
+            [
+              -0.1366472,
+              50.8168134
+            ],
+            [
+              -0.1367025,
+              50.816949
+            ],
+            [
+              -0.1366986,
+              50.8169976
+            ],
+            [
+              -0.13665370000000002,
+              50.8172738
+            ],
+            [
+              -0.1365767,
+              50.817269100000004
+            ],
+            [
+              -0.13656290000000001,
+              50.817359700000004
+            ],
+            [
+              -0.1365461,
+              50.817469200000005
+            ],
+            [
+              -0.1366231,
+              50.8174739
+            ],
+            [
+              -0.13661910000000002,
+              50.817485700000006
+            ],
+            [
+              -0.13659790000000002,
+              50.8176344
+            ],
+            [
+              -0.1365016,
+              50.8177603
+            ],
+            [
+              -0.1364526,
+              50.818078
+            ],
+            [
+              -0.1364353,
+              50.8180902
+            ],
+            [
+              -0.1364061,
+              50.8180884
+            ],
+            [
+              -0.1363765,
+              50.818280300000005
+            ],
+            [
+              -0.1364079,
+              50.818282100000005
+            ],
+            [
+              -0.1364223,
+              50.818296800000006
+            ],
+            [
+              -0.1363814,
+              50.8186145
+            ],
+            [
+              -0.1364402,
+              50.818614800000006
+            ],
+            [
+              -0.1364532,
+              50.8186296
+            ],
+            [
+              -0.136457,
+              50.8186386
+            ],
+            [
+              -0.136431,
+              50.8188011
+            ],
+            [
+              -0.1364209,
+              50.818864500000004
+            ],
+            [
+              -0.1363935,
+              50.8190365
+            ],
+            [
+              -0.1363634,
+              50.8190679
+            ],
+            [
+              -0.1363445,
+              50.8190668
+            ],
+            [
+              -0.1363424,
+              50.819081100000005
+            ],
+            [
+              -0.13633130000000002,
+              50.8190736
+            ],
+            [
+              -0.1363106,
+              50.8190722
+            ],
+            [
+              -0.1362941,
+              50.8190808
+            ],
+            [
+              -0.1362925,
+              50.819094400000004
+            ],
+            [
+              -0.1363069,
+              50.8191045
+            ],
+            [
+              -0.1363279,
+              50.819105
+            ],
+            [
+              -0.1363396,
+              50.819099900000005
+            ],
+            [
+              -0.1363377,
+              50.819112800000006
+            ],
+            [
+              -0.1364167,
+              50.819117500000004
+            ],
+            [
+              -0.1365386,
+              50.8191247
+            ],
+            [
+              -0.1366057,
+              50.8191287
+            ]
+          ]
+        ]
+      },
+      "source": "OpenStreetMap via Geofabrik",
+      "sourceUrl": "https://www.openstreetmap.org/way/3451897",
+      "additionalSourceUrls": [
+        "https://www.openstreetmap.org/node/87340476"
+      ],
+      "officialUrl": "https://www.brightonpier.co.uk/info-support/contact/",
+      "sourceDate": "2026-12-08T21:21:32Z",
+      "sourceDateMeaning": "OSM extract snapshot, not individual feature verification date",
+      "checkedAt": "2026-12-09T18:48:29.281Z",
+      "licence": "ODbL-1.0",
+      "licenceUrl": "https://www.openstreetmap.org/copyright",
+      "attribution": "© OpenStreetMap contributors",
+      "description": "Brighton’s pleasure pier. This permanent landmark is not a newly published event or confirmation of opening hours.",
+      "locationNote": "Marker uses OSM pier node 87340476 on the actual pier; outline uses OSM way 3451897."
+    },
+    {
+      "id": "west-pier",
+      "title": "West Pier ruins",
+      "kind": "landmark",
+      "contextOnly": true,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.15208503462573608,
+          50.81919980000001
+        ]
+      },
+      "outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.15229310000000001,
+              50.819376000000005
+            ],
+            [
+              -0.15254790000000001,
+              50.818771100000006
+            ],
+            [
+              -0.152513,
+              50.818740600000005
+            ],
+            [
+              -0.1523923,
+              50.818710100000004
+            ],
+            [
+              -0.1523548,
+              50.8187846
+            ],
+            [
+              -0.15232520000000002,
+              50.8187914
+            ],
+            [
+              -0.15229040000000002,
+              50.818820200000005
+            ],
+            [
+              -0.15222870000000002,
+              50.818803300000006
+            ],
+            [
+              -0.152285,
+              50.8186897
+            ],
+            [
+              -0.15201140000000002,
+              50.818637200000005
+            ],
+            [
+              -0.1519471,
+              50.8187745
+            ],
+            [
+              -0.15186660000000002,
+              50.818749000000004
+            ],
+            [
+              -0.15190410000000001,
+              50.818644000000006
+            ],
+            [
+              -0.15173250000000002,
+              50.818605000000005
+            ],
+            [
+              -0.1514589,
+              50.8192303
+            ],
+            [
+              -0.15155010000000002,
+              50.819243900000004
+            ],
+            [
+              -0.1515233,
+              50.8192828
+            ],
+            [
+              -0.1515957,
+              50.819293
+            ],
+            [
+              -0.1516386,
+              50.8192828
+            ],
+            [
+              -0.1516547,
+              50.8192388
+            ],
+            [
+              -0.15158760000000002,
+              50.8192235
+            ],
+            [
+              -0.1515903,
+              50.8192066
+            ],
+            [
+              -0.1516922,
+              50.819171000000004
+            ],
+            [
+              -0.15180490000000002,
+              50.819193000000006
+            ],
+            [
+              -0.1517888,
+              50.819243900000004
+            ],
+            [
+              -0.15188800000000002,
+              50.8192676
+            ],
+            [
+              -0.15188800000000002,
+              50.819293
+            ],
+            [
+              -0.1519578,
+              50.8193032
+            ],
+            [
+              -0.15197660000000002,
+              50.819281100000005
+            ],
+            [
+              -0.1520195,
+              50.819293
+            ],
+            [
+              -0.15207040000000002,
+              50.819330300000004
+            ],
+            [
+              -0.15213480000000001,
+              50.819345500000004
+            ],
+            [
+              -0.1521241,
+              50.8193726
+            ],
+            [
+              -0.1521992,
+              50.8193964
+            ],
+            [
+              -0.15229310000000001,
+              50.819376000000005
+            ]
+          ]
+        ]
+      },
+      "source": "OpenStreetMap via Geofabrik",
+      "sourceUrl": "https://www.openstreetmap.org/way/96651243",
+      "additionalSourceUrls": [],
+      "officialUrl": "https://www.westpier.co.uk/",
+      "sourceDate": "2026-12-08T21:21:32Z",
+      "sourceDateMeaning": "OSM extract snapshot, not individual feature verification date",
+      "checkedAt": "2026-12-09T18:48:29.281Z",
+      "licence": "ODbL-1.0",
+      "licenceUrl": "https://www.openstreetmap.org/copyright",
+      "attribution": "© OpenStreetMap contributors",
+      "description": "The offshore ruins of Brighton’s West Pier. The West Pier Trust says the remains are dangerous and should not be approached.",
+      "locationNote": "Representative point within the OSM mapped ruins. Not the West Pier Centre on the promenade."
+    },
+    {
+      "id": "brighton-marina",
+      "title": "Brighton Marina",
+      "kind": "landmark",
+      "contextOnly": true,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.10084472796041044,
+          50.80960025
+        ]
+      },
+      "outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1005741,
+              50.8136998
+            ],
+            [
+              -0.1036614,
+              50.814211400000005
+            ],
+            [
+              -0.10425240000000001,
+              50.814303800000005
+            ],
+            [
+              -0.10436640000000001,
+              50.8143139
+            ],
+            [
+              -0.1049316,
+              50.8143748
+            ],
+            [
+              -0.10518380000000001,
+              50.8143473
+            ],
+            [
+              -0.10560510000000001,
+              50.81436720000001
+            ],
+            [
+              -0.10575000000000001,
+              50.8143376
+            ],
+            [
+              -0.1058034,
+              50.814342
+            ],
+            [
+              -0.1061696,
+              50.814266
+            ],
+            [
+              -0.10622140000000001,
+              50.814261900000005
+            ],
+            [
+              -0.1063362,
+              50.8142609
+            ],
+            [
+              -0.1064475,
+              50.8142598
+            ],
+            [
+              -0.1070682,
+              50.8136085
+            ],
+            [
+              -0.1070769,
+              50.8135932
+            ],
+            [
+              -0.1074914,
+              50.81277540000001
+            ],
+            [
+              -0.1075436,
+              50.812522200000004
+            ],
+            [
+              -0.108211,
+              50.811010200000005
+            ],
+            [
+              -0.10851490000000001,
+              50.8108014
+            ],
+            [
+              -0.10851690000000001,
+              50.810508600000006
+            ],
+            [
+              -0.10837730000000001,
+              50.8101263
+            ],
+            [
+              -0.10809200000000001,
+              50.8095809
+            ],
+            [
+              -0.10769870000000001,
+              50.809077200000004
+            ],
+            [
+              -0.106897,
+              50.8083534
+            ],
+            [
+              -0.10665000000000001,
+              50.808182300000006
+            ],
+            [
+              -0.10649170000000001,
+              50.80810090000001
+            ],
+            [
+              -0.1063737,
+              50.808089
+            ],
+            [
+              -0.10609980000000001,
+              50.8081521
+            ],
+            [
+              -0.10539140000000001,
+              50.808299500000004
+            ],
+            [
+              -0.10372100000000001,
+              50.8086289
+            ],
+            [
+              -0.10335620000000001,
+              50.8087043
+            ],
+            [
+              -0.10315310000000001,
+              50.8087238
+            ],
+            [
+              -0.1028198,
+              50.808720400000006
+            ],
+            [
+              -0.09983410000000001,
+              50.808374300000004
+            ],
+            [
+              -0.09838620000000001,
+              50.8082189
+            ],
+            [
+              -0.0974849,
+              50.808189000000006
+            ],
+            [
+              -0.09674440000000001,
+              50.808182900000006
+            ],
+            [
+              -0.09632850000000001,
+              50.808217000000006
+            ],
+            [
+              -0.09592990000000001,
+              50.808274600000004
+            ],
+            [
+              -0.0955691,
+              50.80834410000001
+            ],
+            [
+              -0.0952791,
+              50.8084256
+            ],
+            [
+              -0.09493130000000001,
+              50.8085522
+            ],
+            [
+              -0.09465520000000001,
+              50.8086721
+            ],
+            [
+              -0.09420450000000001,
+              50.8089602
+            ],
+            [
+              -0.09391870000000001,
+              50.809195300000006
+            ],
+            [
+              -0.0935715,
+              50.809619600000005
+            ],
+            [
+              -0.09265150000000001,
+              50.811089
+            ],
+            [
+              -0.0924317,
+              50.811967100000004
+            ],
+            [
+              -0.1005741,
+              50.8136998
+            ]
+          ]
+        ]
+      },
+      "source": "OpenStreetMap via Geofabrik",
+      "sourceUrl": "https://www.openstreetmap.org/way/1356278407",
+      "additionalSourceUrls": [],
+      "officialUrl": "https://www.brightonmarina.co.uk/",
+      "sourceDate": "2026-12-08T21:21:32Z",
+      "sourceDateMeaning": "OSM extract snapshot, not individual feature verification date",
+      "checkedAt": "2026-12-09T18:48:29.281Z",
+      "licence": "ODbL-1.0",
+      "licenceUrl": "https://www.openstreetmap.org/copyright",
+      "attribution": "© OpenStreetMap contributors",
+      "description": "Brighton Marina district. A permanent place for orientation; not a newly published activity or confirmation that a venue is open.",
+      "locationNote": "Representative point within OSM mapped Brighton Marina area; polygon is the marina district, not a bathymetric harbour survey."
+    }
+  ],
+  "sourceLinks": [
+    {
+      "id": "cco-brighton-marina",
+      "title": "Brighton Marina tide gauge",
+      "kind": "source-link",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.10116,
+          50.81175
+        ]
+      },
+      "stationId": "88",
+      "source": "National Network of Regional Coastal Monitoring Programmes",
+      "sourceUrl": "https://coastalmonitoring.org/observations/Brighton",
+      "chartUrl": "https://coastalmonitoring.org/realtimedata/?chart=88",
+      "documentationUrl": "https://coastalmonitoring.org/ccoresources/api/",
+      "integrationStatus": "Free API requires a domain-bound key. Keyless HTML pages are for people; do not poll or scrape them for the application.",
+      "apiUrlTemplate": "https://coastalmonitoring.org/observations/tides/latest.geojson?key=YOUR_API_KEY&sensor=88&duration=24",
+      "predictionApiUrlTemplate": "https://coastalmonitoring.org/observations/tidepredictions/latest.geojson?key=YOUR_API_KEY&sensor=88&duration=24",
+      "datum": "Chart Datum",
+      "datumCode": "mCD",
+      "unitLabel": "metres above Chart Datum",
+      "automaticRefreshEnabled": false,
+      "refreshSecondsIfKeyConfigured": 600,
+      "licence": "OGL-3.0",
+      "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Real time data displayed on this page are from the National Network of Regional Coastal Monitoring Programmes, made freely available under the terms of the Open Government Licence. Please note that data are not quality-controlled in real-time.",
+      "checkedAt": "2026-12-09T18:48:29.281Z"
+    }
+  ],
+  "predictions": [],
+  "auditFile": "source-audit.json"
+}

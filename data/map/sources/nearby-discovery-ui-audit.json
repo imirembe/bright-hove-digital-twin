@@ -1,0 +1,77 @@
+{
+  "checkedAt": "2026-12-10T18:35:00Z",
+  "localOnly": true,
+  "nearby": {
+    "entry": "Existing For you button; no new filter",
+    "radiusM": 2000,
+    "sort": "Closest first, straight-line distance to actual point/line/area",
+    "location": "Device location requested only after user action; held in React memory, no location persistence or analytics transmission",
+    "fallback": "Explicit map-area origin for denied/unavailable/too-approximate/outside-city GPS; show nearest available mapped results if none within radius",
+    "unverified": "Real device permission prompt/touch interaction not browser-tested; browser access host unavailable"
+  },
+  "discoveryExpansion": {
+    "baseItems": 412,
+    "snapshotItems": 448,
+    "added": 36,
+    "addedMapped": 36,
+    "sources": 54,
+    "newSourceGroups": 8,
+    "window": "2026-12-10 through 2026-12-17",
+    "addedToday": [
+      "Grace Eyre Christmas Concert",
+      "Brighton’s Big Drag Pageant",
+      "Christian Jegard’s Christmas Bedsit Party",
+      "BOUNCE BLAST - Portslade"
+    ],
+    "social": "6 dated occurrences; 2 meetups are activities with communityActivity and meetup marker, exclusive from Events and Activities",
+    "liveAdded": "GoodGym CC BY4.0; bounded complete RPDE walk up to6pages, preserves checked records on incomplete/failure. Runtime retains city events up to60days ahead. All other expansion records are checked manual snapshots, not live feeds.",
+    "apiCheck": {
+      "status": 200,
+      "checkedAt": "2026-12-10T18:24:29.910Z",
+      "items": 465,
+      "mode": "refreshed",
+      "limits": [
+        "Brighton Neurodivergent Community unavailable; dated fallback retained",
+        "GOV.UK search unavailable; dated fallback retained"
+      ]
+    }
+  },
+  "attribution": {
+    "behaviour": "Native compact credits, max280px wide, fold after5seconds or map interaction; user can reopen. Opening manually cancels initial timer.",
+    "credits": "Automatic OpenFreeMap/OpenMapTiles/OSM credits retained, custom Crown/ONS/OGL shortened",
+    "evidence": [
+      "https://osmfoundation.org/wiki/Licence/Attribution_Guidelines",
+      "https://openfreemap.org/"
+    ]
+  },
+  "sourceImages": {
+    "initialCount": 3,
+    "registry": "data/map/source-images.json",
+    "type": "Source-supplied illustrations, explicitly labelled, not actual event photography",
+    "licence": "Come Alone / Meet & Mint — CC BY4.0",
+    "evidence": "https://comealone.app/open-events-data/",
+    "placement": "Expanded detail card only; bounded height; mobile compact peek unchanged",
+    "live": "Come Alone native cover_url from explicitly approved publisher CDN; no arbitrary OG/RSS/social image harvesting",
+    "fallback": "Missing or failed images render no empty placeholder",
+    "portable": "Three reviewed WebP files embedded as data URLs in standalone preview",
+    "apiVerification": {
+      "status": 200,
+      "checkedAt": "2026-12-10T18:41:35.564Z",
+      "nativeSourceCovers": 18,
+      "items": 464,
+      "goodGymCityUpcoming": 8,
+      "limits": [
+        "BNC source unavailable; previous records retained"
+      ]
+    }
+  },
+  "validation": {
+    "tests": "148 passed",
+    "typecheck": "Passed",
+    "productionBuild": "Passed",
+    "browser": "Unavailable; no touch/GPU/layout claims",
+    "localPageHttp": 200,
+    "sourceImageHttp": 200,
+    "standalonePreviewEmbeddedImages": 3
+  }
+}

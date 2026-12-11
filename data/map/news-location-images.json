@@ -1,0 +1,131 @@
+{
+  "checkedAt": "2026-12-10",
+  "locations": [
+    {
+      "id": "blatchington-mill-school",
+      "locationNames": [
+        "Blatchington Mill School, Hove",
+        "Blatchington Mill School"
+      ],
+      "coordinates": [
+        -0.1825657338059771,
+        50.84514385
+      ],
+      "maxDistanceM": 300,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Blatchington_Mill_School_-_geograph.org.uk_-_1126045.jpg",
+      "localUrl": "/images/sources/blatchington-mill-school.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blatchington_Mill_School_-_geograph.org.uk_-_1126045.jpg",
+      "imageAlt": "Blatchington Mill School buildings photographed from Nevill Playing Field in January 2009",
+      "credit": "Simon Carey / Geograph",
+      "creditUrl": "https://www.geograph.org.uk/profile/1833",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Blatchington_Mill_School_-_geograph.org.uk_-_1126045.jpg",
+      "capturedAt": "2009-01-18",
+      "type": "photo",
+      "scope": "location",
+      "changesNote": "Unmodified historical location photograph; does not depict the water outage or current school operations."
+    },
+    {
+      "id": "brighthelm",
+      "locationNames": [
+        "Brighthelm Centre · North Road",
+        "Brighthelm Centre"
+      ],
+      "coordinates": [
+        -0.141977,
+        50.82578
+      ],
+      "maxDistanceM": 250,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Brighthelm_Centre_entrance.jpg/960px-Brighthelm_Centre_entrance.jpg",
+      "localUrl": "/images/sources/news-brighthelm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brighthelm_Centre_entrance.jpg",
+      "imageAlt": "Brighthelm Centre entrance, photographed 2023-03-18",
+      "credit": "Andy Li",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Brighthelm_Centre_entrance.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Brighthelm_Centre_entrance.jpg#Licensing",
+      "capturedAt": "2023-03-18",
+      "type": "photo",
+      "scope": "location",
+      "changesNote": "Historic entrance/location photograph; not a photograph of today’s performance."
+    },
+    {
+      "id": "royal-pavilion",
+      "locationNames": [
+        "Royal Pavilion"
+      ],
+      "coordinates": [
+        -0.13764,
+        50.822356
+      ],
+      "maxDistanceM": 250,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Royal_Pavilion.jpg/960px-Royal_Pavilion.jpg",
+      "localUrl": "/images/sources/news-royal-pavilion.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Pavilion.jpg",
+      "imageAlt": "Royal Pavilion exterior, photographed 2007-04-02",
+      "credit": "ozziebackpacker",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Royal_Pavilion.jpg",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Royal_Pavilion.jpg#Licensing",
+      "capturedAt": "2007-04-02",
+      "type": "photo",
+      "scope": "location",
+      "changesNote": "Historic exterior photograph from 2007; not a photograph of the announced 2027 event."
+    },
+    {
+      "id": "livingwell",
+      "locationNames": [
+        "LivingWell · DoubleTree Brighton Metropole",
+        "DoubleTree Brighton Metropole",
+        "Brighton Metropole"
+      ],
+      "coordinates": [
+        -0.14886,
+        50.822191
+      ],
+      "maxDistanceM": 250,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Hilton_Metropole_Brighton_%285544046493%29.jpg/960px-Hilton_Metropole_Brighton_%285544046493%29.jpg",
+      "localUrl": "/images/sources/news-livingwell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hilton_Metropole_Brighton_(5544046493).jpg",
+      "imageAlt": "Metropole hotel exterior, photographed 2011-03-19",
+      "credit": "Tony Hisgett",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Hilton_Metropole_Brighton_(5544046493).jpg",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Hilton_Metropole_Brighton_(5544046493).jpg#Licensing",
+      "capturedAt": "2011-03-19",
+      "type": "photo",
+      "scope": "location",
+      "changesNote": "Historic hotel exterior from 2011, showing former Hilton branding. It depicts the hotel building, not the LivingWell pool or a current inspection."
+    },
+    {
+      "id": "prince-albert",
+      "locationNames": [
+        "The Prince Albert · Trafalgar Street",
+        "The Prince Albert, Trafalgar Street",
+        "The Prince Albert"
+      ],
+      "coordinates": [
+        -0.140678,
+        50.828439
+      ],
+      "maxDistanceM": 150,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Prince_Albert_pub%2C_48_Trafalgar_Street%2C_North_Laine%2C_Brighton_%28NHLE_Code_1381035%29_%28February_2020%29_%281%29.JPG/960px-Prince_Albert_pub%2C_48_Trafalgar_Street%2C_North_Laine%2C_Brighton_%28NHLE_Code_1381035%29_%28February_2020%29_%281%29.JPG",
+      "localUrl": "/images/sources/news-prince-albert.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prince_Albert_pub,_48_Trafalgar_Street,_North_Laine,_Brighton_(NHLE_Code_1381035)_(February_2020)_(1).JPG",
+      "imageAlt": "The Prince Albert pub at 48 Trafalgar Street, photographed in February 2020",
+      "credit": "Hassocks5489",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Prince_Albert_pub,_48_Trafalgar_Street,_North_Laine,_Brighton_(NHLE_Code_1381035)_(February_2020)_(1).JPG",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Prince_Albert_pub,_48_Trafalgar_Street,_North_Laine,_Brighton_(NHLE_Code_1381035)_(February_2020)_(1).JPG",
+      "capturedAt": "2020-02-08",
+      "type": "photo",
+      "scope": "location",
+      "changesNote": "Historical exterior photograph of the verified named pub; not performance photography."
+    }
+  ]
+}

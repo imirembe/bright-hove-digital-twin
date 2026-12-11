@@ -1,0 +1,230 @@
+{
+  "checkedAt": "2026-12-10T13:00:50.365990+00:00",
+  "scope": "Mapped local news repair. Runtime metadata discovery uses GDELT; Google News is a reviewed reader discovery link, never automatically polled.",
+  "previousGap": "The existing discovery endpoint primarily used GOV.UK for automatic news; it did not collect broad daily Brighton newsroom reporting.",
+  "snapshot": {
+    "checkedAt": "2026-12-10T13:58:48.262380+00:00",
+    "reports": 7,
+    "specificLocationPoints": 7,
+    "date10December": 6,
+    "originalPublisherPublicationDates10December": 2,
+    "googleFeedDates10December": 4,
+    "unlocatedReports": 0,
+    "content": "Original factual paraphrases and source links; no article bodies, descriptions or images. Google RSS dates explicitly labelled Feed date."
+  },
+  "automaticProvider": {
+    "name": "The GDELT Project",
+    "api": "https://api.gdeltproject.org/api/v2/doc/doc",
+    "documentation": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
+    "terms": "https://www.gdeltproject.org/about.html#termsofuse",
+    "termsReviewed": "Primary GDELT Project terms permit dataset reuse, including commercial use, with GDELT attribution and a website link. Original publisher content retains its rights.",
+    "query": "(\"Brighton and Hove\" OR \"Brighton & Hove\" OR domain:brightonandhovenews.org OR domain:theargus.co.uk OR domain:brightonsource.co.uk OR domain:brightonjournal.co.uk OR domain:sussexexpress.co.uk) sourcelang:english",
+    "bounds": {
+      "timespan": "7d",
+      "maxRecords": 150,
+      "timeoutSeconds": 10,
+      "maxResponseBytes": 2097152,
+      "cacheSeconds": 1800
+    },
+    "dateSemantics": "GDELT seendate is stored as discoveredAt/updatedAt with publishedAt null. A discovered date is never described as original publication.",
+    "relevance": "Reject foreign Brighton and football-only titles; accept only a single explicitly named verified subject venue/site. Generic citywide articles and ambiguous multi-place titles never receive a pin.",
+    "researchResults": [
+      "City query timed out without a response body.",
+      "A later simpler Brighton query returned HTTP 429.",
+      "Local Worker API upstream request timed out; live success is not claimed."
+    ],
+    "currentStatus": "delayed",
+    "fallback": "Retain specifically located, dated reviewed reports. Mapped-only date selection widens to recent mapped reports when no matching day exists."
+  },
+  "publisherChecks": [
+    {
+      "name": "Brighton & Hove News",
+      "url": "https://www.brightonandhovenews.org/terms-conditions/",
+      "publicFeed": "https://www.brightonandhovenews.org/feed/",
+      "researchResult": "A one-time review found active local reporting, including 10 December 2026 publications.",
+      "automatic": false,
+      "reason": "Publisher terms require express written consent for systematic or automated collection. No runtime direct publisher polling."
+    },
+    {
+      "name": "The Argus",
+      "url": "https://www.theargus.co.uk/terms/",
+      "publicFeed": "https://www.theargus.co.uk/news/rss/",
+      "researchResult": "A one-time review found active local reporting, including 10 December 2026 publications. Publisher page access was subsequently robots-blocked and was not bypassed.",
+      "automatic": false,
+      "reason": "Commercial reuse rights were not established; no runtime direct feed or publisher polling."
+    },
+    {
+      "name": "BBC Sussex",
+      "url": "https://www.bbc.co.uk/news/england/sussex",
+      "publicFeed": "https://feeds.bbci.co.uk/news/england/sussex/rss.xml",
+      "researchResult": "Active regional metadata reviewed; local relevance checked per report.",
+      "automatic": false,
+      "reason": "No general commercial RSS reuse permission claimed; runtime discovery is via GDELT metadata."
+    },
+    {
+      "name": "Brighton Journal",
+      "url": "https://brightonjournal.co.uk/",
+      "researchResult": "The attempted /feed/ URL returned HTML rather than RSS. Direct newsroom link retained.",
+      "automatic": false
+    },
+    {
+      "name": "University of Brighton student news",
+      "url": "https://blogs.brighton.ac.uk/studentnewsandevents/feed/",
+      "researchResult": "RSS responded but the latest dated item was May 2024. Excluded as a current daily news source.",
+      "automatic": false
+    },
+    {
+      "name": "Brighton & Hove City Council",
+      "url": "https://www.brighton-hove.gov.uk/news",
+      "researchResult": "Newsroom request timed out. Direct newsroom link retained without claiming successful current collection.",
+      "automatic": false
+    },
+    {
+      "name": "Sussex Police",
+      "url": "https://www.sussex.police.uk/news/",
+      "researchResult": "Request returned HTTP 403. Access was not bypassed.",
+      "automatic": false
+    }
+  ],
+  "locationEvidence": {
+    "report": "Hove school closes following loss of water supply",
+    "sourceUrl": "https://www.theargus.co.uk/news/26805125.one-citys-largest-schools-forced-close-major-water-outage/",
+    "namedLocation": "Blatchington Mill School, Hove",
+    "geometrySource": "https://www.openstreetmap.org/way/92729581",
+    "existingLayer": "public/map-data/education.geojson",
+    "geometryMeaning": "Representative point within/on the mapped school; not an incident boundary.",
+    "coordinates": [
+      -0.1825657338059771,
+      50.84514385
+    ],
+    "attribution": "OpenStreetMap contributors, ODbL.",
+    "otherReports": "Citywide/regional stories do not receive arbitrary city-centre pins."
+  },
+  "verification": {
+    "localEndpoint": "http://127.0.0.1:5173/api/news",
+    "httpStatus": 200,
+    "responseCheckedAt": "2026-12-10T12:57:38.154Z",
+    "mode": "partial",
+    "reports": 13,
+    "sourceErrorShown": true,
+    "dateFallbackTests": "5 focused news tests passed; includes future/invalid dates, no-today fallback, deduplication and preserved check dates.",
+    "typecheck": "npm run typecheck passed."
+  },
+  "limitations": [
+    "Automatic upstream availability is currently unverified because the provider timed out/rate limited; reviewed fallback and direct outlet links work.",
+    "Manual reviewed snapshot requires later review if automatic discovery remains unavailable. Source dates must remain visible.",
+    "No claim is made that the outlet list is exhaustive or that every local article has been indexed."
+  ],
+  "latestMappedNewsRepair": {
+    "checkedAt": "2026-12-10T13:58:48.262380+00:00",
+    "reports": 7,
+    "todayMapped": 6,
+    "originalPublisherDatesToday": 2,
+    "googleFeedDatesToday": 4,
+    "excludedBroadReports": 10,
+    "locationPolicy": "Only verified named subject venues/sites, never generic city names, publisher offices, home addresses or guessed incident points. Multiple distinct places in a headline fail closed.",
+    "googleNews": {
+      "researchFeedUrl": "https://news.google.com/rss/search?q=%22Brighton%22%20OR%20%22Hove%22%20when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "researchHttpStatus": 200,
+      "researchItems": 100,
+      "automatic": false,
+      "robotsUrl": "https://news.google.com/robots.txt",
+      "robotsResult": "User-agent:* Disallow:/ with no Allow:/rss; AI-specific agents also Disallow:/.",
+      "termsUrl": "https://policies.google.com/terms",
+      "termsMeaning": "Automated access contrary to machine-readable instructions is prohibited; third-party publisher content retains rights. No publisher body, image or description copied.",
+      "importedMetadata": "Four reviewed factual/paraphrased reports; Google pubDate labelled Feed date rather than claiming an independently verified original publisher timestamp."
+    },
+    "locations": [
+      {
+        "title": "Good Grief plays at Brighthelm Centre",
+        "place": "Brighthelm Centre · North Road",
+        "coordinates": [
+          -0.141977,
+          50.82578
+        ],
+        "sourceUrl": "https://www.planning.data.gov.uk/entity/31836260",
+        "evidence": "Report title identifies Good Grief and 12 December. Brighthelm venue corroborated by https://theshingle.co.uk/editions/2026-12-07/ and the published event listing; the point is the verified Brighthelm Centre."
+      },
+      {
+        "title": "Review of LivingWell at Brighton Metropole",
+        "place": "LivingWell · DoubleTree Brighton Metropole",
+        "coordinates": [
+          -0.14886,
+          50.822191
+        ],
+        "sourceUrl": "https://ratings.food.gov.uk/business/208181",
+        "evidence": "Headline names LivingWell. Venue identity confirmed by https://brightonjournal.co.uk/wave-bed-brighton-livingwell-health-club/; the point represents the Metropole site."
+      },
+      {
+        "title": "Prince Albert weekend music preview",
+        "place": "The Prince Albert · Trafalgar Street",
+        "coordinates": [
+          -0.140678,
+          50.828439
+        ],
+        "sourceUrl": "https://www.planning.data.gov.uk/entity/31836682",
+        "evidence": "Headline explicitly names the Prince Albert; the verified listed-building point identifies the Trafalgar Street venue."
+      },
+      {
+        "title": "Hove school closes following loss of water supply",
+        "place": "Blatchington Mill School, Hove",
+        "coordinates": [
+          -0.1825657338059771,
+          50.84514385
+        ],
+        "sourceUrl": "https://www.openstreetmap.org/way/92729581",
+        "evidence": "Source report explicitly identifies Blatchington Mill School."
+      },
+      {
+        "title": "Music venue raises concerns about Imperial Arcade flats",
+        "place": "Alphabet · 11 Dyke Road",
+        "coordinates": [
+          -0.145107,
+          50.824184
+        ],
+        "sourceUrl": "https://www.planning.data.gov.uk/entity/31836097",
+        "evidence": "Source report names Alphabet as the music venue affected by the Imperial Arcade proposal; the pin locates the affected venue, not the proposed flats footprint."
+      },
+      {
+        "title": "Royal Pavilion plans a Regency weekend in 2027",
+        "place": "Royal Pavilion",
+        "coordinates": [
+          -0.13764,
+          50.822356
+        ],
+        "sourceUrl": "https://www.planning.data.gov.uk/entity/31836327",
+        "evidence": "Headline explicitly names the Royal Pavilion."
+      },
+      {
+        "title": "Green Door Store announces Food Bank benefit concert",
+        "place": "Green Door Store · Brighton station arches",
+        "coordinates": [
+          -0.139421,
+          50.829271
+        ],
+        "sourceUrl": "https://ratings.food.gov.uk/business/479285",
+        "evidence": "Source report explicitly identifies the Green Door Store as the concert venue."
+      }
+    ],
+    "verification": {
+      "focusedTests": "6/6 passed",
+      "typecheck": "passed",
+      "localEndpoint": "http://127.0.0.1:5173/api/news",
+      "httpStatus": 200,
+      "items": 7,
+      "verifiedPoints": 7,
+      "mode": "partial",
+      "upstream": "GDELT HTTP429; retained dated reviewed records",
+      "rootPage": "HTTP success; title Brighton & Hove · City in view; 43291 bytes"
+    }
+  },
+  "previousSnapshot": {
+    "checkedAt": "2026-12-10T12:56:24.383892+00:00",
+    "reports": 13,
+    "publishedOn20261210": 6,
+    "preciselyLocatedReports": 1,
+    "citywideOrRegionalWithoutPins": 12,
+    "directOutletLinks": 7,
+    "content": "Original concise factual paraphrases and canonical source links. No article body, publisher image, or RSS description reproduced."
+  }
+}

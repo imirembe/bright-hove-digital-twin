@@ -1,0 +1,769 @@
+{
+  "checkedAt": "2026-12-10T13:02:24.167Z",
+  "mode": "public",
+  "beaches": [
+    {
+      "id": "west-hove-lagoon",
+      "title": "West Hove / Lagoon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1952694,
+          50.825889983176445
+        ]
+      },
+      "areaKind": "named-coastal-area",
+      "eaId": null,
+      "coordinateMeaning": "Approximate named beach-area point: interior of OSM beach polygon at the longitude of a named nearby seafront landmark (https://www.openstreetmap.org/node/5722106427). Not an official bathing-water sampling point or surveyed area boundary.",
+      "geometrySourceUrl": "https://www.openstreetmap.org/way/38237611",
+      "nameSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "west",
+      "waterQuality": {
+        "status": "unavailable",
+        "annualClass": null,
+        "annualYear": null,
+        "lastSampleAt": null,
+        "riskExpiresAt": null,
+        "riskIssuedAt": null,
+        "riskOrigin": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/",
+        "reason": "No separate Environment Agency designated-water record for this beach area"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 283.9,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "west",
+        "forecastPoint": [
+          -0.19,
+          50.82
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.82&lon=-0.19",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags"
+      ]
+    },
+    {
+      "id": "king-alfred",
+      "title": "King Alfred",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1804561,
+          50.8243758633775
+        ]
+      },
+      "areaKind": "named-coastal-area",
+      "eaId": null,
+      "coordinateMeaning": "Approximate named beach-area point: interior of OSM beach polygon at the longitude of a named nearby seafront landmark (https://www.openstreetmap.org/node/5722098714). Not an official bathing-water sampling point or surveyed area boundary.",
+      "geometrySourceUrl": "https://www.openstreetmap.org/way/38237611",
+      "nameSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "west",
+      "waterQuality": {
+        "status": "unavailable",
+        "annualClass": null,
+        "annualYear": null,
+        "lastSampleAt": null,
+        "riskExpiresAt": null,
+        "riskIssuedAt": null,
+        "riskOrigin": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/",
+        "reason": "No separate Environment Agency designated-water record for this beach area"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 283.9,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "west",
+        "forecastPoint": [
+          -0.19,
+          50.82
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.82&lon=-0.19",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags"
+      ]
+    },
+    {
+      "id": "ukj2100-15000",
+      "title": "Hove",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.166684558773012,
+          50.823211672951224
+        ]
+      },
+      "areaKind": "designated-bathing-water",
+      "eaId": "ukj2100-15000",
+      "coordinateMeaning": "Environment Agency designated bathing-water sampling point; not a whole-beach boundary",
+      "geometrySourceUrl": "https://environment.data.gov.uk/doc/bathing-water/ukj2100-15000.json",
+      "nameSourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-15000",
+      "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-15000",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "west",
+      "waterQuality": {
+        "status": "out-of-season",
+        "annualClass": "Excellent",
+        "annualYear": 2026,
+        "lastSampleAt": "2026-09-21T10:04:00.000Z",
+        "riskExpiresAt": "2026-10-02T07:29:00.000Z",
+        "riskIssuedAt": "2026-10-01T07:30:00.000Z",
+        "riskOrigin": "NON_PRF_SITE",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-15000",
+        "reason": "Outside the May–September monitoring season"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 283.9,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "west",
+        "forecastPoint": [
+          -0.19,
+          50.82
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.82&lon=-0.19",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags",
+        "water-quality-out-of-season"
+      ]
+    },
+    {
+      "id": "hove-lawns",
+      "title": "Hove Lawns",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1658294,
+          50.823016677963665
+        ]
+      },
+      "areaKind": "named-coastal-area",
+      "eaId": null,
+      "coordinateMeaning": "Approximate named beach-area point: interior of OSM beach polygon at the longitude of a named nearby seafront landmark (https://www.openstreetmap.org/node/5072905397). Not an official bathing-water sampling point or surveyed area boundary.",
+      "geometrySourceUrl": "https://www.openstreetmap.org/way/38237611",
+      "nameSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "west",
+      "waterQuality": {
+        "status": "unavailable",
+        "annualClass": null,
+        "annualYear": null,
+        "lastSampleAt": null,
+        "riskExpiresAt": null,
+        "riskIssuedAt": null,
+        "riskOrigin": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/",
+        "reason": "No separate Environment Agency designated-water record for this beach area"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 283.9,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "west",
+        "forecastPoint": [
+          -0.19,
+          50.82
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.82&lon=-0.19",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags"
+      ]
+    },
+    {
+      "id": "west-pier-bandstand",
+      "title": "West Pier / Bandstand",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.15208503462573608,
+          50.821141587730295
+        ]
+      },
+      "areaKind": "named-coastal-area",
+      "eaId": null,
+      "coordinateMeaning": "Approximate named beach-area point: interior of OSM beach polygon at the longitude of a named nearby seafront landmark (https://www.openstreetmap.org/way/96651243). Not an official bathing-water sampling point or surveyed area boundary.",
+      "geometrySourceUrl": "https://www.openstreetmap.org/way/38237611",
+      "nameSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "central",
+      "waterQuality": {
+        "status": "unavailable",
+        "annualClass": null,
+        "annualYear": null,
+        "lastSampleAt": null,
+        "riskExpiresAt": null,
+        "riskIssuedAt": null,
+        "riskOrigin": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/",
+        "reason": "No separate Environment Agency designated-water record for this beach area"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 283.9,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "central",
+        "forecastPoint": [
+          -0.13,
+          50.81
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.81&lon=-0.13",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags"
+      ]
+    },
+    {
+      "id": "ukj2100-14950",
+      "title": "Brighton Central",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.145844809909213,
+          50.82025634693602
+        ]
+      },
+      "areaKind": "designated-bathing-water",
+      "eaId": "ukj2100-14950",
+      "coordinateMeaning": "Environment Agency designated bathing-water sampling point; not a whole-beach boundary",
+      "geometrySourceUrl": "https://environment.data.gov.uk/doc/bathing-water/ukj2100-14950.json",
+      "nameSourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14950",
+      "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14950",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "central",
+      "waterQuality": {
+        "status": "out-of-season",
+        "annualClass": "Excellent",
+        "annualYear": 2026,
+        "lastSampleAt": "2026-09-24T10:16:00.000Z",
+        "riskExpiresAt": "2026-10-02T07:29:00.000Z",
+        "riskIssuedAt": "2026-10-01T07:30:00.000Z",
+        "riskOrigin": "NON_PRF_SITE",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14950",
+        "reason": "Outside the May–September monitoring season"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 283.9,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "central",
+        "forecastPoint": [
+          -0.13,
+          50.81
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.81&lon=-0.13",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags",
+        "water-quality-out-of-season"
+      ]
+    },
+    {
+      "id": "ukj2100-14900",
+      "title": "Brighton Kemptown",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.122123261573308,
+          50.81594686736635
+        ]
+      },
+      "areaKind": "designated-bathing-water",
+      "eaId": "ukj2100-14900",
+      "coordinateMeaning": "Environment Agency designated bathing-water sampling point; not a whole-beach boundary",
+      "geometrySourceUrl": "https://environment.data.gov.uk/doc/bathing-water/ukj2100-14900.json",
+      "nameSourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14900",
+      "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14900",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "central",
+      "waterQuality": {
+        "status": "out-of-season",
+        "annualClass": "Excellent",
+        "annualYear": 2026,
+        "lastSampleAt": "2026-09-21T11:05:00.000Z",
+        "riskExpiresAt": "2026-10-02T07:29:00.000Z",
+        "riskIssuedAt": "2026-10-01T07:30:00.000Z",
+        "riskOrigin": "NON_PRF_SITE",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14900",
+        "reason": "Outside the May–September monitoring season"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 283.9,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "central",
+        "forecastPoint": [
+          -0.13,
+          50.81
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.81&lon=-0.13",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags",
+        "water-quality-out-of-season"
+      ]
+    },
+    {
+      "id": "madeira-drive-black-rock",
+      "title": "Madeira Drive / Black Rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1111537,
+          50.81397064637922
+        ]
+      },
+      "areaKind": "named-coastal-area",
+      "eaId": null,
+      "coordinateMeaning": "Approximate named beach-area point: interior of OSM beach polygon at the longitude of a named nearby seafront landmark (https://www.openstreetmap.org/node/87341817). Not an official bathing-water sampling point or surveyed area boundary.",
+      "geometrySourceUrl": "https://www.openstreetmap.org/way/168472197",
+      "nameSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "central",
+      "waterQuality": {
+        "status": "unavailable",
+        "annualClass": null,
+        "annualYear": null,
+        "lastSampleAt": null,
+        "riskExpiresAt": null,
+        "riskIssuedAt": null,
+        "riskOrigin": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/",
+        "reason": "No separate Environment Agency designated-water record for this beach area"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 283.9,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "central",
+        "forecastPoint": [
+          -0.13,
+          50.81
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.81&lon=-0.13",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags"
+      ]
+    },
+    {
+      "id": "ovingdean",
+      "title": "Ovingdean",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0714754,
+          50.80620743657828
+        ]
+      },
+      "areaKind": "named-coastal-area",
+      "eaId": null,
+      "coordinateMeaning": "Approximate named beach-area point: interior of OSM beach polygon at the longitude of a named nearby seafront landmark (https://www.openstreetmap.org/node/11372330686). Not an official bathing-water sampling point or surveyed area boundary.",
+      "geometrySourceUrl": "https://www.openstreetmap.org/way/1418073663",
+      "nameSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "east",
+      "waterQuality": {
+        "status": "unavailable",
+        "annualClass": null,
+        "annualYear": null,
+        "lastSampleAt": null,
+        "riskExpiresAt": null,
+        "riskIssuedAt": null,
+        "riskOrigin": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/",
+        "reason": "No separate Environment Agency designated-water record for this beach area"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 284.5,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "east",
+        "forecastPoint": [
+          -0.05,
+          50.8
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.8&lon=-0.05",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags"
+      ]
+    },
+    {
+      "id": "ukj2100-14850",
+      "title": "Rottingdean Beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.05673,
+          50.80179
+        ]
+      },
+      "areaKind": "designated-bathing-water",
+      "eaId": "ukj2100-14850",
+      "coordinateMeaning": "Environment Agency designated bathing-water sampling point; not a whole-beach boundary",
+      "geometrySourceUrl": "https://environment.data.gov.uk/doc/bathing-water/ukj2100-14850.json",
+      "nameSourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14850",
+      "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14850",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "east",
+      "waterQuality": {
+        "status": "out-of-season",
+        "annualClass": "Excellent",
+        "annualYear": 2026,
+        "lastSampleAt": "2026-09-24T11:01:00.000Z",
+        "riskExpiresAt": "2026-10-02T07:29:00.000Z",
+        "riskIssuedAt": "2026-10-01T07:30:00.000Z",
+        "riskOrigin": "NON_PRF_SITE",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14850",
+        "reason": "Outside the May–September monitoring season"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 284.5,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "east",
+        "forecastPoint": [
+          -0.05,
+          50.8
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.8&lon=-0.05",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags",
+        "water-quality-out-of-season"
+      ]
+    },
+    {
+      "id": "ukj2100-14800",
+      "title": "Saltdean",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.041673206528577,
+          50.79930831490036
+        ]
+      },
+      "areaKind": "designated-bathing-water",
+      "eaId": "ukj2100-14800",
+      "coordinateMeaning": "Environment Agency designated bathing-water sampling point; not a whole-beach boundary",
+      "geometrySourceUrl": "https://environment.data.gov.uk/doc/bathing-water/ukj2100-14800.json",
+      "nameSourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14800",
+      "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14800",
+      "checkedAt": "2026-12-10T13:02:24.167Z",
+      "weatherRegionId": "east",
+      "waterQuality": {
+        "status": "out-of-season",
+        "annualClass": "Excellent",
+        "annualYear": 2026,
+        "lastSampleAt": "2026-09-10T11:44:00.000Z",
+        "riskExpiresAt": "2026-10-02T07:29:00.000Z",
+        "riskIssuedAt": "2026-10-01T07:30:00.000Z",
+        "riskOrigin": "NON_PRF_SITE",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://environment.data.gov.uk/bwq/profiles/profile.html?site=ukj2100-14800",
+        "reason": "Outside the May–September monitoring season"
+      },
+      "weather": {
+        "status": "forecast",
+        "windSpeedMph": 25.5,
+        "windFromDegrees": 284.5,
+        "gustMph": null,
+        "airTempC": 11.6,
+        "validAt": "2026-12-10T13:00:00.000Z",
+        "updatedAt": "2026-12-10T11:21:46.000Z",
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "regionId": "east",
+        "forecastPoint": [
+          -0.05,
+          50.8
+        ],
+        "sourceUrl": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50.8&lon=-0.05",
+        "reason": "Regional model forecast · wind direction is from"
+      },
+      "marine": {
+        "status": "unavailable",
+        "waveHeightM": null,
+        "waveFromDegrees": null,
+        "wavePeriodS": null,
+        "seaTemperatureC": null,
+        "validAt": null,
+        "checkedAt": "2026-12-10T13:02:24.167Z",
+        "sourceUrl": "https://open-meteo.com/en/docs/marine-weather-api",
+        "modelPoint": null,
+        "reason": "Commercial marine service not configured"
+      },
+      "flags": "unknown",
+      "advice": "check-locally",
+      "cautions": [
+        "check-beach-flags",
+        "water-quality-out-of-season"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ea-bathing-water",
+      "title": "Environment Agency bathing waters",
+      "url": "https://environment.data.gov.uk/doc/bathing-water.json?district.gssCode=E06000043&_pageSize=20&_properties=latestRiskPrediction.prfOriginType,latestRiskPrediction.predictedAt",
+      "licence": "Open Government Licence v3.0",
+      "attribution": "Contains Environment Agency information © Environment Agency and database right",
+      "serviceUse": "Public open data; annual assessment and dated current advice are separate"
+    },
+    {
+      "id": "met-norway",
+      "title": "MET Norway regional weather forecast",
+      "url": "https://api.met.no/doc/TermsOfService",
+      "licence": "CC BY 4.0 / NLOD 2.0",
+      "attribution": "Data from MET Norway",
+      "serviceUse": "Commercial reuse allowed with attribution; identifying User-Agent, shared cache through Expires, under 20 requests/second"
+    },
+    {
+      "id": "osm-beach-locations",
+      "title": "OpenStreetMap beach polygons",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "serviceUse": "Derived approximate beach-area locations from local Geofabrik PBF snapshot 2026-12-08; no remote Overpass service"
+    },
+    {
+      "id": "bhcc-beach-names",
+      "title": "Brighton & Hove City Council beach-area diagram",
+      "url": "https://democracy.brighton-hove.gov.uk/documents/g10706/Public%20reports%20pack%2009th-Mar-2023%2016.00%20Tourism%20Equalities%20Communities%20Culture%20Committee.pdf?T=10#page=197",
+      "licence": "Public council report; beach names used as facts",
+      "attribution": "Brighton & Hove City Council, 9 March 2023, beach safety report",
+      "serviceUse": "Names and diagram geography only; no current lifeguard hours inferred"
+    },
+    {
+      "id": "rnli-water-safety",
+      "title": "RNLI beach flags and cold-water guidance",
+      "url": "https://rnli.org/water-safety/beach-safety/flags-and-signs",
+      "licence": "Linked guidance; no reproduced imagery",
+      "attribution": "RNLI",
+      "serviceUse": "Safety guidance linked, local flags/lifeguards remain unknown"
+    }
+  ],
+  "errors": []
+}

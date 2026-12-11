@@ -1,0 +1,3 @@
+import type {MapFeature} from "./map";
+export function pointKey(feature:MapFeature):string|null{const c=feature.geometry.coordinates;return feature.geometry.type==="Point"&&Array.isArray(c)?`${Number(c[0]).toFixed(5)},${Number(c[1]).toFixed(5)}`:null;}
+export function groupVenueMarkers(features:MapFeature[]):MapFeature[]{const groups=new Map<string,MapFeature[]>();for(const f of features){const key=pointKey(f);if(!key)continue;const list=groups.get(key)||[];list.push(f);groups.set(key,list);}return[...groups.values()].map(group=>{const marker=group.find(f=>f.properties.markerBadge==="popular")||group[0];return {...marker,properties:{...marker.properties,groupCount:group.length,title:group.length>1?`${group.length} updates at this location`:marker.properties.title}};});}

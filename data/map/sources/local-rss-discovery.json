@@ -1,0 +1,460 @@
+{
+  "checkedAt": "2026-12-10T15:28:52Z",
+  "purpose": "Primary-source RSS discovery for Brighton & Hove city map. This is research evidence, not blanket permission to publish every working feed.",
+  "selectionPolicy": {
+    "publicMetadata": "Enable public feed ingestion only for explicit website/blog RSS syndication invitation or applicable open licence.",
+    "privateReader": "Reader-only invitations do not enable public commercial metadata display.",
+    "scope": "Publish on the city map only when a story itself identifies a specific site, street or venue inside Brighton & Hove; no publisher-office or generic city-centre pins.",
+    "content": "Use bounded headline/date/source/link metadata. Do not copy RSS full-text/article bodies or images.",
+    "events": "Route event feeds to Events/Meetups/Activities and deduplicate across formats; do not use an event occurrence date as News publication date."
+  },
+  "summary": {
+    "candidatesChecked": 10,
+    "workingXmlFeeds": 9,
+    "currentRecommendedSources": 6,
+    "publicMetadataSourcesReady": [
+      "sussex-its-rss",
+      "culture-in-our-city-rss",
+      "tickts-brighton-rss"
+    ],
+    "publicMetadataNewsLimit": "ITS has current updates but many are purely online services; Culture feed is periodic. These cannot guarantee daily location-specific city news by themselves. Brighton Source and ImJustBrighton are current relevant additional candidates with public display rights not yet established."
+  },
+  "sources": [
+    {
+      "id": "sussex-its-rss",
+      "title": "University of Sussex IT Services",
+      "siteUrl": "https://www.sussex.ac.uk/its/news/latestnews",
+      "feedUrl": "https://www.sussex.ac.uk/its/news/rss.xml",
+      "scope": "Official university IT service news; most items concern online systems rather than map locations.",
+      "usage": "public-metadata",
+      "termsUrl": "https://www.sussex.ac.uk/its/news/latestnews",
+      "evidence": "The publisher explicitly offers this RSS feed for including latest news items in a website, blog or email program. The page links directly to /its/news/rss.xml.",
+      "attribution": "University of Sussex IT Services; link each item to its original story.",
+      "recommended": true,
+      "recommendedFor": "News only when an item names a physical site; otherwise a campus service panel.",
+      "publicationEnabled": true,
+      "limits": [
+        "Use headline, date, source and source link only; do not republish article bodies or pictures.",
+        "A service outage without a named physical site must not receive an invented Falmer or city-centre pin.",
+        "853-item feed is below 2 MB; cap parsed items after sorting by actual publication date."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/sussex-its.body",
+      "bytes": 580307,
+      "httpStatus": 200,
+      "contentType": "application/xml",
+      "format": "RSS 2.0",
+      "feedTitle": "University of Sussex IT Services Latest News",
+      "xmlValid": true,
+      "itemCount": 853,
+      "lastPublishedAt": "2026-12-10T11:55:10+00:00",
+      "samples": [
+        {
+          "title": "Temporary Unavailability of Reporting and Analytics - Today",
+          "publishedAt": "Thu, 10 Dec 2026 11:55:10 +0000",
+          "url": "http://www.sussex.ac.uk/its/news/story?anchor=1796903710"
+        },
+        {
+          "title": "RESOLVED - Turnitin Service Incident - Dec 8 2026",
+          "publishedAt": "Tue, 08 Dec 2026 10:00:11 +0000",
+          "url": "http://www.sussex.ac.uk/its/news/story?anchor=1796723914"
+        },
+        {
+          "title": "Turnitin Service Incident - Dec 8 2026",
+          "publishedAt": "Tue, 08 Dec 2026 09:14:02 +0000",
+          "url": "http://www.sussex.ac.uk/its/news/story?anchor=1796721242"
+        }
+      ],
+      "checkedAt": "2026-12-10T15:28:52Z"
+    },
+    {
+      "id": "culture-in-our-city-rss",
+      "title": "Culture in Our City",
+      "siteUrl": "https://cultureinourcity.com/",
+      "feedUrl": "https://cultureinourcity.com/feed/",
+      "scope": "Brighton & Hove cultural strategy, opportunities and regional partnerships.",
+      "usage": "public-metadata",
+      "termsUrl": "https://cultureinourcity.com/accessibility-statement/",
+      "evidence": "The publisher accessibility statement explicitly permits reuse of website data/content under the Open Government Licence except where an individual page specifies otherwise.",
+      "attribution": "Culture in Our City / Brighton & Hove City Council, licensed under the Open Government Licence; link each original item.",
+      "recommended": true,
+      "recommendedFor": "Culture/news; useful periodically rather than for daily breaking news.",
+      "publicationEnabled": true,
+      "limits": [
+        "Retain attribution and source link; honour any item-specific third-party exclusions.",
+        "Do not copy third-party images, logos or article bodies.",
+        "Broad Sussex partnerships/policy stories need no map pin unless a specific site is named."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/culture-city.body",
+      "bytes": 30678,
+      "httpStatus": 200,
+      "contentType": "application/rss+xml; charset=UTF-8",
+      "format": "RSS 2.0",
+      "feedTitle": "Culture in Our City",
+      "xmlValid": true,
+      "itemCount": 10,
+      "lastPublishedAt": "2026-11-11T14:33:54+00:00",
+      "samples": [
+        {
+          "title": "Culture Sussex – A New Regional Cultural Partnership",
+          "publishedAt": "Wed, 11 Nov 2026 14:33:54 +0000",
+          "url": "https://cultureinourcity.com/culture-sussex-a-new-regional-cultural-partnership/"
+        },
+        {
+          "title": "A New City Plan for a Better Brighton & Hove",
+          "publishedAt": "Thu, 16 Jul 2026 09:25:24 +0000",
+          "url": "https://cultureinourcity.com/a-new-city-plan-for-a-better-brighton-hove/"
+        },
+        {
+          "title": "Brighton & Hove Culture Alliance Advisory Group Opportunity",
+          "publishedAt": "Thu, 16 Jul 2026 09:01:56 +0000",
+          "url": "https://cultureinourcity.com/brighton-hove-culture-alliance-advisory-group-opportunity/"
+        }
+      ],
+      "checkedAt": "2026-12-10T15:28:52Z"
+    },
+    {
+      "id": "tickts-brighton-rss",
+      "title": "tickts Brighton events",
+      "siteUrl": "https://tickts.co.uk/for-editors/brighton",
+      "feedUrl": "https://tickts.co.uk/feed/whats-on/brighton.xml",
+      "scope": "Small curated Brighton event feed with named venues.",
+      "usage": "public-metadata",
+      "termsUrl": "https://tickts.co.uk/for-editors/brighton",
+      "evidence": "The primary For editors page advertises free RSS, JSON and iCal syndication and copy/paste or CMS import. This exact XML endpoint returned a functional RSS feed.",
+      "attribution": "tickts; link to original event and event organiser when supplied.",
+      "recommended": true,
+      "recommendedFor": "Events or Activities; this source already has a JSON/ICS integration, so deduplicate.",
+      "publicationEnabled": true,
+      "dateSemantics": "RSS pubDate in this feed is the event occurrence time, including future dates. It is not evidence of news publication.",
+      "limits": [
+        "Do not route these future event pubDate values to News or label them today’s news.",
+        "Keep one canonical event when JSON/ICS/RSS list the same event.",
+        "Geocode the actual named event venue, not Brighton generally."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/tickts.body",
+      "bytes": 5388,
+      "httpStatus": 200,
+      "contentType": "application/rss+xml; charset=utf-8",
+      "format": "RSS 2.0",
+      "feedTitle": "What's on in Brighton – tickts",
+      "xmlValid": true,
+      "itemCount": 5,
+      "lastPublishedAt": null,
+      "samples": [
+        {
+          "title": "Yoga Trapeze Suspension Training @ The Box",
+          "publishedAt": "Thu, 10 Dec 2026 18:30:00 +0000",
+          "url": "https://tickts.co.uk/events/yoga-trapeze-the-box"
+        },
+        {
+          "title": "Yoga Trapeze Suspension Training @ FMG Project",
+          "publishedAt": "Sat, 12 Dec 2026 10:00:00 +0000",
+          "url": "https://tickts.co.uk/events/yoga-trapeze-class"
+        },
+        {
+          "title": "Queer Xmas Party",
+          "publishedAt": "Wed, 16 Dec 2026 19:00:00 +0000",
+          "url": "https://tickts.co.uk/events/queer-xmas-party"
+        }
+      ],
+      "checkedAt": "2026-12-10T15:28:52Z",
+      "latestEventAt": "2027-01-19T20:00:00+00:00"
+    },
+    {
+      "id": "brighton-source-rss",
+      "title": "Brighton Source",
+      "siteUrl": "https://brightonsource.co.uk/",
+      "feedUrl": "https://brightonsource.co.uk/feed/",
+      "scope": "Independent city culture and live-music reporting, frequently naming venues.",
+      "usage": "permission-needed",
+      "termsUrl": "https://brightonsource.co.uk/contact/",
+      "evidence": "The live feed is advertised by the site and contains current items. The checked site/contact pages did not provide an explicit public commercial RSS republication licence. A public XML endpoint alone does not establish this permission.",
+      "attribution": "Brighton Source; retain story link and author credit when authorised.",
+      "recommended": true,
+      "recommendedFor": "Strong additional local culture/news source after public metadata display permission is settled.",
+      "publicationEnabled": false,
+      "limits": [
+        "RSS includes full article body; do not copy it.",
+        "Keep as reader/source-directory link until public metadata syndication permission is recorded.",
+        "Venue examples include The Prince Albert; pin the article subject, not the publisher address."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/source.body",
+      "bytes": 56876,
+      "httpStatus": 200,
+      "contentType": "application/rss+xml; charset=UTF-8",
+      "format": "RSS 2.0",
+      "feedTitle": "Brighton Source",
+      "xmlValid": true,
+      "itemCount": 10,
+      "lastPublishedAt": "2026-12-10T10:37:29+00:00",
+      "samples": [
+        {
+          "title": "Surf’s Up At The Prince Albert This Weekend",
+          "publishedAt": "Thu, 10 Dec 2026 10:37:29 +0000",
+          "url": "https://brightonsource.co.uk/previews/surfs-up-at-the-prince-albert-this-weekend/"
+        },
+        {
+          "title": "Independent Brighton Band Sponsors Football Team",
+          "publishedAt": "Wed, 09 Dec 2026 15:13:36 +0000",
+          "url": "https://brightonsource.co.uk/news/independent-brighton-band-sponsors-football-team/"
+        },
+        {
+          "title": "More Headliners Announced For On The Beach 2027",
+          "publishedAt": "Mon, 07 Dec 2026 13:57:18 +0000",
+          "url": "https://brightonsource.co.uk/previews/more-headliners-announced-for-on-the-beach-2027/"
+        }
+      ],
+      "checkedAt": "2026-12-10T15:28:52Z"
+    },
+    {
+      "id": "imjustbrighton-rss",
+      "title": "ImJustBrighton",
+      "siteUrl": "https://www.imjustbrighton.co.uk/help",
+      "feedUrl": "https://www.imjustbrighton.co.uk/brighton-news?format=rss",
+      "scope": "Current Brighton, Hove and wider Sussex news; includes precise named venues and streets plus regional stories.",
+      "usage": "personal-reader",
+      "termsUrl": "https://www.imjustbrighton.co.uk/terms-of-service",
+      "evidence": "The primary Help page explicitly advertises adding this feed to a news reader app. Terms section 4 prohibits reproducing, distributing, publicly displaying or republishing material without prior written consent; no public-commercial feed exception was found.",
+      "evidenceUrls": [
+        "https://www.imjustbrighton.co.uk/help",
+        "https://www.imjustbrighton.co.uk/terms-of-service"
+      ],
+      "attribution": "ImJustBrighton; retain article link and author credit when authorised.",
+      "recommended": true,
+      "recommendedFor": "Private RSS reader; valuable potential public news source with publisher permission.",
+      "publicationEnabled": false,
+      "limits": [
+        "Reader subscription invitation is not permission for an advertising-supported public news aggregation.",
+        "Some items are national/regional or outside city boundary; do not assign generic Brighton pins.",
+        "Named subject example: The Actors pub in Brighton; article about A27 near Shoreham Airport is outside city scope."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/imjust.body",
+      "bytes": 140911,
+      "httpStatus": 200,
+      "contentType": "application/rss+xml; charset=utf-8",
+      "format": "RSS 2.0",
+      "feedTitle": "ImJustBrighton | Brighton news today, Hove and Sussex",
+      "xmlValid": true,
+      "itemCount": 20,
+      "lastPublishedAt": "2026-12-10T15:14:54+00:00",
+      "samples": [
+        {
+          "title": "Flu hits record level in England's hospitals as Sussex keeps visiting limits and mask rules",
+          "publishedAt": "Thu, 10 Dec 2026 15:14:54 +0000",
+          "url": "https://www.imjustbrighton.co.uk/brighton-news/flu-record-level-hospitals-sussex-visiting-limits-masks-10-december-2026"
+        },
+        {
+          "title": "Man arrested on suspicion of drug-driving after lorry overturns on A27 near Shoreham Airport",
+          "publishedAt": "Thu, 10 Dec 2026 15:07:40 +0000",
+          "url": "https://www.imjustbrighton.co.uk/brighton-news/a27-lorry-overturned-new-monks-farm-roundabout-shoreham-drug-driving-arrest"
+        },
+        {
+          "title": "Documentary to film LGBTQ+ conversations at The Actors pub in Brighton before it closes",
+          "publishedAt": "Thu, 10 Dec 2026 15:07:24 +0000",
+          "url": "https://www.imjustbrighton.co.uk/brighton-news/the-actors-brighton-lgbtq-documentary-january-2027"
+        }
+      ],
+      "checkedAt": "2026-12-10T15:28:52Z"
+    },
+    {
+      "id": "sussex-digital-brighton-rss",
+      "title": "SussexDigital Brighton tech events",
+      "siteUrl": "https://sussex.digital/tech-events-brighton-hove/",
+      "feedUrl": "https://sussex.digital/events/subscribe/rss/?event_discovery=tech-brighton",
+      "scope": "Tech and digital community meetups around Brighton & Hove; explicit venue/event metadata.",
+      "usage": "permission-needed",
+      "termsUrl": "https://sussex.digital/terms-and-conditions/",
+      "evidence": "The publisher offers an RSS subscribe endpoint, which returned current XML. Its checked terms describe listings and organiser submissions but do not grant third-party public-commercial syndication rights.",
+      "attribution": "SussexDigital and original event organiser; source event links.",
+      "recommended": true,
+      "recommendedFor": "Meetups/Events, separate from News; existing ICS integration should share canonical event identifiers.",
+      "publicationEnabled": false,
+      "limits": [
+        "Use reader/directory link until public syndication permission is documented.",
+        "No duplication of the same activity in multiple event categories or News.",
+        "Geocode named actual venue; keep online events unpinned."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/sussex-digital.body",
+      "bytes": 46668,
+      "httpStatus": 200,
+      "contentType": "application/rss+xml; charset=UTF-8",
+      "format": "RSS 2.0",
+      "feedTitle": "SussexDigital | Upcoming events: Tech Events in Brighton",
+      "xmlValid": true,
+      "itemCount": 59,
+      "lastPublishedAt": "2026-12-10T05:01:29+00:00",
+      "samples": [
+        {
+          "title": "Silicon Brighton Big Festive Meetup",
+          "publishedAt": "Thu, 10 Dec 2026 05:01:29 +0000",
+          "url": "https://sussex.digital/events/silicon-brighton-big-festive-meetup/"
+        },
+        {
+          "title": "Claude Code Anonymous Brighton (Vibe Code Demo Party)",
+          "publishedAt": "Wed, 09 Dec 2026 00:40:27 +0000",
+          "url": "https://sussex.digital/events/claude-code-anonymous-brighton-5/"
+        },
+        {
+          "title": "Brighton alt.net 2026 Xmas Special",
+          "publishedAt": "Sun, 06 Dec 2026 21:50:14 +0000",
+          "url": "https://sussex.digital/events/brighton-alt-net-2026-xmas-special/"
+        }
+      ],
+      "checkedAt": "2026-12-10T15:28:52Z"
+    },
+    {
+      "id": "resource-centre-rss",
+      "title": "Brighton Resource Centre",
+      "siteUrl": "https://resourcecentre.org.uk/",
+      "feedUrl": "https://resourcecentre.org.uk/feed/",
+      "scope": "Community support and resource-centre updates; the RSS feed is stale.",
+      "usage": "permission-needed",
+      "termsUrl": "https://www.resourcecentre.org.uk/information/",
+      "evidence": "The RSS feed works but newest item is July 2022. Resource Centre information sheets carry per-document Creative Commons licences, including CC-BY-SA 4.0 on some sheets; these must not be extended to every news/feed article.",
+      "evidenceUrls": [
+        "https://www.resourcecentre.org.uk/information/",
+        "https://www.resourcecentre.org.uk/wp-content/uploads/2013/04/committee.pdf"
+      ],
+      "attribution": "Resource Centre; follow each item’s specific licence if separately used.",
+      "recommended": false,
+      "recommendedFor": "Community reference directory only; exclude stale feed from current news.",
+      "publicationEnabled": false,
+      "limits": [
+        "Do not use this feed to fill today’s News.",
+        "Do not apply an information-sheet CC licence to unrelated feed posts."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/resource-centre.body",
+      "bytes": 24739,
+      "httpStatus": 200,
+      "contentType": "application/rss+xml; charset=UTF-8",
+      "format": "RSS 2.0",
+      "feedTitle": "Resource Centre",
+      "xmlValid": true,
+      "itemCount": 10,
+      "lastPublishedAt": "2022-07-29T10:56:40+00:00",
+      "samples": [
+        {
+          "title": "Tribute to our trustee, Barry Hughes",
+          "publishedAt": "Fri, 29 Jul 2022 10:56:40 +0000",
+          "url": "https://resourcecentre.org.uk/tribute-to-our-trustee-barry-hughes/"
+        },
+        {
+          "title": "Community Works “Read a funding bid” service",
+          "publishedAt": "Tue, 01 Jun 2021 12:27:31 +0000",
+          "url": "https://resourcecentre.org.uk/community-works-read-a-funding-bid-service/"
+        },
+        {
+          "title": "Online fundraising training from Community Works",
+          "publishedAt": "Tue, 24 Nov 2020 11:59:51 +0000",
+          "url": "https://resourcecentre.org.uk/online-fundraising-training-from-community-works/"
+        }
+      ],
+      "checkedAt": "2026-12-10T15:28:52Z"
+    },
+    {
+      "id": "onca-rss",
+      "title": "ONCA",
+      "siteUrl": "https://onca.org.uk/",
+      "feedUrl": "https://onca.org.uk/feed/",
+      "scope": "Archive of former Brighton gallery activity.",
+      "usage": "unverified",
+      "termsUrl": null,
+      "evidence": "Feed is valid but newest item is the December 2024 Goodbye ONCA Gallery farewell. It is an archive, not a current venue/events feed.",
+      "attribution": "ONCA; source link for any separately authorised archival use.",
+      "recommended": false,
+      "recommendedFor": "Archive only.",
+      "publicationEnabled": false,
+      "limits": [
+        "Exclude as current operating venue, current events or fresh news.",
+        "Reuse licence was not established."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/onca.body",
+      "bytes": 16324,
+      "httpStatus": 200,
+      "contentType": "application/rss+xml; charset=UTF-8",
+      "format": "RSS 2.0",
+      "feedTitle": "O N C A",
+      "xmlValid": true,
+      "itemCount": 20,
+      "lastPublishedAt": "2024-12-29T13:20:26+00:00",
+      "samples": [
+        {
+          "title": "Goodbye ONCA Gallery",
+          "publishedAt": "Sun, 29 Dec 2024 13:20:26 +0000",
+          "url": "https://onca.org.uk/final-words/"
+        },
+        {
+          "title": "2024 Exhibitions",
+          "publishedAt": "Thu, 26 Dec 2024 20:29:20 +0000",
+          "url": "https://onca.org.uk/2024-exhibitions/"
+        },
+        {
+          "title": "Artist in Residence: Nalo Solo",
+          "publishedAt": "Thu, 26 Dec 2024 16:33:54 +0000",
+          "url": "https://onca.org.uk/nalo-solo/"
+        }
+      ],
+      "checkedAt": "2026-12-10T15:28:52Z"
+    },
+    {
+      "id": "brighton-journal-rss",
+      "title": "Brighton Journal",
+      "siteUrl": "https://brightonjournal.co.uk/",
+      "feedUrl": "https://brightonjournal.co.uk/feed/",
+      "scope": "Independent local news/culture publication; advertised RSS endpoint is currently broken.",
+      "usage": "unverified",
+      "termsUrl": null,
+      "evidence": "Homepage advertises /feed/ as application/rss+xml but HTTP GET returns status 200 text/html and a homepage, not XML. ?feed=rss2 also returned HTML.",
+      "alternateFeedChecked": "https://brightonjournal.co.uk/?feed=rss2",
+      "attribution": "Brighton Journal if a functional authorised source becomes available.",
+      "recommended": false,
+      "recommendedFor": "Source-directory link; do not ingest HTML as RSS.",
+      "publicationEnabled": false,
+      "limits": [
+        "A successful HTTP status does not make a feed functional.",
+        "Do not fall back to scraping article bodies."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/journal.body",
+      "bytes": 681192,
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "format": "HTML instead of feed",
+      "xmlValid": false,
+      "itemCount": null,
+      "lastPublishedAt": null,
+      "samples": [],
+      "checkedAt": "2026-12-10T15:28:52Z"
+    },
+    {
+      "id": "bhcc-people-scrutiny-rss",
+      "title": "Brighton & Hove council committee RSS",
+      "siteUrl": "https://democracy.brighton-hove.gov.uk/",
+      "feedUrl": "https://democracy.brighton-hove.gov.uk/mgRss.aspx?CID=1126&FID=12",
+      "scope": "People Scrutiny committee document publication notifications.",
+      "usage": "public-metadata",
+      "termsUrl": "https://democracy.brighton-hove.gov.uk/ieDecisionDetails.aspx?Id=1684",
+      "evidence": "The XML endpoint returned a valid modern.gov feed titled BHCC - What’s new for People Scrutiny but zero current items. The council’s approved OGL decision explicitly licenses council public website data/content except authorised exclusions.",
+      "attribution": "Brighton & Hove City Council, licensed under the Open Government Licence; link original document/decision.",
+      "recommended": false,
+      "recommendedFor": "Official committee/document discovery after confirming the intended committee and suitable current-item window.",
+      "publicationEnabled": false,
+      "limits": [
+        "Not an editorial daily-news feed; zero current items means it cannot fill today’s News.",
+        "Committee meeting address is not the physical subject of each report.",
+        "Do not treat the feed request time/channel pubDate as a news publication date.",
+        "Do not extend OGL to third-party documents or modern.gov software/branding."
+      ],
+      "samplePath": "unbundled-research/more-rss-audit/council-committee.body",
+      "bytes": 575,
+      "httpStatus": null,
+      "contentType": null,
+      "format": "RSS 2.0",
+      "feedTitle": "BHCC - What's new for People Scrutiny",
+      "xmlValid": true,
+      "itemCount": 0,
+      "lastPublishedAt": null,
+      "samples": [],
+      "checkedAt": "2026-12-10T15:28:52Z"
+    }
+  ]
+}

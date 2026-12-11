@@ -1,0 +1,373 @@
+{
+  "checkedAt": "2026-12-10T21:21:54.178515+00:00",
+  "important": "Covers are publisher-supplied illustrations. Separately licensed venue photographs are labelled as venue photos, with their capture date; they do not depict the event.",
+  "metaLicence": "Summaries and covers: CC BY 4.0, attribution 'Come Alone / Meet & Mint'. Event facts from third-party open data: see each event's attribution and license fields.",
+  "images": [
+    {
+      "itemId": "come-alone:jw13-brighton-duality-draw-to-live-music",
+      "title": "Duality: Draw to Live Music at Fabrica",
+      "sourceUrl": "https://fabrica.org.uk/events/duality-dec",
+      "startsAt": "2026-12-10T19:30:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw13-brighton-duality-draw-to-live-music.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Duality: Draw to Live Music at Fabrica",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/duality.webp"
+    },
+    {
+      "itemId": "come-alone:jw14-brighton-nightfair-before-christmas",
+      "title": "NightFair Before Christmas, gothic art market at Fabrica",
+      "sourceUrl": "https://fabrica.org.uk/events/-the-nightfair-brighton-dec-26",
+      "startsAt": "2026-12-12T12:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw14-brighton-nightfair-before-christmas.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for NightFair Before Christmas, gothic art market at Fabrica",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/nightfair.webp"
+    },
+    {
+      "itemId": "come-alone:jw15-brighton-peter-pan-little-theatre",
+      "title": "Peter Pan at Brighton Little Theatre, December run opening",
+      "sourceUrl": "https://www.brightonlittletheatre.com/events/peterpan",
+      "startsAt": "2026-12-12T19:30:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw15-brighton-peter-pan-little-theatre.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Peter Pan at Brighton Little Theatre, December run opening",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw15-brighton-peter-pan-little-theatre.webp"
+    },
+    {
+      "itemId": "come-alone:jw16-brighton-candlelit-christmas-chorale",
+      "title": "Candlelit Christmas Concert with Brighton Chorale at Fabrica",
+      "sourceUrl": "https://fabrica.org.uk/events/candlelit-christmas-concert",
+      "startsAt": "2026-12-15T19:30:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw16-brighton-candlelit-christmas-chorale.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Candlelit Christmas Concert with Brighton Chorale at Fabrica",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/chorale.webp"
+    },
+    {
+      "itemId": "come-alone:jw17-brighton-tokyo-godfathers-fabrica",
+      "title": "Next Level Anime: Tokyo Godfathers (12A) at Fabrica",
+      "sourceUrl": "https://fabrica.org.uk/events/next-level-anime-tokyo-godfathers",
+      "startsAt": "2026-12-16T19:30:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw17-brighton-tokyo-godfathers-fabrica.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Next Level Anime: Tokyo Godfathers (12A) at Fabrica",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw17-brighton-tokyo-godfathers-fabrica.webp"
+    },
+    {
+      "itemId": "come-alone:jw18-brighton-nye-ceilidh-fabrica",
+      "title": "New Year's Eve ceilidh with Ceilios, a Fabrica fundraiser",
+      "sourceUrl": "https://fabrica.org.uk/events/new-years-eve-26",
+      "startsAt": "2026-12-31T21:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw18-brighton-nye-ceilidh-fabrica.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for New Year's Eve ceilidh with Ceilios, a Fabrica fundraiser",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw18-brighton-nye-ceilidh-fabrica.webp"
+    },
+    {
+      "itemId": "come-alone:jw19-brighton-sugar-free-birthday-hope-ruin",
+      "title": "Sugar-Free Birthday: Other Half, Tummyache and more at Hope & Ruin",
+      "sourceUrl": "https://www.hope.pub/event/sugar-free-birthday-other-half-tummyache-more-2/",
+      "startsAt": "2027-01-23T18:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw19-brighton-sugar-free-birthday-hope-ruin.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Sugar-Free Birthday: Other Half, Tummyache and more at Hope & Ruin",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw19-brighton-sugar-free-birthday-hope-ruin.webp"
+    },
+    {
+      "itemId": "come-alone:jw20-brighton-dinner-little-theatre",
+      "title": "Dinner by Moira Buffini at Brighton Little Theatre",
+      "sourceUrl": "https://www.brightonlittletheatre.com/events/dinner",
+      "startsAt": "2027-01-26T19:30:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw20-brighton-dinner-little-theatre.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Dinner by Moira Buffini at Brighton Little Theatre",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw20-brighton-dinner-little-theatre.webp"
+    },
+    {
+      "itemId": "come-alone:jw21-brighton-tv-priest-green-door-store",
+      "title": "TV Priest live at The Green Door Store",
+      "sourceUrl": "https://thegreendoorstore.co.uk/events/page/2/",
+      "startsAt": "2027-01-28T19:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw21-brighton-tv-priest-green-door-store.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for TV Priest live at The Green Door Store",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw21-brighton-tv-priest-green-door-store.webp"
+    },
+    {
+      "itemId": "come-alone:jw22-brighton-mark-watson-nhs-benefit",
+      "title": "Mark Watson with Elaine Fellows and Graeme Collard at The Old Market",
+      "sourceUrl": "https://www.theoldmarket.com/shows/mark-watson",
+      "startsAt": "2027-01-30T20:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw22-brighton-mark-watson-nhs-benefit.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Mark Watson with Elaine Fellows and Graeme Collard at The Old Market",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw22-brighton-mark-watson-nhs-benefit.webp"
+    },
+    {
+      "itemId": "come-alone:jw23-brighton-pierre-novellie-old-market",
+      "title": "Pierre Novellie: Okay, One More Then Bedtime at The Old Market",
+      "sourceUrl": "https://www.theoldmarket.com/shows/pierre-novellie",
+      "startsAt": "2027-02-05T19:30:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw23-brighton-pierre-novellie-old-market.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Pierre Novellie: Okay, One More Then Bedtime at The Old Market",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw23-brighton-pierre-novellie-old-market.webp"
+    },
+    {
+      "itemId": "come-alone:jw24-brighton-ceyda-tanc-ayna-old-market",
+      "title": "Ceyda Tanc Dance: Ayna, contemporary dance at The Old Market",
+      "sourceUrl": "https://www.theoldmarket.com/shows/ceyda-tanc-ayna",
+      "startsAt": "2027-02-12T18:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw24-brighton-ceyda-tanc-ayna-old-market.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Ceyda Tanc Dance: Ayna, contemporary dance at The Old Market",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw24-brighton-ceyda-tanc-ayna-old-market.webp"
+    },
+    {
+      "itemId": "come-alone:jw25-brighton-greg-freeman-green-door-store",
+      "title": "Greg Freeman live at The Green Door Store",
+      "sourceUrl": "https://thegreendoorstore.co.uk/events/page/2/",
+      "startsAt": "2027-02-18T19:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw25-brighton-greg-freeman-green-door-store.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Greg Freeman live at The Green Door Store",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw25-brighton-greg-freeman-green-door-store.webp"
+    },
+    {
+      "itemId": "come-alone:jw26-brighton-daniel-martinez-flamenco-old-market",
+      "title": "Daniel Martinez Flamenco Company: Al Compas del Querer",
+      "sourceUrl": "https://www.theoldmarket.com/shows/daniel-martinez-flamenco-company-al-compas-del-querer-flamenco",
+      "startsAt": "2027-02-28T19:30:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw26-brighton-daniel-martinez-flamenco-old-market.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Daniel Martinez Flamenco Company: Al Compas del Querer",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw26-brighton-daniel-martinez-flamenco-old-market.webp"
+    },
+    {
+      "itemId": "come-alone:jw27-brighton-dolly-wests-kitchen-little-theatre",
+      "title": "Dolly West's Kitchen by Frank McGuinness at Brighton Little Theatre",
+      "sourceUrl": "https://www.brightonlittletheatre.com/events/dollywestskitchen",
+      "startsAt": "2027-03-02T19:30:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw27-brighton-dolly-wests-kitchen-little-theatre.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Dolly West's Kitchen by Frank McGuinness at Brighton Little Theatre",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw27-brighton-dolly-wests-kitchen-little-theatre.webp"
+    },
+    {
+      "itemId": "come-alone:jw28-brighton-funke-two-tone-baby-green-door-store",
+      "title": "Funke & The Two Tone Baby live at The Green Door Store",
+      "sourceUrl": "https://thegreendoorstore.co.uk/events/page/3/",
+      "startsAt": "2027-03-12T19:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw28-brighton-funke-two-tone-baby-green-door-store.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Funke & The Two Tone Baby live at The Green Door Store",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw28-brighton-funke-two-tone-baby-green-door-store.webp"
+    },
+    {
+      "itemId": "come-alone:jw29-brighton-kendal-mountain-festival-tour-2027",
+      "title": "Kendal Mountain Festival Live tour 2027 at The Old Market",
+      "sourceUrl": "https://www.theoldmarket.com/shows/kendal-mountain-festival-live-tour-2027",
+      "startsAt": "2027-03-17T19:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw29-brighton-kendal-mountain-festival-tour-2027.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for Kendal Mountain Festival Live tour 2027 at The Old Market",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw29-brighton-kendal-mountain-festival-tour-2027.webp"
+    },
+    {
+      "itemId": "come-alone:jw30-brighton-world-peace-green-door-store",
+      "title": "World Peace live at The Green Door Store",
+      "sourceUrl": "https://thegreendoorstore.co.uk/events/page/3/",
+      "startsAt": "2027-03-26T19:00:00+00:00",
+      "imageUrl": "https://covers.comealone.app/m/jw30-brighton-world-peace-green-door-store.webp",
+      "imageType": "source-supplied-illustration",
+      "credit": "Come Alone / Meet & Mint",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenceEvidenceUrls": [
+        "https://comealone.app/open-events-data/",
+        "https://comealone.app/feed/v1/city/brighton.json"
+      ],
+      "imageAlt": "Cover illustration supplied by Come Alone / Meet & Mint for World Peace live at The Green Door Store",
+      "changesNote": "Unmodified source cover, displayed at reduced size without cropping",
+      "sourceMetadataGeneratedAt": "2026-12-10T16:30:02+00:00",
+      "localUrl": "/images/sources/jw30-brighton-world-peace-green-door-store.webp"
+    }
+  ],
+  "venues": [
+    {
+      "id": "the-old-market-hove",
+      "title": "The Old Market, Hove",
+      "sourceHost": "theoldmarket.com",
+      "locationNames": [
+        "The Old Market, Hove",
+        "The Old Market"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/The_Old_Market%2C_11a_Upper_Market_Street%2C_Hove_%28NHLE_Code_1298651%29_%28May_2019%29.JPG/960px-The_Old_Market%2C_11a_Upper_Market_Street%2C_Hove_%28NHLE_Code_1298651%29_%28May_2019%29.JPG",
+      "localUrl": "/images/sources/old-market-venue.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Old_Market,_11a_Upper_Market_Street,_Hove_(NHLE_Code_1298651)_(May_2019).JPG",
+      "imageAlt": "The Old Market theatre exterior in Hove, photographed in May 2019",
+      "credit": "Hassocks5489",
+      "creditUrl": "https://commons.wikimedia.org/wiki/User:Hassocks5489",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Old_Market,_11a_Upper_Market_Street,_Hove_(NHLE_Code_1298651)_(May_2019).JPG",
+      "capturedAt": "2019-05-05",
+      "type": "photo",
+      "scope": "venue",
+      "changesNote": "Wikimedia 960px thumbnail; full composition retained. Venue context only, not event photography."
+    }
+  ]
+}

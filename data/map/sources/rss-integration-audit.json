@@ -1,0 +1,131 @@
+{
+  "checkedAt": "2026-12-10T15:44:02.978923+00:00",
+  "rssCandidates": 16,
+  "workingSubscriptionLinks": 15,
+  "publicAutomaticNewsFeeds": [
+    "sussex-its-rss",
+    "culture-in-our-city-rss"
+  ],
+  "localOnlyNewsFeeds": [
+    "argus-news-rss",
+    "argus-local-rss",
+    "argus-crime-rss",
+    "imjustbrighton-rss"
+  ],
+  "localNewsHttp": {
+    "status": 200,
+    "checkedAt": "2026-12-10T15:42:43.369Z",
+    "mode": "partial",
+    "rss": {
+      "mode": "local-reader",
+      "enabledFeeds": 6,
+      "checkedFeeds": 6,
+      "readItems": 300,
+      "mappedItems": 5
+    },
+    "mappedReports": 10,
+    "todayReports": 9,
+    "errors": [
+      "News index delayed; dated reports and working RSS feeds retained."
+    ]
+  },
+  "networkHttp": {
+    "status": 200,
+    "routes": 79,
+    "stagecoach700Lines": 1,
+    "stagecoach700Stops": 75
+  },
+  "verifiedPlaceAdditions": [
+    {
+      "id": "north-star-pub",
+      "title": "The North Star · Pavilion Buildings",
+      "aliases": [
+        "north star pub",
+        "the north star"
+      ],
+      "coordinates": [
+        -0.138219,
+        50.821994
+      ],
+      "sourceUrl": "https://ratings.food.gov.uk/business/1888844",
+      "attribution": "Food Standards Agency open data, OGL v3",
+      "primaryVenueUrl": "https://teamdomenica.com/the-north-star/contact/",
+      "existingFile": "public/map-data/food-hygiene.geojson",
+      "newsSourceUrl": "https://www.theargus.co.uk/news/26803678.team-domenica-candidates-decorate-christmas-tree-pub/",
+      "publishedAt": "2026-12-10T05:00:00Z",
+      "locationEvidence": "Headline explicitly names Brighton’s North Star pub. Operator confirms 2–3 Pavilion Buildings.",
+      "matchingNote": "Use pub or Pavilion Buildings / Team Domenica context; generic North Star alone could be a different business."
+    },
+    {
+      "id": "churchill-square",
+      "title": "Churchill Square shopping centre",
+      "aliases": [
+        "churchill square"
+      ],
+      "coordinates": [
+        -0.145429998636246,
+        50.8235816955566
+      ],
+      "sourceUrl": "https://www.visitbrighton.com/shopping/churchill-square-p340511",
+      "attribution": "Venue location: VisitBrighton official tourism listing",
+      "primaryVenueUrl": "https://www.churchillsquare.com/en/get-to-us",
+      "savedCoordinateEvidence": "unbundled-research/news-place-churchill-tourism.html; og:longitude / og:latitude",
+      "newsSourceUrl": "https://www.theargus.co.uk/news/26804254.churchill-square-brighton-christmas-tree-scrapping/",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "locationEvidence": "Short feed description names Churchill Square; canonical story URL explicitly contains Brighton.",
+      "matchingNote": "Generic headline requires bounded RSS description as separate location evidence. Centre’s own structured marker [-0.1453,50.82191] differs by about 186 m; use cited tourism site/entrance point and do not imply exact Christmas-tree spot."
+    },
+    {
+      "id": "meat-room",
+      "title": "The Meat Room · Western Road",
+      "aliases": [
+        "the meat room"
+      ],
+      "coordinates": [
+        -0.15385,
+        50.824905
+      ],
+      "sourceUrl": "https://ratings.food.gov.uk/business/2022347",
+      "attribution": "Food Standards Agency open data, OGL v3",
+      "primaryVenueUrl": "https://www.themeat-room.co.uk/",
+      "existingFile": "public/map-data/food-hygiene.geojson",
+      "newsSourceUrl": "https://www.theargus.co.uk/news/26798608.meat-room-brighton-given-one-star-food-hygiene/",
+      "publishedAt": "2026-12-09T05:00:00Z",
+      "locationEvidence": "Short RSS description names The Meat Room in Brighton; official restaurant confirms 104 Western Road.",
+      "matchingNote": "Needs short feed description evidence; headline alone is generic."
+    },
+    {
+      "id": "theatre-royal",
+      "title": "Theatre Royal Brighton · New Road",
+      "aliases": [
+        "theatre royal brighton"
+      ],
+      "coordinates": [
+        -0.139851,
+        50.823348
+      ],
+      "sourceUrl": "https://www.planning.data.gov.uk/entity/31835751",
+      "attribution": "Historic England; contains OS data © Crown copyright and database right 2026",
+      "primaryVenueUrl": "https://www.atgtickets.com/venues/theatre-royal-brighton/venue-info/",
+      "existingFile": "public/map-data/listed-buildings.geojson",
+      "newsSourceUrl": "https://www.brightonandhovenews.org/2026/12/09/review-ballet-nights-dazzles-with-an-extraordinary-showcase-of-international-dance-talent/",
+      "publishedAt": "2026-12-09T23:03:30Z",
+      "locationEvidence": "Short RSS description names Theatre Royal Brighton and performance date.",
+      "matchingNote": "Description evidence required. BHN automatic collection remains permission-needed, so retain as reviewed or appropriately licensed candidate only."
+    }
+  ],
+  "mappingRules": [
+    "Exactly one reviewed named site in headline or original article URL path.",
+    "Preserve local-relevance checks and explicit site coordinate provenance.",
+    "RSS body/description text, generic city/campus names and publisher offices are not location evidence.",
+    "Current feed item dates are separate from API collection dates.",
+    "Personal-only headlines never enter public caches or the public seed."
+  ],
+  "validation": {
+    "tests": 125,
+    "typecheck": "passed",
+    "build": "passed",
+    "localRootHttp": 200,
+    "browser": "Browser access host unavailable; browser/GPU interaction not verified."
+  }
+}

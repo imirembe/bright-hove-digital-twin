@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-09T18:48:40Z",
+  "railinfo": {
+    "docsUrl": "https://railinfo.uk/developers",
+    "openapiUrl": "https://api.railinfo.uk/openapi.json",
+    "authentication": "None",
+    "price": "Free according to developer page",
+    "fairUse": "240 REST requests per minute per IP; honor 429 Retry-After; cache responses",
+    "reuseAssessment": "Provider explicitly invites free REST API use in code. No separate named aggregate-data licence or redistribution/commercial terms found on developer page or privacy page; do not call the API itself OGL or claim bulk redistribution rights. Suitable basis for attributed ordinary API presentation; official Darwin direct API preferred for durable production.",
+    "attribution": "Railinfo; underlying Network Rail and National Rail (Darwin) open feeds",
+    "boards": "16 successful public API requests, 10 services each. No generated_at, ETA or live-platform values in samples. Keep timetable label and retrieval timestamp.",
+    "mapTrains": "Documented estimated positions endpoint returned count=0 and trains=[] at generated_at 2026-12-09T18:46:35Z. No moving train evidence available from this API sample.",
+    "schema": "Both arrivals and departures use array field departures, counterpart field destination and clock field public_dep. Avoid inferring actual/forecast times from those names.",
+    "geo": "8 exact CRS matches from /stations/geo; coordinates are representative station points."
+  },
+  "nationalRail": {
+    "docsUrl": "https://www.nationalrail.co.uk/developers/darwin-data-feeds/",
+    "apiDocsUrl": "https://realtime.nationalrail.co.uk/LDBWS/docs/documentation.html",
+    "registrationUrl": "https://raildata.org.uk/",
+    "authentication": "Register RDM account; subscribe to LDB Webservice (PV) JSON product and obtain token/password. JSON service requires Authentication header value; rejects missing or incorrect tokens. No account created and no token available here.",
+    "licence": "NRE OGL; use current product terms, developer guidelines and required National Rail attribution",
+    "websiteTermsUrl": "https://www.nationalrail.co.uk/terms-and-conditions/",
+    "websiteAssessment": "Website terms prohibit extraction/reuse without signed licence; limited free public display permission is unmodified full page noncommercial use. Do not ingest SSR JSON from website. Direct links permitted.",
+    "researchEvidence": "BTN departures and arrivals plus HOV departures publicly embed real live fields. Snapshots are segregated research-only-not-for-app-import; no further station scraping performed."
+  },
+  "trainiac": {
+    "docsUrl": "https://github.com/trainiac-hq/docs#terms-of-use",
+    "authentication": "None",
+    "price": "Free personal noncommercial projects only",
+    "assessment": "Fresh Darwin forecasts verified 2026-12-09T18:46:50Z. Terms prohibit reselling, redistributing/mirroring answers, a public Trainiac copy or bulk dataset, and commercial/advertising use. Do not integrate into this public dashboard without permission.",
+    "evidence": "Segregated research-only-not-for-app-import."
+  },
+  "huxley": {
+    "docsUrl": "https://huxley.unop.uk/",
+    "assessment": "Proxy does not remove need for NRE access token; demo is explicitly not for serious use. Do not copy demo credentials or private website keys."
+  }
+}

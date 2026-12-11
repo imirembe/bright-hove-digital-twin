@@ -1,0 +1,9 @@
+{
+  "name": "brighton-map-local",
+  "compatibility_date": "2026-05-15",
+  "d1_databases": [{
+    "binding": "MAP_INTEREST",
+    "database_name": "brighton-map-interest-local",
+    "database_id": "00000000-0000-4000-8000-0000000000b1"
+  }]
+}

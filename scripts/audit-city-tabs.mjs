@@ -1,0 +1,21 @@
+import fs from "node:fs";
+import {deduplicate,matchesTime,itemFromFeature,kindForLayer} from "../lib/discovery.ts";
+import {matchesMapFilter} from "../lib/map-filters.ts";
+import {busItem,stationItem,landmarkItem} from "../lib/city-services.ts";
+import {mappedNews,selectMappedNewsWindow} from "../lib/local-news.ts";
+import {selectTravelUpdates} from "../lib/travel-updates.ts";
+import {cycleLaneItems} from "../lib/cycle-lanes.ts";
+const read=name=>JSON.parse(fs.readFileSync(`data/map/${name}.json`));
+const d=read("discovery"),m=read("snapshot"),b=read("buses"),r=read("rail"),c=read("coast"),n=read("news"),s=read("swim"),cowork=read("coworking"),roads=read("roadworks"),cycle=read("cycle-lanes"),approved=read("approved-projects"),now=new Date();
+const context=m.features.features.map(f=>itemFromFeature(f,m.layers.find(l=>l.id===f.properties.layerId)?.title||f.properties.layerId));
+const services=[...cycleLaneItems(cycle),...b.features.features.map(busItem),...r.stations.map(stationItem),...c.landmarks.map(landmarkItem),...s.beaches.map(v=>({...v,kind:"nature",serviceType:"swim",tags:["swim"]})),...cowork.venues.map(v=>({...v,kind:"place",serviceType:"cowork",tags:["co-working"]}))];
+const news=mappedNews([...n.items,...d.items.filter(i=>i.kind==="news")]),daily=deduplicate([...approved.items,...d.items.filter(i=>i.kind!=="news"),...news]);
+const filters=[{type:"all",id:"for-you"},...["event","activity","news","nature","project"].map(id=>({type:"interest",id})),...["community","bus","rail","coast","roads","cowork","cycle"].map(id=>({type:"service",id}))];
+const rows=filters.map(filter=>{
+ const includedContext=context.filter(i=>i.layerId==="flood-alerts"||(filter.type==="interest"&&!["news","event","activity","travel","alert"].includes(filter.id)&&kindForLayer(i.layerId)===filter.id&&m.layers.find(l=>l.id===i.layerId)?.kind!=="historical"));
+ const candidates=[...daily,...includedContext,...services];
+ const select=period=>filter.id==="news"?selectMappedNewsWindow(news,period,now).items:filter.id==="roads"?selectTravelUpdates(roads,daily,period,now).items:candidates.filter(i=>matchesMapFilter(i,filter)&&(i.approvedProject===true||i.serviceType||(i.layerId&&i.layerId!=="roadworks"&&i.kind!=="alert")||matchesTime(i,period,now)));
+ const today=select("today"),week=select("week");return{filter:filter.id,todayView:today.length,mapped:today.filter(i=>i.geometry).length,unlocated:today.filter(i=>!i.geometry).length,weekView:week.length,label:filter.id==="roads"?selectTravelUpdates(roads,daily,"today",now).works.label:filter.id==="news"?selectMappedNewsWindow(news,"today",now).label:filter.id==="coast"?"Beach conditions; safety unverified":"",note:filter.id==="bus"?"Saved observations; live positions require a current server refresh":undefined};
+});
+const result={checkedAt:now.toISOString(),filters:rows,browserVerification:"Unavailable: browser access host offline",newsMode:n.mode,swimMode:s.mode,liveVerification:"Local page and /api/news HTTP 200 checked by news research worker; browser host offline. New category data and bus focus verified with unit/component checks."};
+fs.writeFileSync("outputs/city-tab-audit.json",JSON.stringify(result,null,2)+"\n");console.log(JSON.stringify(result));

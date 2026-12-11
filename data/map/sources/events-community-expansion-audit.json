@@ -1,0 +1,228 @@
+{
+  "checkedAt": "2026-12-10T18:11:28Z",
+  "scope": {
+    "from": "2026-12-10",
+    "through": "2026-12-17",
+    "timeZone": "Europe/London",
+    "excludedExistingSources": [
+      "tickts",
+      "SussexDigital",
+      "BNJC",
+      "PLOT22",
+      "Brighton Repair Café",
+      "Meetup RSS"
+    ]
+  },
+  "summary": {
+    "items": 7,
+    "mapped": 6,
+    "unmappedExactVenue": 1,
+    "sources": 3,
+    "newSourceFamilies": [
+      "Brighton Ceilidh Collective",
+      "Grace Eyre"
+    ],
+    "existingSourceExpanded": "Brighton & Hove Museums, five new occurrences beyond existing exhibitions"
+  },
+  "sources": [
+    {
+      "id": "brighton-museums-programme",
+      "title": "Brighton & Hove Museums dated public activities",
+      "url": "https://brightonmuseums.org.uk/whats-on/",
+      "feedType": "html-jsonld",
+      "feedUrl": "https://brightonmuseums.org.uk/whats-on/",
+      "seedUrls": [
+        "https://brightonmuseums.org.uk/event/carol-concert/",
+        "https://brightonmuseums.org.uk/event/storytimefatherchristmas/",
+        "https://brightonmuseums.org.uk/event/christmas-regency-cream-teas/"
+      ],
+      "robotsUrl": "https://brightonmuseums.org.uk/robots.txt",
+      "termsUrl": "https://brightonmuseums.org.uk/about-us/policies-statements/terms-and-conditions/",
+      "autoRefreshAllowed": false,
+      "manualSnapshot": true,
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "coverage": "Five new exact occurrences for 12, 13, 15 and 16 December, complementing the existing exhibitions rather than duplicating them.",
+      "machineFormat": {
+        "collection": "Public HTML event links; individual pages embed schema.org Event in an application/ld+json @graph.",
+        "fields": [
+          "name",
+          "url",
+          "startDate",
+          "endDate",
+          "eventStatus",
+          "location.name",
+          "location.address",
+          "offers.url",
+          "offers.availability"
+        ],
+        "important": "JSON-LD series start/end are an envelope, not daily recurrence. Visible dated session list overrides envelope. Prices and times are currently visible HTML facts, not consistently machine fields.",
+        "venueUrl": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/",
+        "venueCoordinates": [
+          -0.137969,
+          50.822443
+        ],
+        "venueGeoPath": "application/ld+json @graph item of @type Museum/TouristAttraction, geo.longitude/geo.latitude"
+      },
+      "reuseEvidence": "Publisher terms cover booking, visits and photography but do not grant a blanket content syndication licence. Robots allow public pages and llms.txt points to the programme; neither establishes republication rights. Factual manually reviewed metadata only.",
+      "robotsResult": "HTTP 200; User-agent:* Disallow: empty. llms.txt is a venue/visit directory, not a restrictive reuse licence.",
+      "limitations": [
+        "No inferred daily occurrences within 5–24 or 15–22 December date envelopes.",
+        "Cream teas are only 15 and 22 December at 14:00 and 16:00. This seed file includes only 15 December in the requested window.",
+        "Storytime explicitly runs 12 and 13 December; time slots vary from 10:15. Dates retained as day precision; no invented slot or finish."
+      ]
+    },
+    {
+      "id": "brighton-ceilidh-calendar",
+      "title": "Brighton Ceilidh Collective calendar export",
+      "url": "https://brightonceilidh.co.uk/rant/",
+      "feedType": "ical",
+      "feedUrl": "https://brightonceilidh.co.uk/?etn_action=download_ics&event_id=16772",
+      "calendarUrl": "https://brightonceilidh.co.uk/?etn_action=download_ics&event_id=16772",
+      "seedUrls": [
+        "https://brightonceilidh.co.uk/etn/christmas-rant-saturday-december-12th-2026/"
+      ],
+      "robotsUrl": "https://brightonceilidh.co.uk/robots.txt",
+      "termsUrl": "https://brightonceilidh.co.uk/tickets-terms-and-conditions/",
+      "autoRefreshAllowed": false,
+      "manualSnapshot": true,
+      "minimumRequestSpacingSeconds": 60,
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "coverage": "One exact dated ceilidh at One Church Gloucester Place on 12 December. Public per-event Apple/ICS export works; no aggregate events-feed completeness claim.",
+      "machineFormat": {
+        "format": "VCALENDAR 2.0 / VEVENT",
+        "httpStatus": 200,
+        "UID": "ffedb06aa38c77ff9cfdfa6cb0ce1502@brightonceilidh.co.uk",
+        "DTSTART": "20261212T194500Z",
+        "DTEND": "20261212T230000Z",
+        "LOCATION": "One Church, Gloucester Place, Brighton BN1 4AA",
+        "note": "ICS contains a long source DESCRIPTION and embedded ticket-widget text; discard this prose. Use bounded factual fields only."
+      },
+      "reuseEvidence": "Public event page explicitly offers Apple/ICS calendar export. Terms cover ticket refunds/resale/photography and provide no open website syndication licence. Manual factual seed is usable; automatic public ingestion requires a separate source-policy decision.",
+      "robotsResult": "HTTP 200; user-agent:* disallow:empty; crawl-delay:60 respected between direct requests.",
+      "limitations": [
+        "Ticket price was not established; unknown retained.",
+        "Official venue page confirms Gloucester Place address. An independent open-licensed coordinate is not yet in the local data, so this seed has geometry:null.",
+        "Venue direction-link Google Maps coordinates were not copied into the map dataset."
+      ]
+    },
+    {
+      "id": "grace-eyre-public-announcements",
+      "title": "Grace Eyre public community announcements",
+      "url": "https://www.grace-eyre.org/",
+      "feedType": "html-first-party",
+      "feedUrl": null,
+      "seedUrls": [
+        "https://www.grace-eyre.org/2026/11/06/join-us-at-grace-eyres-annual-christmas-concert/"
+      ],
+      "robotsUrl": "https://www.grace-eyre.org/robots.txt",
+      "autoRefreshAllowed": false,
+      "manualSnapshot": true,
+      "checkedAt": "2026-12-10T18:11:28Z",
+      "licence": "Selected factual dates, times, prices, venue and source links with original short summaries. No general open-content licence claimed. No source descriptions, photographs or attendee information reproduced. Manually checked snapshot; automatic refresh disabled unless separately authorised.",
+      "coverage": "One current charity concert on 10 December, starting at 19:00.",
+      "reuseEvidence": "Selected manually reviewed event facts from the organising charity. No open-content licence or reusable aggregate event calendar verified.",
+      "robotsResult": "HTTP 200; User-agent:* Disallow:empty.",
+      "limitations": [
+        "Article RSS advertised in its head is a comments feed, not an events calendar; do not ingest comments as event records.",
+        "Event publication date 6 November is separate from event occurrence 10 December."
+      ]
+    }
+  ],
+  "candidateChecks": [
+    {
+      "id": "bhcc-libraries",
+      "title": "Brighton & Hove Libraries",
+      "url": "https://www.brighton-hove.gov.uk/libraries-leisure-and-arts/libraries",
+      "status": "unavailable-primary-page",
+      "checkedUrls": [
+        "https://www.brighton-hove.gov.uk/libraries-leisure-and-arts/libraries",
+        "https://www.brighton-hove.gov.uk/libraries-leisure-and-arts/libraries/events-and-activities-libraries",
+        "https://www.brighton-hove.gov.uk/robots.txt"
+      ],
+      "result": "Primary council page opens failed; robots GET returned302 Loading HTML. No third-party mirror used. Official Eventbrite library account search result had no upcoming plans. No current occurrence seeded.",
+      "autoRefreshAllowed": false,
+      "limits": "Do not turn general storytime/weekly group descriptions into specific December dates."
+    },
+    {
+      "id": "bhcc-healthwalks",
+      "title": "Council Healthwalks programme",
+      "url": "https://ww3.brighton-hove.gov.uk/sites/brighton-hove.gov.uk/files/Autumn~Winter%20Healthwalks%20Programme%20Web.pdf",
+      "status": "excluded-stale-year-ambiguous",
+      "result": "Search surfaced an old programme with dates such as Wednesday10December and Thursday11December. Those weekdays do not match2026 (Thursday10/Friday11). Search crawl/publication timestamps are not proof of event year.",
+      "autoRefreshAllowed": false,
+      "limits": "Do not relabel old programmes as2026 or invent recurring walks."
+    },
+    {
+      "id": "cornerstone-community-programme",
+      "title": "Cornerstone Community Centre",
+      "url": "https://cornerstonecommunitycentre.com/events",
+      "feedType": "json",
+      "feedUrl": "https://manage.cornerstonecommunitycentre.com/programme.json",
+      "fallbackFeedUrl": "https://cornerstonecommunitycentre.com/data/programme.json",
+      "robotsUrl": "https://cornerstonecommunitycentre.com/robots.txt",
+      "feedRobotsUrl": "https://manage.cornerstonecommunitycentre.com/robots.txt",
+      "termsUrl": "https://cornerstonecommunitycentre.com/privacy",
+      "status": "working-but-not-verified-for-current-occurrences",
+      "httpStatus": 200,
+      "autoRefreshAllowed": false,
+      "manualSnapshot": true,
+      "machineDiscovery": "Public events page advertises live programme URL in meta[name=cornerstone-live-programme]; its public events.js fetches that URL. JSON contains days[].entries with date,start,end,status,repeat fields.",
+      "result": "Live programme published10Dec2026 returns verified:false and explicitly warns that the paper-office copy disagrees and wins until manager confirmation. Its dated one-offs are October2026; current notices empty. No exact10–17Dec occurrence verified.",
+      "robotsResult": "Main robots HTTP200 Allow:/. Live-host robots HTTP200 contains only explanatory content-signal comments with no actual exclusions or grants.",
+      "limits": [
+        "Do not import 65 weekly class rows as confirmed December occurrences.",
+        "Do not infer12December market from an October date plus second-Saturday recurrence. Secondary event lists conflict on closing time16:30vs17:00.",
+        "Source has organiser contact details and management notes; no personal contact data copied into seeds."
+      ]
+    }
+  ],
+  "verification": {
+    "schemas": "Items follow existing CityItem source/date/venue/geometry fields; unknown ends remain null.",
+    "primaryLocationEvidence": [
+      {
+        "venue": "Royal Pavilion",
+        "url": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/",
+        "coordinates": [
+          -0.137969,
+          50.822443
+        ],
+        "method": "Primary venue JSON-LD geo"
+      },
+      {
+        "venue": "St Nicholas’ Church, Church Street",
+        "url": "https://www.planning.data.gov.uk/entity/31836100",
+        "coordinates": [
+          -0.144906,
+          50.825314
+        ],
+        "method": "Authoritative Historic England listed-building point already present in local source extract"
+      },
+      {
+        "venue": "One Church Gloucester Place",
+        "url": "https://www.onechurchbrighton.org/our-buildings/",
+        "coordinates": null,
+        "method": "Exact primary venue address verified; independent open-licensed point pending"
+      }
+    ],
+    "samplesDirectory": "unbundled-research/brighton-community-expansion",
+    "copiedContent": "No publisher descriptions, bodies, images or attendee/contact details are included in output items.",
+    "productionPublication": "Manually reviewed factual seeds are separate from automatic source polling. No new autoRefreshAllowed:true source is claimed."
+  },
+  "limitations": [
+    "Seven explicitly dated first-party event/activity seeds in 10–17 December 2026; six mapped to verified primary-source venue points and one exact-address item intentionally unpinned.",
+    "Five museum occurrences add workshops, storytime and a concert to existing exhibition coverage. Match by original source URL plus occurrence start to avoid duplicates.",
+    "Unknown ends/prices remain unknown. Series date envelopes never imply daily recurrence.",
+    "These selected factual snapshots do not establish general open-content rights or complete automated city coverage."
+  ],
+  "rootLocationFollowup": {
+    "source": "https://ratings.food.gov.uk/business/1152126",
+    "venue": "One Church Brighton",
+    "coordinates": [
+      -0.135885998606682,
+      50.8263893127441
+    ],
+    "meaning": "Open FSA representative venue point, matched to the independently verified Gloucester Place address; replaces unpinned Christmas Rant seed."
+  }
+}

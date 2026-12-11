@@ -1,0 +1,473 @@
+{
+  "checkedAt": "2026-12-09",
+  "authority": "Brighton & Hove City Council",
+  "authorityCode": "E06000043",
+  "currency": "GBP",
+  "defaultViewId": "actual-2025-26",
+  "views": [
+    {
+      "id": "actual-2025-26",
+      "year": "2025/26",
+      "kind": "actual",
+      "total": 663792000,
+      "totalLabel": "Net service spending",
+      "scope": "Council day-to-day services after service income, including grant-funded education; excludes the council-housing account, capital investment and wider public bodies.",
+      "amountBasis": "Net current expenditure on services, Revenue Outturn RS summary (non-IAS19 and PFI off-balance-sheet basis except where stated by MHCLG)",
+      "periodStart": "2025-04-01",
+      "periodEnd": "2026-03-31",
+      "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+      "downloadUrl": "https://assets.publishing.service.gov.uk/media/6ab26ffffe72ed1e2b02ee74/Revenue_Outturn_time_series_data_v4.csv",
+      "sourceDate": "2026-09-28",
+      "sourcePublicationDate": "2026-09-17",
+      "sourceTitle": "MHCLG Revenue Outturn multi-year data set, September 2026 corrected v4",
+      "sourceStatus": "submitted",
+      "sourceRow": {
+        "year_ending": "202603",
+        "ONS_code": "E06000043",
+        "LA_name": "Brighton & Hove UA"
+      },
+      "categories": [
+        {
+          "id": "education",
+          "title": "Education",
+          "publishedLabel": "Education services",
+          "amount": 274996000,
+          "description": "Education services recorded in the council return. Includes council-reported education expenditure supported by government grants; it is not all education spending across the city.",
+          "sourceField": "RS_edu_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "transport",
+          "title": "Roads & transport",
+          "publishedLabel": "Highways and transport services",
+          "amount": 4371000,
+          "description": "The published highways and transport service group. A negative net figure means recorded service income exceeded expenditure in this group; it does not mean the council performed no transport work.",
+          "sourceField": "RS_trans_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "children",
+          "title": "Children’s social care",
+          "publishedLabel": "Children Social Care",
+          "amount": 79029000,
+          "description": "Council children’s social-care services, reported separately from the education category.",
+          "sourceField": "RS_csc_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "adult-care",
+          "title": "Adult social care",
+          "publishedLabel": "Adult Social Care",
+          "amount": 159751000,
+          "description": "Council adult social-care services. The amount is net of relevant service income under the published return definition.",
+          "sourceField": "RS_asc_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "public-health",
+          "title": "Public health",
+          "publishedLabel": "Public Health",
+          "amount": 29763000,
+          "description": "The council public-health service category, including expenditure financed through public-health grant funding.",
+          "sourceField": "RS_phs_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "housing",
+          "title": "Housing & homelessness",
+          "publishedLabel": "Housing services (GFRA only)",
+          "amount": 36070000,
+          "description": "General Fund housing services. Council-owned housing recorded in the separate Housing Revenue Account is excluded from this category.",
+          "sourceField": "RS_hous_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "culture",
+          "title": "Culture & related services",
+          "publishedLabel": "Cultural and related services",
+          "amount": 19861000,
+          "description": "The published cultural and related-services group. This overview does not invent separate project or facility costs within the group.",
+          "sourceField": "RS_cul_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "environment",
+          "title": "Environment & regulation",
+          "publishedLabel": "Environmental and regulatory services",
+          "amount": 33164000,
+          "description": "The published environmental and regulatory-services group. Individual service costs require the more detailed council return.",
+          "sourceField": "RS_env_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "planning",
+          "title": "Planning & development",
+          "publishedLabel": "Planning and development services",
+          "amount": 9416000,
+          "description": "The council planning and development service category, after relevant service income.",
+          "sourceField": "RS_plan_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "police",
+          "title": "Police services",
+          "publishedLabel": "Police services",
+          "amount": 0,
+          "description": "The council return records zero here. This does not mean police spending in Brighton & Hove is zero: the separate policing body is outside this council-only view.",
+          "sourceField": "RS_pol_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "fire",
+          "title": "Fire & rescue services",
+          "publishedLabel": "Fire and rescue services",
+          "amount": 0,
+          "description": "The council return records zero here. The separate fire authority’s spending is outside this council-only view.",
+          "sourceField": "RS_frs_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "central",
+          "title": "Central council services",
+          "publishedLabel": "Central services",
+          "amount": 14780000,
+          "description": "The published central-services category. This is not all administration: management and support costs can also be distributed to frontline services.",
+          "sourceField": "RS_cen_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "other",
+          "title": "Other council services",
+          "publishedLabel": "Other services",
+          "amount": 2591000,
+          "description": "The remaining other-services category as published in the council return; this is not an estimated balancing figure.",
+          "sourceField": "RS_oth_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        }
+      ],
+      "limitations": [
+        "This is submitted Revenue Outturn accounting data, not a bank-payment ledger, supplier-payment total or an independently checked audit opinion.",
+        "Net service spending subtracts sales, fees and charges, reimbursements and other service income. It does not subtract grants received from government departments, agencies and non-departmental public bodies; these help finance the remaining cost.",
+        "Includes council-reported grant-funded education and other services. It is not all education spending across Brighton & Hove and does not include all public bodies in the city.",
+        "Housing services here are General Fund only. The ring-fenced Housing Revenue Account for council housing is reported separately.",
+        "Capital investment projects and broader financing items are outside this 13-category service subtotal. Do not describe it as every pound spent by the council.",
+        "Values are cash terms and not adjusted for inflation. Each source value is published in GBP thousands and is multiplied by 1,000 here.",
+        "The 2025/26 collection changed reporting of management and support costs distributed to frontline services. Year-on-year changes can reflect accounting and classification changes, income changes, prices and activity; the return alone does not establish the reasons.",
+        "Do not compare this service-spending subtotal directly with the differently scoped £333.206m original net revenue expenditure budget or £341.476m budget requirement for 2026/27.",
+        "Police and fire entries of zero refer to this council return, not zero city-wide police or fire expenditure."
+      ],
+      "reconciled": true,
+      "categorySum": 663792000,
+      "sourceTotalField": "RS_totsx_net_exp"
+    },
+    {
+      "id": "actual-2024-25",
+      "year": "2024/25",
+      "kind": "actual",
+      "total": 603460000,
+      "totalLabel": "Net service spending",
+      "scope": "Council day-to-day services after service income, including grant-funded education; excludes the council-housing account, capital investment and wider public bodies.",
+      "amountBasis": "Net current expenditure on services, Revenue Outturn RS summary (non-IAS19 and PFI off-balance-sheet basis except where stated by MHCLG)",
+      "periodStart": "2024-04-01",
+      "periodEnd": "2025-03-31",
+      "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+      "downloadUrl": "https://assets.publishing.service.gov.uk/media/6ab26ffffe72ed1e2b02ee74/Revenue_Outturn_time_series_data_v4.csv",
+      "sourceDate": "2026-09-28",
+      "sourcePublicationDate": "2026-09-17",
+      "sourceTitle": "MHCLG Revenue Outturn multi-year data set, September 2026 corrected v4",
+      "sourceStatus": "submitted",
+      "sourceRow": {
+        "year_ending": "202503",
+        "ONS_code": "E06000043",
+        "LA_name": "Brighton & Hove UA"
+      },
+      "categories": [
+        {
+          "id": "education",
+          "title": "Education",
+          "publishedLabel": "Education services",
+          "amount": 256461000,
+          "description": "Education services recorded in the council return. Includes council-reported education expenditure supported by government grants; it is not all education spending across the city.",
+          "sourceField": "RS_edu_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "transport",
+          "title": "Roads & transport",
+          "publishedLabel": "Highways and transport services",
+          "amount": -3222000,
+          "description": "The published highways and transport service group. A negative net figure means recorded service income exceeded expenditure in this group; it does not mean the council performed no transport work.",
+          "sourceField": "RS_trans_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "children",
+          "title": "Children’s social care",
+          "publishedLabel": "Children Social Care",
+          "amount": 72350000,
+          "description": "Council children’s social-care services, reported separately from the education category.",
+          "sourceField": "RS_csc_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "adult-care",
+          "title": "Adult social care",
+          "publishedLabel": "Adult Social Care",
+          "amount": 149802000,
+          "description": "Council adult social-care services. The amount is net of relevant service income under the published return definition.",
+          "sourceField": "RS_asc_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "public-health",
+          "title": "Public health",
+          "publishedLabel": "Public Health",
+          "amount": 29365000,
+          "description": "The council public-health service category, including expenditure financed through public-health grant funding.",
+          "sourceField": "RS_phs_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "housing",
+          "title": "Housing & homelessness",
+          "publishedLabel": "Housing services (GFRA only)",
+          "amount": 28876000,
+          "description": "General Fund housing services. Council-owned housing recorded in the separate Housing Revenue Account is excluded from this category.",
+          "sourceField": "RS_hous_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "culture",
+          "title": "Culture & related services",
+          "publishedLabel": "Cultural and related services",
+          "amount": 20050000,
+          "description": "The published cultural and related-services group. This overview does not invent separate project or facility costs within the group.",
+          "sourceField": "RS_cul_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "environment",
+          "title": "Environment & regulation",
+          "publishedLabel": "Environmental and regulatory services",
+          "amount": 36039000,
+          "description": "The published environmental and regulatory-services group. Individual service costs require the more detailed council return.",
+          "sourceField": "RS_env_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "planning",
+          "title": "Planning & development",
+          "publishedLabel": "Planning and development services",
+          "amount": 9354000,
+          "description": "The council planning and development service category, after relevant service income.",
+          "sourceField": "RS_plan_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "police",
+          "title": "Police services",
+          "publishedLabel": "Police services",
+          "amount": 0,
+          "description": "The council return records zero here. This does not mean police spending in Brighton & Hove is zero: the separate policing body is outside this council-only view.",
+          "sourceField": "RS_pol_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "fire",
+          "title": "Fire & rescue services",
+          "publishedLabel": "Fire and rescue services",
+          "amount": 0,
+          "description": "The council return records zero here. The separate fire authority’s spending is outside this council-only view.",
+          "sourceField": "RS_frs_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "central",
+          "title": "Central council services",
+          "publishedLabel": "Central services",
+          "amount": 1371000,
+          "description": "The published central-services category. This is not all administration: management and support costs can also be distributed to frontline services.",
+          "sourceField": "RS_cen_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        },
+        {
+          "id": "other",
+          "title": "Other council services",
+          "publishedLabel": "Other services",
+          "amount": 3014000,
+          "description": "The remaining other-services category as published in the council return; this is not an estimated balancing figure.",
+          "sourceField": "RS_oth_net_exp",
+          "sourceUrl": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+          "kind": "actual"
+        }
+      ],
+      "limitations": [
+        "This is submitted Revenue Outturn accounting data, not a bank-payment ledger, supplier-payment total or an independently checked audit opinion.",
+        "Net service spending subtracts sales, fees and charges, reimbursements and other service income. It does not subtract grants received from government departments, agencies and non-departmental public bodies; these help finance the remaining cost.",
+        "Includes council-reported grant-funded education and other services. It is not all education spending across Brighton & Hove and does not include all public bodies in the city.",
+        "Housing services here are General Fund only. The ring-fenced Housing Revenue Account for council housing is reported separately.",
+        "Capital investment projects and broader financing items are outside this 13-category service subtotal. Do not describe it as every pound spent by the council.",
+        "Values are cash terms and not adjusted for inflation. Each source value is published in GBP thousands and is multiplied by 1,000 here.",
+        "The 2025/26 collection changed reporting of management and support costs distributed to frontline services. Year-on-year changes can reflect accounting and classification changes, income changes, prices and activity; the return alone does not establish the reasons.",
+        "Do not compare this service-spending subtotal directly with the differently scoped £333.206m original net revenue expenditure budget or £341.476m budget requirement for 2026/27.",
+        "Police and fire entries of zero refer to this council return, not zero city-wide police or fire expenditure."
+      ],
+      "reconciled": true,
+      "categorySum": 603460000,
+      "sourceTotalField": "RS_totsx_net_exp"
+    }
+  ],
+  "comparison": {
+    "currentYear": "2025/26",
+    "previousYear": "2024/25",
+    "sameSourceAndBasis": true,
+    "cashTerms": true,
+    "totalChange": 60332000,
+    "categories": [
+      {
+        "id": "education",
+        "title": "Education",
+        "currentAmount": 274996000,
+        "previousAmount": 256461000,
+        "change": 18535000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "central",
+        "title": "Central council services",
+        "currentAmount": 14780000,
+        "previousAmount": 1371000,
+        "change": 13409000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "adult-care",
+        "title": "Adult social care",
+        "currentAmount": 159751000,
+        "previousAmount": 149802000,
+        "change": 9949000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "transport",
+        "title": "Roads & transport",
+        "currentAmount": 4371000,
+        "previousAmount": -3222000,
+        "change": 7593000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "housing",
+        "title": "Housing & homelessness",
+        "currentAmount": 36070000,
+        "previousAmount": 28876000,
+        "change": 7194000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "children",
+        "title": "Children’s social care",
+        "currentAmount": 79029000,
+        "previousAmount": 72350000,
+        "change": 6679000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "environment",
+        "title": "Environment & regulation",
+        "currentAmount": 33164000,
+        "previousAmount": 36039000,
+        "change": -2875000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "other",
+        "title": "Other council services",
+        "currentAmount": 2591000,
+        "previousAmount": 3014000,
+        "change": -423000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "public-health",
+        "title": "Public health",
+        "currentAmount": 29763000,
+        "previousAmount": 29365000,
+        "change": 398000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "culture",
+        "title": "Culture & related services",
+        "currentAmount": 19861000,
+        "previousAmount": 20050000,
+        "change": -189000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "planning",
+        "title": "Planning & development",
+        "currentAmount": 9416000,
+        "previousAmount": 9354000,
+        "change": 62000,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "police",
+        "title": "Police services",
+        "currentAmount": 0,
+        "previousAmount": 0,
+        "change": 0,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      },
+      {
+        "id": "fire",
+        "title": "Fire & rescue services",
+        "currentAmount": 0,
+        "previousAmount": 0,
+        "change": 0,
+        "why": "The annual return records the change but does not establish its local cause. A council decision or service report is needed for a sourced explanation."
+      }
+    ],
+    "caveat": "Same broad published service basis, but 2025/26 support-cost reporting changed. Changes are not proof of improved outcomes, reduced services or waste."
+  },
+  "methodologySources": [
+    {
+      "title": "MHCLG release: definitions, coverage and 2025/26 changes",
+      "url": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-first-release/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-first-release"
+    },
+    {
+      "title": "Multi-year dataset guidance and RS field names",
+      "url": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set/revenue-outturn-multi-year-data-set-guidance"
+    },
+    {
+      "title": "Technical notes: accounting basis",
+      "url": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-first-release/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-technical-notes"
+    }
+  ]
+}

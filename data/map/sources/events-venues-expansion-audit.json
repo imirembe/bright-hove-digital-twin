@@ -1,0 +1,212 @@
+{
+  "checkedAt": "2026-12-10T18:13:09.216635+00:00",
+  "window": {
+    "from": "2026-12-10",
+    "through": "2026-12-17",
+    "timeZone": "Europe/London"
+  },
+  "scope": "Complementary official performance/venue calendars. Museums delegated to another agent; tickts/BNJC/PLOT22/SussexDigital not duplicated.",
+  "seedFile": "data/map/venue-events-expansion.json",
+  "seedCount": 14,
+  "sources": [
+    {
+      "id": "dome-programme",
+      "title": "Brighton Dome",
+      "siteUrl": "https://brightondome.org/",
+      "calendarUrl": "https://brightondome.org/whats-on/",
+      "feedUrl": null,
+      "format": "Native HTML and schema.org Event JSON-LD on each event page",
+      "nativeIdentifiers": [
+        "L1N",
+        "L0j",
+        "LgN",
+        "LGW"
+      ],
+      "liveFetchOk": true,
+      "samplePath": "unbundled-research/events-dome-drag.html",
+      "robotsUrl": "https://brightondome.org/robots.txt",
+      "robotsEvidence": "Robots file publishes a sitemap and has no event-page Disallow directives. This is access information, not a republication licence.",
+      "termsUrl": "https://brightondome.org/website-terms-and-conditions/",
+      "termsEvidence": "Copyright section allows text/image downloads for personal use only and requires written permission for other reproduction. No public event-data syndication grant found.",
+      "usage": "manual-factual-snapshot",
+      "automaticUsage": "permission-needed",
+      "autoRefreshAllowed": false,
+      "selectedItems": [
+        "venue-expansion:dome:L1N:2026-12-10",
+        "venue-expansion:dome:L0j:2026-12-11",
+        "venue-expansion:dome:LgN:2026-12-12",
+        "venue-expansion:dome:LGW:2026-12-13"
+      ],
+      "parserSuggestion": "If separately authorised, parse one Event JSON-LD object from canonical /whats-on/{native-id}-slug/ pages; validate timezone-bearing startDate, named venue and unique native event id. Read visible running-order fields separately. Do not trust boilerplate 23:00 end times or offers prices when visible booking details conflict.",
+      "dataCaveats": [
+        "Big Drag Pageant: visible running order ends 22:30 but JSON-LD says 23:00.",
+        "Gaudete: visible running order ends 21:30 but JSON-LD says 23:00.",
+        "Paddy Young: visible price 24.50 vs JSON-LD 29.50; generic end omitted.",
+        "RPO: 16:00 start is verified; generic 20:00 end omitted."
+      ],
+      "checkedAt": "2026-12-10T18:13:09.216635+00:00"
+    },
+    {
+      "id": "komedia-programme",
+      "title": "Komedia Brighton",
+      "siteUrl": "https://www.komedia.co.uk/",
+      "calendarUrl": "https://www.komedia.co.uk/",
+      "feedUrl": null,
+      "format": "Server-rendered occurrence cards and multi-occurrence show HTML; WordPress page API advertised, but no dated event feed identified",
+      "nativeIdentifiers": [
+        "eid=20788",
+        "eid=20159",
+        "eid=18273",
+        "eid=21033",
+        "eid=20375"
+      ],
+      "advertisedMetadataUrls": [
+        "https://www.komedia.co.uk/wp-json/wp/v2/pages/6546"
+      ],
+      "liveFetchOk": true,
+      "samplePath": "unbundled-research/events-komedia-list.html",
+      "robotsUrl": "https://www.komedia.co.uk/robots.txt",
+      "robotsEvidence": "Allows general crawling; only a plugin-table JSON path is disallowed. No event-feed syndication grant is conveyed.",
+      "termsUrl": "https://www.komedia.co.uk/about-us/contact-us/",
+      "termsEvidence": "Official pages provide public dates and a newsletter invitation. No feed-specific public redistribution licence or automated event-data permission was found. Contact page is a contact route, not a licence document.",
+      "usage": "manual-factual-snapshot",
+      "automaticUsage": "unverified",
+      "autoRefreshAllowed": false,
+      "selectedItems": [
+        "venue-expansion:komedia:20788:2026-12-10",
+        "venue-expansion:komedia:20159:2026-12-11",
+        "venue-expansion:komedia:18273:2026-12-12",
+        "venue-expansion:komedia:21033:2026-12-14",
+        "venue-expansion:komedia:20375:2026-12-17"
+      ],
+      "parserSuggestion": "If authorised, select .card-link anchors whose href is /shows/.../?eid={id}; pair h3 with adjacent .details date and published show time. Preserve eid as occurrence identity. Show pages may contain multiple dated performances; do not assign every date to the clicked eid. Separate doors from show start and never infer weekly recurrence.",
+      "dataCaveats": [
+        "Only WebPage/Organization JSON-LD found in sampled show pages, not native Event objects.",
+        "Prices absent from sampled show HTML remain unknown; no invented free status.",
+        "Comedy Club 4 Kids 12 Dec is explicitly in Studio; other dates in its multi-event page may use Basement."
+      ],
+      "checkedAt": "2026-12-10T18:13:09.216635+00:00"
+    },
+    {
+      "id": "fabrica-official-expansion",
+      "title": "Fabrica",
+      "siteUrl": "https://fabrica.org.uk/",
+      "calendarUrl": "https://fabrica.org.uk/whats-on",
+      "feedUrl": null,
+      "format": "Static HTML dates and native /events/{slug} pages",
+      "nativeIdentifiers": [
+        "family-film-workshop-ernest",
+        "christmas-ceilidh-26"
+      ],
+      "liveFetchOk": true,
+      "samplePath": "unbundled-research/events-fabrica-family.html",
+      "robotsUrl": "https://fabrica.org.uk/robots.txt",
+      "robotsEvidence": "Returned explanatory content-signal comments with no actual disallow or content-signal assignments in the retrieved file. No open reuse licence is implied.",
+      "termsUrl": "https://fabrica.org.uk/privacy-and-photo-policy",
+      "termsEvidence": "Privacy/photo and safe-space policies are linked; no explicit public calendar syndication or reusable event API licence was found. Privacy policy is not treated as event-data permission.",
+      "usage": "manual-factual-snapshot",
+      "automaticUsage": "unverified",
+      "autoRefreshAllowed": false,
+      "selectedItems": [
+        "venue-expansion:fabrica:family-film-ernest:2026-12-13",
+        "venue-expansion:fabrica:christmas-ceilidh:2026-12-17"
+      ],
+      "parserSuggestion": "If authorised, parse native /events/ links and visible event date/time line. Keep programme-specific workshop/film times separate. No Event JSON-LD or RSS/iCal feed was advertised in examined listing/event pages.",
+      "dataCaveats": [
+        "Family film 13 Dec header says 13:45–16:30; detailed programme says film 14:30–16:00. Start is workshop/doors 13:45; end omitted.",
+        "Christmas Ceilidh 17 Dec window 19:30–22:30 begins with doors/bar, so no separate first-dance start is invented.",
+        "Existing Come Alone records already cover NightFair 12 Dec, Chorale 15 Dec and Tokyo Godfathers 16 Dec; those were excluded to prevent duplicates."
+      ],
+      "checkedAt": "2026-12-10T18:13:09.216635+00:00"
+    },
+    {
+      "id": "one-garden-official-expansion",
+      "title": "One Garden Brighton",
+      "siteUrl": "https://www.onegardenbrighton.com/",
+      "calendarUrl": "https://www.onegardenbrighton.com/visit/workshops-and-events/",
+      "feedUrl": null,
+      "format": "Native SilverStripe HTML occurrence pages with explicit occurrence id and date in path",
+      "nativeIdentifiers": [
+        "1256/2026-12-11/2026-12-11",
+        "1257/2026-12-12/2026-12-12",
+        "1258/2026-12-13/2026-12-13"
+      ],
+      "liveFetchOk": true,
+      "samplePath": "unbundled-research/events-garden-list.html",
+      "robotsUrl": "https://www.onegardenbrighton.com/robots.txt",
+      "robotsEvidence": "Disallows SearchForm and blog tag/category/archive URLs; native /visit/workshops-and-events/ pages are not disallowed.",
+      "termsUrl": "https://www.onegardenbrighton.com/terms-and-conditions-shop/",
+      "termsEvidence": "Linked shop terms reserve rights in pictures, text and other content and prohibit unauthorised use. No explicit event-data syndication permission found.",
+      "usage": "manual-factual-snapshot",
+      "automaticUsage": "unverified",
+      "autoRefreshAllowed": false,
+      "selectedItems": [
+        "venue-expansion:one-garden:winter-festival:2026-12-11",
+        "venue-expansion:one-garden:winter-festival:2026-12-12",
+        "venue-expansion:one-garden:winter-festival:2026-12-13"
+      ],
+      "parserSuggestion": "If authorised, parse only real occurrence anchors /visit/workshops-and-events/{event}/date/{id}/{YYYY-MM-DD}/{YYYY-MM-DD}; validate visible date/time against path. Occurrence 1258 detail returned a challenge in web tool, so 13 Dec was verified from the public native index and other current occurrence pages; no challenge bypass attempted. Do not expand broad date ranges or fabricate named performers.",
+      "dataCaveats": [
+        "Current native 11–13 Dec occurrences publish 12:00–17:30, which supersedes older 19:00 third-party end times.",
+        "Weekend-two performers/timetables were still to be announced; only the festival occurrence is seeded.",
+        "Venue point comes from official plan-your-visit journey destination, not registered company office or generic Stanmer Park centroid."
+      ],
+      "checkedAt": "2026-12-10T18:13:09.216635+00:00"
+    },
+    {
+      "id": "brighton-centre-scout",
+      "title": "Brighton Centre",
+      "siteUrl": "https://brightoncentre.co.uk/",
+      "calendarUrl": "https://brightoncentre.co.uk/whats-on/",
+      "feedUrl": null,
+      "format": "Dynamic Knockout calendar; static listing does not expose usable events",
+      "nativeIdentifiers": [],
+      "discoveredFrontendEndpoint": "POST /Umbraco/Api/Events/Find",
+      "liveFetchOk": true,
+      "samplePath": "unbundled-research/events-centre-models.js",
+      "robotsUrl": "https://brightoncentre.co.uk/robots.txt",
+      "robotsEvidence": "Disallows /admin, /Admin and /umbraco. The front-end script exposes a differently cased /Umbraco/Api endpoint; no API request was made or casing workaround attempted.",
+      "termsUrl": "https://brightoncentre.co.uk/terms-of-use",
+      "termsEvidence": "Allows personal/non-commercial viewing extracts; explicitly requires prior written consent to reproduce or store any part on another website. No public calendar syndication grant found.",
+      "usage": "catalogue-link-only",
+      "automaticUsage": "permission-needed",
+      "autoRefreshAllowed": false,
+      "selectedItems": [],
+      "parserSuggestion": "Seek an authorised data feed/export or organiser cooperation. Do not equate its public calendar JavaScript endpoint with permission for bulk polling.",
+      "dataCaveats": [
+        "Current static /whats-on page says no events found because records are loaded dynamically.",
+        "Search-discovered third-party December dates were not promoted to first-party-verified seeds."
+      ],
+      "checkedAt": "2026-12-10T18:13:09.216635+00:00"
+    },
+    {
+      "id": "visitbrighton-events-scout",
+      "title": "VisitBrighton official visitor calendar",
+      "siteUrl": "https://www.visitbrighton.com/",
+      "calendarUrl": "https://www.visitbrighton.com/whats-on/events-calendar",
+      "feedUrl": null,
+      "format": "Public Simpleview HTML events calendar; no advertised RSS/iCal event feed found",
+      "nativeIdentifiers": [],
+      "liveFetchOk": true,
+      "robotsUrl": "https://www.visitbrighton.com/robots.txt",
+      "robotsEvidence": "Calendar paths are readable; numerous booking, internal and filter-query patterns are disallowed. No blocked internal/filter endpoints were queried.",
+      "termsUrl": "https://www.visitbrighton.com/information/terms-and-conditions",
+      "termsEvidence": "Terms require checking current details with establishments; third-party contributors are responsible for submitted material. No explicit open event-data/feed redistribution licence is stated.",
+      "usage": "discovery-link",
+      "automaticUsage": "unverified",
+      "autoRefreshAllowed": false,
+      "selectedItems": [],
+      "parserSuggestion": "Use as complementary discovery, then verify exact occurrence and venue on the organiser’s original page. Request a documented syndication export rather than guessing internal Simpleview endpoints.",
+      "dataCaveats": [
+        "Listings include wider Sussex and broad runs, so enforce city boundary and explicit occurrence dates.",
+        "The Gift and similar already-seeded official performances were not duplicated."
+      ],
+      "checkedAt": "2026-12-10T18:13:09.216635+00:00"
+    }
+  ],
+  "method": [
+    "Selected factual programme metadata and independent venue geodata only. No source descriptions, article bodies, reviews or photos copied.",
+    "Native publication dates and occurrence times retained. No invented weekly/daily recurrence, no retrieval timestamps used as event dates.",
+    "Robots access and public visibility are recorded separately from reuse permission. No source was enabled for automatic ingestion by this audit."
+  ]
+}

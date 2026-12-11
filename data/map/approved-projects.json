@@ -1,0 +1,272 @@
+{
+  "checkedAt": "2026-12-10T13:56:22.626339Z",
+  "scope": "Selected approved developments not reported in construction in the linked delivery evidence. Dated status evidence, not live site inspection. These records are separate from resident finance totals.",
+  "items": [
+    {
+      "id": "approved-project:oakley-house",
+      "kind": "project",
+      "markerIcon": "project-approved",
+      "approvedProject": true,
+      "title": "Oakley House · council homes",
+      "summary": "Approved redevelopment of Oakley House for council-rented homes. The construction contract is still being procured.",
+      "locationName": "Oakley House, Leicester Street / Edward Street, Brighton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.128851,
+          50.822008
+        ]
+      },
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/1701939",
+      "locationNote": "Source-reported site point from the English planning data brownfield register; represents this development site, not a surveyed construction boundary.",
+      "attribution": "Contains public sector information licensed under OGL v3.0; Department for Levelling Up, Housing and Communities / Planning Data.",
+      "sourceName": "Brighton & Hove City Council · approval and delivery evidence",
+      "sourceId": "approved-future-projects",
+      "sourceUrl": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=NOV679060&catID=",
+      "checkedAt": "2026-12-10T13:56:22.626339Z",
+      "publishedAt": null,
+      "updatedAt": "2026-11-18",
+      "startsAt": null,
+      "endsAt": null,
+      "tags": [
+        "Approved project",
+        "Awaiting construction"
+      ],
+      "approvalAt": "2026-10-28",
+      "approvalLabel": "Planning approved",
+      "approvalSourceUrl": "https://democracy.brighton-hove.gov.uk/mgAi.aspx?ID=108532",
+      "deliveryStatus": "pre-construction",
+      "statusLabel": "Approved · in procurement",
+      "status": "Approved · in procurement",
+      "statusAsOf": "2026-11-18",
+      "statusSourceUrl": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=NOV679060&catID=",
+      "actualStart": null,
+      "actualCompletion": null,
+      "plannedStart": null,
+      "facts": [
+        {
+          "label": "Planning approval",
+          "value": "2026-10-28"
+        },
+        {
+          "label": "Delivery status",
+          "value": "Approved · in procurement"
+        },
+        {
+          "label": "Status evidence dated",
+          "value": "2026-11-18"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "approval",
+          "title": "Planning Committee decision: Oakley House BH2025/02088",
+          "date": "2026-10-28",
+          "url": "https://democracy.brighton-hove.gov.uk/mgAi.aspx?ID=108532",
+          "note": "Committee minutes record a unanimous grant of planning permission, subject to conditions. This is an actual decision, not the officer recommendation."
+        },
+        {
+          "type": "delivery",
+          "title": "Council construction tender: Oakley House residential redevelopment",
+          "date": "2026-11-18",
+          "url": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=NOV679060&catID=",
+          "note": "Council notice on the Welsh Government procurement portal describes procurement of demolition and redevelopment; contract period is 1 June 2027 to 30 June 2030. It does not confirm a physical construction start."
+        },
+        {
+          "type": "location",
+          "title": "Planning Data brownfield site point",
+          "date": "2025-12-01",
+          "url": "https://www.planning.data.gov.uk/entity/1701939",
+          "note": "Only the native coordinates are reused. The register’s older not-permissioned status is superseded by the October 2026 committee decision."
+        }
+      ],
+      "programmeNote": "Tender contract period is 1 June 2027 to 30 June 2030; this is not a confirmed construction programme.",
+      "limitations": [
+        "Status reflects a dated procurement notice, not a live site inspection.",
+        "The procurement description still says 23 flats / six storeys, while the October approved amended scheme says 20 flats / five storeys. No conflicting dwelling count or budget is promoted in the map card.",
+        "No actual expenditure, completion date or secured total funding is established by this record."
+      ]
+    },
+    {
+      "id": "approved-project:withdean-community-pool",
+      "kind": "project",
+      "markerIcon": "project-approved",
+      "approvedProject": true,
+      "title": "Withdean community swimming pool",
+      "summary": "Planning permission is in place for a five-lane community pool extension. The latest council report describes design and procurement before construction.",
+      "locationName": "Withdean Sports Complex, Tongdean Lane, Brighton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.16056530469353994,
+          50.85278905
+        ]
+      },
+      "locationSourceUrl": "https://www.openstreetmap.org/way/19785241",
+      "locationNote": "Existing OpenStreetMap representative point for Withdean Sports Complex; locates the wider complex, not the exact proposed pool footprint.",
+      "attribution": "© OpenStreetMap contributors, ODbL-1.0.",
+      "sourceName": "Brighton & Hove City Council · approval and delivery evidence",
+      "sourceId": "approved-future-projects",
+      "sourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s218879/Withdean%20Swimming%20Pool.html?CT=2",
+      "checkedAt": "2026-12-10T13:56:22.626339Z",
+      "publishedAt": null,
+      "updatedAt": "2026-12-10",
+      "startsAt": null,
+      "endsAt": null,
+      "tags": [
+        "Approved project",
+        "Awaiting construction"
+      ],
+      "approvalAt": "2025-12-03",
+      "approvalLabel": "Planning approved",
+      "approvalSourceUrl": "https://democracy.brighton-hove.gov.uk/mgAi.aspx?ID=106143",
+      "deliveryStatus": "pre-construction",
+      "statusLabel": "Approved · awaiting construction",
+      "status": "Approved · awaiting construction",
+      "statusAsOf": "2026-12-10",
+      "statusSourceUrl": "https://democracy.brighton-hove.gov.uk/documents/s218879/Withdean%20Swimming%20Pool.html?CT=2",
+      "actualStart": null,
+      "actualCompletion": null,
+      "plannedStart": null,
+      "facts": [
+        {
+          "label": "Planning approval",
+          "value": "2025-12-03"
+        },
+        {
+          "label": "Delivery status",
+          "value": "Approved · awaiting construction"
+        },
+        {
+          "label": "Status evidence dated",
+          "value": "2026-12-10"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "approval",
+          "title": "Planning Committee decision: Withdean Sports Complex BH2025/01881",
+          "date": "2025-12-03",
+          "url": "https://democracy.brighton-hove.gov.uk/mgAi.aspx?ID=106143",
+          "note": "Planning permission granted for pool extension."
+        },
+        {
+          "type": "delivery",
+          "title": "Withdean Swimming Pool report for 10 December 2026 Cabinet",
+          "date": "2026-12-10",
+          "url": "https://democracy.brighton-hove.gov.uk/documents/s218879/Withdean%20Swimming%20Pool.html?CT=2",
+          "note": "Report describes design and main contractor procurement, and asks Cabinet to choose proceed/pause/stop after costs rose. This report does not record the eventual decision."
+        },
+        {
+          "type": "approval-context",
+          "title": "Withdean Swimming Pool decision issue record",
+          "date": "2026-12-10",
+          "url": "https://democracy.brighton-hove.gov.uk/mgIssueHistoryHome.aspx?IId=109965",
+          "note": "At this check the official issue record still displayed For Determination. A later BBC headline discovered today reports a decision to proceed; the revised official decision and programme were not yet verified."
+        },
+        {
+          "type": "location",
+          "title": "OpenStreetMap Withdean Sports Complex",
+          "date": "2026-12-08",
+          "url": "https://www.openstreetmap.org/way/19785241",
+          "note": "Representative point for the wider sports complex; not exact pool footprint."
+        }
+      ],
+      "programmeNote": "No revised confirmed construction start or opening date is established here.",
+      "decisionUpdatePending": true,
+      "limitations": [
+        "Planning approval is verified, but today’s revised Cabinet decision and programme still require verification. Do not describe the budget decision as still pending without rechecking.",
+        "The previous spring 2027 completion target is not promoted as a current opening promise.",
+        "Status reflects the pre-construction council report, not a live site inspection."
+      ]
+    },
+    {
+      "id": "approved-project:brighton-gasworks",
+      "kind": "project",
+      "markerIcon": "project-approved",
+      "approvedProject": true,
+      "title": "Brighton Gasworks redevelopment",
+      "summary": "The permitted housing development was reported paused while the developer reviewed the scheme. No construction start for the homes was confirmed.",
+      "locationName": "Former Gas Works Site, Boundary Road, Brighton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.105411,
+          50.816018
+        ]
+      },
+      "locationSourceUrl": "https://www.planning.data.gov.uk/entity/1701945",
+      "locationNote": "Source-reported site point from the English planning data brownfield register; represents this development site, not a surveyed construction boundary.",
+      "attribution": "Contains public sector information licensed under OGL v3.0; Department for Levelling Up, Housing and Communities / Planning Data.",
+      "sourceName": "MHCLG planning decision · Chris Ward MP developer update",
+      "sourceId": "approved-future-projects",
+      "sourceUrl": "https://chriswardmp.co.uk/brighton-gasworks-development-paused-as-chris-ward-mp-seeks-answers-for-residents/",
+      "checkedAt": "2026-12-10T13:56:22.626339Z",
+      "publishedAt": null,
+      "updatedAt": "2026-10-02",
+      "startsAt": null,
+      "endsAt": null,
+      "tags": [
+        "Approved project",
+        "Awaiting construction",
+        "Private development",
+        "Reported paused"
+      ],
+      "approvalAt": "2025-09-22",
+      "approvalLabel": "Planning approved",
+      "approvalSourceUrl": "https://www.gov.uk/government/publications/recovered-appeal-brighton-gasworks-land-bounded-by-roedean-road-b2066-marina-way-and-boundary-road-brighton-and-hove-ref-3353409-22-septembe",
+      "deliveryStatus": "paused",
+      "statusLabel": "Approved · reported paused",
+      "status": "Approved · reported paused",
+      "statusAsOf": "2026-10-02",
+      "statusSourceUrl": "https://chriswardmp.co.uk/brighton-gasworks-development-paused-as-chris-ward-mp-seeks-answers-for-residents/",
+      "actualStart": null,
+      "actualCompletion": null,
+      "plannedStart": null,
+      "facts": [
+        {
+          "label": "Planning approval",
+          "value": "2025-09-22"
+        },
+        {
+          "label": "Delivery status",
+          "value": "Approved · reported paused"
+        },
+        {
+          "label": "Status evidence dated",
+          "value": "2026-10-02"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "approval",
+          "title": "Government recovered appeal decision, APP/Q1445/W/24/3353409",
+          "date": "2025-09-22",
+          "url": "https://www.gov.uk/government/publications/recovered-appeal-brighton-gasworks-land-bounded-by-roedean-road-b2066-marina-way-and-boundary-road-brighton-and-hove-ref-3353409-22-septembe",
+          "note": "Ministerial decision letter, paragraphs 3–4, explicitly allows the appeal and grants planning permission.",
+          "documentUrl": "https://assets.publishing.service.gov.uk/media/68d121e38c739d679fb1dbb9/250922_Brighton_Gasworks_Combined_DL_IR_RtoC_3353409.pdf"
+        },
+        {
+          "type": "delivery",
+          "title": "MP publishes Berkeley Homes update on the Gasworks scheme",
+          "date": "2026-10-02",
+          "url": "https://chriswardmp.co.uk/brighton-gasworks-development-paused-as-chris-ward-mp-seeks-answers-for-residents/",
+          "note": "Developer review expected through end 2026. No confirmed homes construction date; gasholder demolition/remediation forecast for spring 2027 to 2028."
+        },
+        {
+          "type": "location",
+          "title": "Planning Data Gas Works Site point",
+          "date": "2025-12-01",
+          "url": "https://www.planning.data.gov.uk/entity/1701945",
+          "note": "Native brownfield register point for the named former gasworks site."
+        }
+      ],
+      "programmeNote": "Spring 2027 was a forecast for demolition/remediation, not a confirmed start for housing construction.",
+      "limitations": [
+        "A private development with planning permission; not a verified council-funded capital scheme.",
+        "Reported paused as of 2 October 2026, not a live determination of current site activity.",
+        "Planning permission does not establish delivery certainty or affordable housing funding."
+      ]
+    }
+  ]
+}

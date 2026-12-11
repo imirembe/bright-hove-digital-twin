@@ -1,0 +1,5 @@
+import type {FeedSource} from "./discovery.ts";
+const xml=(value:string)=>value.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&apos;");
+const https=(value:string|undefined)=>{try{const u=new URL(value||"");return u.protocol==="https:"&&!u.username&&!u.password?u.href:null;}catch{return null;}};
+export function subscriptionFeeds(sources:FeedSource[]){return sources.flatMap(s=>{if(s.technicalStatus==="html-not-rss")return[];const rss=https(s.rssUrl||(s.feedType==="rss-events"?s.feedUrl:undefined)),calendar=https(s.calendarUrl||(s.feedType==="ical"?s.feedUrl:undefined));return rss||calendar?[{...s,rss,calendar}]:[];});}
+export function feedsOpml(sources:FeedSource[]):string{return `<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0"><head><title>Brighton &amp; Hove RSS subscriptions</title></head><body>${subscriptionFeeds(sources).filter(s=>s.rss).map(s=>`<outline type="rss" text="${xml(s.title)}" title="${xml(s.title)}" xmlUrl="${xml(s.rss!)}" htmlUrl="${xml(s.url)}"/>`).join("")}</body></opml>\n`;}

@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-12-09T19:16:01Z",
+  "coverage": {
+    "items": 13,
+    "today": 3,
+    "mapped": 12,
+    "sources": 3,
+    "window": {
+      "from": "2026-12-09",
+      "through": "2026-12-16",
+      "timeZone": "Europe/London"
+    },
+    "note": "Today includes one morning session already ended. Two local evening meetups remain on today's calendar. Dates are explicit occurrences, not inferred venue activity."
+  },
+  "excluded": [
+    {
+      "sourceUrl": "https://bnjc.co.uk/whats-on/mini-movers/?occurrence=2026-12-11",
+      "reason": "Visible organiser page explicitly says this date is cancelled. JSON-LD EventScheduled contradicts the cancellation and must not override it."
+    },
+    {
+      "sourceUrl": "https://bnjc.co.uk/whats-on/rochelle-obermans-art-class/",
+      "reason": "15 December class is sold out; waiting list only."
+    },
+    {
+      "sourceUrl": "https://bnjc.co.uk/whats-on/chatty-chaps/",
+      "reason": "Current organiser schedule is monthly; next date is 4 January. No weekly December session inferred."
+    },
+    {
+      "sourceUrl": "https://brightonrepaircafe.org/events/",
+      "reason": "No occurrences in the audited 9–16 December window; source retained for future refresh only."
+    },
+    {
+      "sourceUrl": "https://www.plot22.org/robots.txt",
+      "reason": "Squarespace robots exclusions cover format=ical and format=json. No ICS/JSON ingestion enabled or attempted."
+    },
+    {
+      "sourceUrl": "https://www.enjoolata.org/robots.txt",
+      "reason": "Squarespace robots exclusions cover format=ical and format=json. No ICS/JSON ingestion enabled or attempted."
+    }
+  ],
+  "deduplicated": [
+    "Same-time, same-venue Brighton Blockchain records merged.",
+    "Same-time, same-venue Farm 9 December records merged; conflicting end time remains null."
+  ],
+  "feedNotes": [
+    "SussexDigital filtered ICS is valid VCALENDAR; all 74 full-feed entries are not imported into the seven-day research payload.",
+    "BNJC feed is RSS for event definitions, not a complete occurrence feed. Page JSON-LD contains dated occurrences and site-level coordinates.",
+    "Visible cancellations override structured metadata. No source prose or images are included in the website payload."
+  ]
+}

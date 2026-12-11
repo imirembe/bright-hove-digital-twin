@@ -1,0 +1,68 @@
+{
+  "checkedAt": "2026-12-10T16:56:46.553959+00:00",
+  "presentation": {
+    "existingMarkerShapesAndColoursPreserved": true,
+    "cornerBadge": "amber diamond with flame",
+    "newFilters": 0,
+    "existingFilterCount": 13,
+    "groupCountBadge": "separate lower corner",
+    "iconProof": "outputs/map-popularity-icons.png"
+  },
+  "sourceEvidence": [
+    {
+      "itemId": "programme:plot22-meditation:2026-12-13T09:30",
+      "sourceUrl": "https://www.plot22.org/whats-on-1/2025/5/3/poetry-session-4zrzz-he45g-9s3ya-n7nrm-e9yde-bwnhd-fyn3e-3l9fa-m5slf-763pd-9j3lz",
+      "checkedAt": "2026-12-09T18:27:46.370Z",
+      "expiresAt": "2026-12-13T10:30:00Z",
+      "label": "Popular session",
+      "reason": "The organiser describes the Meditation Circle as popular; booking is essential.",
+      "evidenceKind": "organiser-statement"
+    },
+    {
+      "itemId": "reviewed-news:https://www.theargus.co.uk/news/26805125.one-citys-largest-schools-forced-close-major-water-outage/",
+      "label": "Widely reported",
+      "sourceUrls": [
+        "https://www.theargus.co.uk/news/26805125.one-citys-largest-schools-forced-close-major-water-outage/",
+        "https://www.brightonandhovenews.org/2026/12/09/school-forced-to-close-as-water-supply-fails/"
+      ],
+      "meaning": "Two verified outlets cover the same closure; not a readership count."
+    }
+  ],
+  "visitorSignals": {
+    "actions": [
+      "result open",
+      "save",
+      "unsave"
+    ],
+    "storage": "MAP_INTEREST D1, one row per item/hashed random browser identifier",
+    "windowDays": 7,
+    "minimumBrowsers": 5,
+    "minimumScore": 10,
+    "weights": {
+      "opensLast48h": 1,
+      "savesLast48h": 3,
+      "olderWeekOpens": 0.35,
+      "olderWeekSaves": 1
+    },
+    "publicAggregatesOnly": true,
+    "noInitialVisitorCountsSeeded": true,
+    "privacySignalsRespected": [
+      "Do Not Track",
+      "Global Privacy Control"
+    ]
+  },
+  "verification": {
+    "rootHttp": 200,
+    "interestHttp": 200,
+    "interestResponse": {
+      "checkedAt": "2026-12-10T16:53:12.885Z",
+      "items": []
+    },
+    "testsPassed": 130,
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "svgRasterInspection": "passed",
+    "browser": "Browser access host unavailable; GPU and browser interaction not verified."
+  },
+  "localMigration": "Wrangler local socket denied by sandbox. Identified the new empty local D1 SQLite file, backed it up, applied the same schema-only migration directly, then verified a real Worker GET200 with zero items."
+}

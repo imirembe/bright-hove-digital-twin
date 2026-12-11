@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-09T19:15:33.163Z",
+  "status": "Verified documented freely reusable downstream Street Manager file; genuine public work points, not complete closure footprints",
+  "endpoint": "https://cheapfuelnearme.uk/street-manager/app.json",
+  "documentation": "https://cheapfuelnearme.uk/api/#roadworks",
+  "robots": "https://cheapfuelnearme.uk/robots.txt",
+  "robotsFinding": "Retrieval explicitly allowed. /v/ paths disallowed; no requests to /v/ assets were made.",
+  "licence": "Open Government Licence v3.0",
+  "licenceEvidence": "Public API documentation explicitly identifies this roadworks file as DfT Street Manager data under OGL v3.0 and permits republication with attribution. It is separate from the site's versioned fuel API and carries no stable schema promise.",
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: DfT Street Manager open data, via Cheap Fuel Near Me.",
+  "fileGeneratedAt": "2026-12-09T19:06:08.288839Z",
+  "observedCadenceMinutes": 10,
+  "httpStatus": 200,
+  "contentType": "application/json; charset=utf-8",
+  "cacheControl": "public, max-age=300",
+  "allowOriginForNull": null,
+  "browserAccess": "No Access-Control-Allow-Origin header observed for Origin:null. Fetch centrally from the website server route, cache 10–15 minutes, share across visitors. Do not use an unowned CORS proxy.",
+  "schema": {
+    "fields": ["lat_e5", "lon_e5", "label", "promoter", "phase", "street", "area", "start", "end", "overdue"],
+    "items": "Array of arrays. Read field positions from fields. label indexes labels and tm; promoter indexes promoters; phase indexes phases. Coordinates are integer latitude/longitude divided by 100000.",
+    "phases": ["ongoing", "upcoming"],
+    "geometry": "Published Point only. No line/polygon footprint, BNG conversion, address geocoding or inferred street geometry used.",
+    "missingFields": ["Official permit/work ID", "Per-record event/update timestamp", "Actual work-start or work-end timestamp", "Closure operating hours", "Full footprint geometry"]
+  },
+  "bbox": [-0.3, 50.79, 0.1, 50.93],
+  "normalization": {
+    "sourceFreshThresholdMinutes": 30,
+    "active": "Source phase ongoing, start not in future, planned end not passed and overdue flag not set. Still a recorded work window, not proof a restriction is in force every minute.",
+    "planned": "Source phase upcoming remains planned even if scheduled start has passed. Such rows have startUnconfirmed=true. Upcoming starts beyond seven days after file-generated date are excluded.",
+    "completionUnknown": "Overdue flag, planned end before current London day, or inconsistent date range. Never labelled an active closure and kept outside the discovery items array.",
+    "staleWholeSource": "If source generated timestamp is older than 30 minutes, active/planned/items arrays are empty. Records remain in separate stale array, have activeAtCheck=false and row checkedAt set to source generated time; retrieval time remains retrievedAt.",
+    "identity": "Compact public file supplies no permit IDs. Own deterministic ID derived from coordinates, street, promoter, management and planned dates; not advertised as official ID. Identical planned/ongoing duplicates collapse with ongoing taking priority.",
+    "trafficCategories": ["closure", "lane-closure", "signals", "other"]
+  },
+  "bboxSnapshotCountsBeforeExactCityBoundary": {
+    "rawRows": 254,
+    "deduplicatedRecords": 250,
+    "discoveryEligibleCurrentOrPlanned": 227,
+    "ongoing": 95,
+    "planned": 132,
+    "completionUnknown": 23,
+    "ongoingRoadClosures": 12,
+    "plannedRoadClosures": 11
+  },
+  "verifiedExample": {
+    "street": "DOWNSVIEW",
+    "promoter": "SOUTHERN GAS NETWORKS PLC",
+    "trafficManagementType": "road_closure",
+    "sourcePhase": "ongoing",
+    "publishedWorkPoint": [-0.20261, 50.85154],
+    "plannedStart": "2026-12-07",
+    "plannedEnd": "2026-12-18",
+    "overdue": false,
+    "note": "The current downstream record's end is later than the older legal notice's anticipated Dec14 finish. Use the current data source's date and explain it is planned, not actual completion."
+  },
+  "otherProviders": [
+    {"name": "Roadworks Radar", "terms": "https://www.roadworksradar.uk/tos", "status": "Excluded: terms prohibit scraping/copying/redistribution beyond normal use. No data extraction or private endpoint calls made."},
+    {"name": "RoadworksCheck", "terms": "https://roadworkscheck.co.uk/terms/", "robots": "https://roadworkscheck.co.uk/robots.txt", "status": "Terms allow reasonable search-engine access but robots disallow /api/. No /api/ calls attempted. Inspected indexed Hove page was dated Nov8, so not used as current Dec9 data."}
+  ],
+  "artifacts": ["cheapfuel-public-api-docs.html", "cheapfuel-robots.txt", "cheapfuel-roadworks-raw.json", "cheapfuel-roadworks-headers.txt", "closures.json"],
+  "appArtifacts": ["brighton-funding/lib/roadworks.ts", "brighton-funding/tests/roadworks.test.mjs", "brighton-funding/data/map/roadworks.json"],
+  "validation": "Six targeted roadworks tests pass; complete TypeScript typecheck and git diff --check pass. Root integrates server route, exact boundary filtering and UI."
+}

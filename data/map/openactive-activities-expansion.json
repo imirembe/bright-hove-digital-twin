@@ -1,0 +1,483 @@
+{
+  "checkedAt": "2026-12-10T18:19:09.088019Z",
+  "sources": [
+    {
+      "id": "goodgym-openactive",
+      "title": "GoodGym OpenActive Event feed",
+      "url": "https://openactive.goodgym.org/",
+      "feedUrl": "https://www.goodgym.org/api/openactive/events",
+      "licence": "CC BY4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "GoodGym — CC BY4.0; selected factual metadata shortened and adapted.",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "refreshMinutes": 30,
+      "autoRefreshAllowed": true,
+      "parserType": "openactive-rpde-event",
+      "coverage": "Complete three-page current feed walk: 806 unique RPDE records, including one deletion. Eight Brighton/Hove venue records across all dates; three occur 10–17 December. All three are included, with the 15 December meal price corrected from the native description. No 10 December occurrence in this feed.",
+      "feedType": "openactive"
+    },
+    {
+      "id": "bounce-public-programme",
+      "title": "((BOUNCE)) Brighton and Portslade public booking calendars",
+      "url": "https://bookwhen.com/bouncebrighton",
+      "additionalUrls": [
+        "https://bookwhen.com/bounceportslade"
+      ],
+      "licence": "Checked factual event metadata only; original short summary. No source prose or images copied. Public organizer page is not assumed to carry Bookwhen OpenActive CC BY4.0 licence. Automated page extraction not enabled.",
+      "attribution": "Factual class dates, times, prices and venue information from ((BOUNCE)) public Bookwhen calendars; original events linked. No descriptions/images reproduced.",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "refreshMinutes": 1440,
+      "autoRefreshAllowed": false,
+      "coverage": "Six individually dated fitness classes on 10–17 December 2026. Each has public Event JSON-LD and a source-published exact venue map point. Includes today, 10 December, 19:15–20:00 at Portslade Sports Centre. No weekly recurrence expanded."
+    }
+  ],
+  "items": [
+    {
+      "id": "bounce-public-programme:ev-sc5t1-20261210191500",
+      "kind": "activity",
+      "title": "BOUNCE BLAST - Portslade",
+      "summary": "Scheduled fitness class. Advance booking; check the organizer for current availability and suitability.",
+      "sourceName": "((BOUNCE))",
+      "sourceId": "bounce-public-programme",
+      "sourceUrl": "https://bookwhen.com/bounceportslade/e/ev-sc5t1-20261210191500",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "startsAt": "2026-12-10T19:15:00+00:00",
+      "endsAt": "2026-12-10T20:00:00+00:00",
+      "datePrecision": "time",
+      "timeZone": "Europe/London",
+      "locationName": "Portslade Sports Centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.222776,
+          50.850996
+        ]
+      },
+      "locationSourceUrl": "https://bookwhen.com/bounceportslade/e/ev-sc5t1-20261210191500",
+      "locationNote": "Exact venue point appears in organizer-published map link (query latitude,longitude) on the dated event page. Not a guessed postcode or a supplier address.",
+      "tags": [
+        "activity",
+        "fitness",
+        "exercise",
+        "wellbeing"
+      ],
+      "isFree": false,
+      "priceLabel": "£7.75 single session; class passes also offered",
+      "bookingRequired": true,
+      "bookingUrl": "https://bookwhen.com/bounceportslade/e/ev-sc5t1-20261210191500?r=gs",
+      "licence": "Checked factual event metadata only; original short summary. No source prose or images copied. Public organizer page is not assumed to carry Bookwhen OpenActive CC BY4.0 licence. Automated page extraction not enabled.",
+      "attribution": "Factual class dates, times, prices and venue information from ((BOUNCE)) public Bookwhen calendars; original events linked. No descriptions/images reproduced.",
+      "sourceRecordType": "Event JSON-LD on organizer booking page",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "bookingAvailability": "https://schema.org/InStock",
+      "price": 7.75,
+      "priceCurrency": "GBP"
+    },
+    {
+      "id": "bounce-public-programme:ev-sz1i-20261212080000",
+      "kind": "activity",
+      "title": "BOUNCE BOOTCAMP - Portslade",
+      "summary": "Scheduled fitness class. Advance booking; check the organizer for current availability and suitability.",
+      "sourceName": "((BOUNCE))",
+      "sourceId": "bounce-public-programme",
+      "sourceUrl": "https://bookwhen.com/bounceportslade/e/ev-sz1i-20261212080000",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "startsAt": "2026-12-12T08:00:00+00:00",
+      "endsAt": "2026-12-12T08:45:00+00:00",
+      "datePrecision": "time",
+      "timeZone": "Europe/London",
+      "locationName": "Portslade Sports Centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.222776,
+          50.850996
+        ]
+      },
+      "locationSourceUrl": "https://bookwhen.com/bounceportslade/e/ev-sz1i-20261212080000",
+      "locationNote": "Exact venue point appears in organizer-published map link (query latitude,longitude) on the dated event page. Not a guessed postcode or a supplier address.",
+      "tags": [
+        "activity",
+        "fitness",
+        "exercise",
+        "wellbeing"
+      ],
+      "isFree": false,
+      "priceLabel": "£7.75 single session; class passes also offered",
+      "bookingRequired": true,
+      "bookingUrl": "https://bookwhen.com/bounceportslade/e/ev-sz1i-20261212080000?r=gs",
+      "licence": "Checked factual event metadata only; original short summary. No source prose or images copied. Public organizer page is not assumed to carry Bookwhen OpenActive CC BY4.0 licence. Automated page extraction not enabled.",
+      "attribution": "Factual class dates, times, prices and venue information from ((BOUNCE)) public Bookwhen calendars; original events linked. No descriptions/images reproduced.",
+      "sourceRecordType": "Event JSON-LD on organizer booking page",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "bookingAvailability": "https://schema.org/InStock",
+      "price": 7.75,
+      "priceCurrency": "GBP"
+    },
+    {
+      "id": "goodgym-openactive:133053",
+      "kind": "activity",
+      "title": "BMECP Christmas Celebration: Volunteer Setup",
+      "summary": "Help prepare the venue for an afternoon community celebration. This listing is the volunteer setup shift; GoodGym signup, ages 18+.",
+      "sourceName": "GoodGym",
+      "sourceId": "goodgym-openactive",
+      "sourceUrl": "https://www.goodgym.org/v3/sessions/it-s-xmas-special-bmecp",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "startsAt": "2026-12-12T11:00:00Z",
+      "endsAt": "2026-12-12T13:00:00Z",
+      "datePrecision": "time",
+      "timeZone": "Europe/London",
+      "locationName": "BMECP Centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.138965,
+          50.8311605
+        ]
+      },
+      "locationSourceUrl": "https://www.goodgym.org/api/openactive/events",
+      "locationNote": "Actual venue coordinates supplied by organizer in openly licensed RPDE Event.location.geo. Entry and signup instructions remain on original organizer page.",
+      "tags": [
+        "activity",
+        "community",
+        "volunteering"
+      ],
+      "isFree": true,
+      "priceLabel": "Free volunteer signup; ages 18+",
+      "audience": "Adults 18+; GoodGym signup required",
+      "bookingRequired": true,
+      "bookingUrl": "https://www.goodgym.org/v3/sessions/it-s-xmas-special-bmecp?utm_medium=openactive&utm_source=default",
+      "licence": "CC BY4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "GoodGym — CC BY4.0; selected factual metadata shortened and adapted.",
+      "sourceRecordType": "Event",
+      "sourceRecordId": 133053,
+      "sourceModifiedAt": "2026-12-07T15:36:18Z",
+      "price": 0,
+      "priceCurrency": "GBP",
+      "ageRange": {
+        "minValue": 18
+      },
+      "provenance": {
+        "format": "OpenActive RPDE1.0",
+        "feedUrl": "https://www.goodgym.org/api/openactive/events",
+        "nativeRecordId": 133053,
+        "geometryField": "data.location.geo",
+        "dateFields": [
+          "data.startDate",
+          "data.endDate"
+        ],
+        "priceField": "data.offers[0].price",
+        "corrections": []
+      }
+    },
+    {
+      "id": "goodgym-openactive:131789",
+      "kind": "activity",
+      "title": "Singing in the Kitchen with the Choir",
+      "summary": "Volunteer kitchen help for Choir With No Name. GoodGym signup; ages 18+.",
+      "sourceName": "GoodGym",
+      "sourceId": "goodgym-openactive",
+      "sourceUrl": "https://www.goodgym.org/v3/sessions/singing-in-the-kitchen-with-the-choir-cf904ad9-3e33-48b9-9cc9-64592a0183f0",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "startsAt": "2026-12-14T17:45:00Z",
+      "endsAt": "2026-12-14T20:15:00Z",
+      "datePrecision": "time",
+      "timeZone": "Europe/London",
+      "locationName": "All Saints Church",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1671667,
+          50.83039530000001
+        ]
+      },
+      "locationSourceUrl": "https://www.goodgym.org/api/openactive/events",
+      "locationNote": "Actual venue coordinates supplied by organizer in openly licensed RPDE Event.location.geo. Entry and signup instructions remain on original organizer page.",
+      "tags": [
+        "activity",
+        "community",
+        "volunteering"
+      ],
+      "isFree": true,
+      "priceLabel": "Free volunteer signup; ages 18+",
+      "audience": "Adults 18+; GoodGym signup required",
+      "bookingRequired": true,
+      "bookingUrl": "https://www.goodgym.org/v3/sessions/singing-in-the-kitchen-with-the-choir-cf904ad9-3e33-48b9-9cc9-64592a0183f0?utm_medium=openactive&utm_source=default",
+      "licence": "CC BY4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "GoodGym — CC BY4.0; selected factual metadata shortened and adapted.",
+      "sourceRecordType": "Event",
+      "sourceRecordId": 131789,
+      "sourceModifiedAt": "2026-11-02T16:57:19Z",
+      "price": 0,
+      "priceCurrency": "GBP",
+      "ageRange": {
+        "minValue": 18
+      },
+      "provenance": {
+        "format": "OpenActive RPDE1.0",
+        "feedUrl": "https://www.goodgym.org/api/openactive/events",
+        "nativeRecordId": 131789,
+        "geometryField": "data.location.geo",
+        "dateFields": [
+          "data.startDate",
+          "data.endDate"
+        ],
+        "priceField": "data.offers[0].price",
+        "corrections": []
+      }
+    },
+    {
+      "id": "bounce-public-programme:ev-seg0-20261214183000",
+      "kind": "activity",
+      "title": "BOUNCE BLAST - Brighton",
+      "summary": "Scheduled fitness class. Advance booking; check the organizer for current availability and suitability.",
+      "sourceName": "((BOUNCE))",
+      "sourceId": "bounce-public-programme",
+      "sourceUrl": "https://bookwhen.com/bouncebrighton/e/ev-seg0-20261214183000",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "startsAt": "2026-12-14T18:30:00+00:00",
+      "endsAt": "2026-12-14T19:15:00+00:00",
+      "datePrecision": "time",
+      "timeZone": "Europe/London",
+      "locationName": "Withdean Sports Complex",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1601578,
+          50.8527297
+        ]
+      },
+      "locationSourceUrl": "https://bookwhen.com/bouncebrighton/e/ev-seg0-20261214183000",
+      "locationNote": "Exact venue point appears in organizer-published map link (query latitude,longitude) on the dated event page. Not a guessed postcode or a supplier address.",
+      "tags": [
+        "activity",
+        "fitness",
+        "exercise",
+        "wellbeing"
+      ],
+      "isFree": false,
+      "priceLabel": "£7.75 single session; class passes also offered",
+      "bookingRequired": true,
+      "bookingUrl": "https://bookwhen.com/bouncebrighton/e/ev-seg0-20261214183000?r=gs",
+      "licence": "Checked factual event metadata only; original short summary. No source prose or images copied. Public organizer page is not assumed to carry Bookwhen OpenActive CC BY4.0 licence. Automated page extraction not enabled.",
+      "attribution": "Factual class dates, times, prices and venue information from ((BOUNCE)) public Bookwhen calendars; original events linked. No descriptions/images reproduced.",
+      "sourceRecordType": "Event JSON-LD on organizer booking page",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "bookingAvailability": "https://schema.org/InStock",
+      "price": 7.75,
+      "priceCurrency": "GBP"
+    },
+    {
+      "id": "bounce-public-programme:ev-scs21-20261214200000",
+      "kind": "activity",
+      "title": "BOUNCE BARBELLS - Portslade",
+      "summary": "Scheduled fitness class. Advance booking; check the organizer for current availability and suitability.",
+      "sourceName": "((BOUNCE))",
+      "sourceId": "bounce-public-programme",
+      "sourceUrl": "https://bookwhen.com/bounceportslade/e/ev-scs21-20261214200000",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "startsAt": "2026-12-14T20:00:00+00:00",
+      "endsAt": "2026-12-14T20:45:00+00:00",
+      "datePrecision": "time",
+      "timeZone": "Europe/London",
+      "locationName": "Portslade Sports Centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.222776,
+          50.850996
+        ]
+      },
+      "locationSourceUrl": "https://bookwhen.com/bounceportslade/e/ev-scs21-20261214200000",
+      "locationNote": "Exact venue point appears in organizer-published map link (query latitude,longitude) on the dated event page. Not a guessed postcode or a supplier address.",
+      "tags": [
+        "activity",
+        "fitness",
+        "exercise",
+        "wellbeing"
+      ],
+      "isFree": false,
+      "priceLabel": "£7.75 single session; class passes also offered",
+      "bookingRequired": true,
+      "bookingUrl": "https://bookwhen.com/bounceportslade/e/ev-scs21-20261214200000?r=gs",
+      "licence": "Checked factual event metadata only; original short summary. No source prose or images copied. Public organizer page is not assumed to carry Bookwhen OpenActive CC BY4.0 licence. Automated page extraction not enabled.",
+      "attribution": "Factual class dates, times, prices and venue information from ((BOUNCE)) public Bookwhen calendars; original events linked. No descriptions/images reproduced.",
+      "sourceRecordType": "Event JSON-LD on organizer booking page",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "bookingAvailability": "https://schema.org/InStock",
+      "price": 7.75,
+      "priceCurrency": "GBP"
+    },
+    {
+      "id": "goodgym-openactive:131102",
+      "kind": "activity",
+      "title": "GoodGym Brighton Christmas Meal & Choir Outing",
+      "summary": "GoodGym group meal followed by a choir outing. Meal £16.95; check signup, allocated choir seats and donation arrangements with the organizer.",
+      "sourceName": "GoodGym",
+      "sourceId": "goodgym-openactive",
+      "sourceUrl": "https://www.goodgym.org/v3/sessions/good-gym-brighton-christmas-meal-choir-with-no-name",
+      "checkedAt": "2026-12-10T18:19:09.088019Z",
+      "startsAt": "2026-12-15T18:15:00Z",
+      "endsAt": null,
+      "datePrecision": "time",
+      "timeZone": "Europe/London",
+      "locationName": "Pinocchios",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1396399,
+          50.8234729
+        ]
+      },
+      "locationSourceUrl": "https://www.goodgym.org/api/openactive/events",
+      "locationNote": "Organizer-published restaurant meeting point. The later choir outing takes place at Brighton Dome; this pin is the meal, not both venues.",
+      "tags": [
+        "activity",
+        "community",
+        "social",
+        "christmas"
+      ],
+      "isFree": false,
+      "priceLabel": "£16.95 meal; choir donation and allocation arrangements apply",
+      "bookingRequired": true,
+      "bookingUrl": "https://www.goodgym.org/v3/sessions/good-gym-brighton-christmas-meal-choir-with-no-name?utm_medium=openactive&utm_source=default",
+      "audience": "Adults 18+; GoodGym signup and choir seat allocation required",
+      "licence": "CC BY4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "GoodGym — CC BY4.0; selected factual metadata shortened and adapted.",
+      "sourceRecordType": "Event",
+      "sourceRecordId": 131102,
+      "sourceModifiedAt": "2026-12-10T16:21:40Z",
+      "price": 16.95,
+      "priceCurrency": "GBP",
+      "ageRange": {
+        "minValue": 18
+      },
+      "provenance": {
+        "format": "OpenActive RPDE1.0",
+        "feedUrl": "https://www.goodgym.org/api/openactive/events",
+        "nativeRecordId": 131102,
+        "nativeRecordModified": 1796919700,
+        "nativeStartsAt": "2026-12-15T18:15:00Z",
+        "nativeEndsAt": "2026-12-15T20:00:00Z",
+        "nativeOfferPrice": 0,
+        "nativeOfferCurrency": "GBP",
+        "nativeDescriptionExplicitMealPrice": 16.95,
+        "corrections": [
+          {
+            "field": "price",
+            "originalValue": 0,
+            "value": 16.95,
+            "reason": "Native data.description explicitly states £16.95 for the two-course meal; the zero offer must not be shown as free.",
+            "evidenceField": "data.description"
+          },
+          {
+            "field": "isFree",
+            "originalValue": true,
+            "value": false,
+            "reason": "Paid restaurant meal stated in native description."
+          },
+          {
+            "field": "endsAt",
+            "originalValue": "2026-12-15T20:00:00Z",
+            "value": null,
+            "reason": "The source time range combines restaurant meal and later Brighton Dome choir outing. It is not a verified restaurant-only end time."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bounce-public-programme:ev-so4e-20261216183000",
+      "kind": "activity",
+      "title": "BOUNCE BEATS - Brighton",
+      "summary": "Scheduled fitness class. Advance booking; check the organizer for current availability and suitability.",
+      "sourceName": "((BOUNCE))",
+      "sourceId": "bounce-public-programme",
+      "sourceUrl": "https://bookwhen.com/bouncebrighton/e/ev-so4e-20261216183000",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "startsAt": "2026-12-16T18:30:00+00:00",
+      "endsAt": "2026-12-16T19:15:00+00:00",
+      "datePrecision": "time",
+      "timeZone": "Europe/London",
+      "locationName": "Withdean Sports Complex",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1601578,
+          50.8527297
+        ]
+      },
+      "locationSourceUrl": "https://bookwhen.com/bouncebrighton/e/ev-so4e-20261216183000",
+      "locationNote": "Exact venue point appears in organizer-published map link (query latitude,longitude) on the dated event page. Not a guessed postcode or a supplier address.",
+      "tags": [
+        "activity",
+        "fitness",
+        "exercise",
+        "wellbeing"
+      ],
+      "isFree": false,
+      "priceLabel": "£7.75 single session; class passes also offered",
+      "bookingRequired": true,
+      "bookingUrl": "https://bookwhen.com/bouncebrighton/e/ev-so4e-20261216183000?r=gs",
+      "licence": "Checked factual event metadata only; original short summary. No source prose or images copied. Public organizer page is not assumed to carry Bookwhen OpenActive CC BY4.0 licence. Automated page extraction not enabled.",
+      "attribution": "Factual class dates, times, prices and venue information from ((BOUNCE)) public Bookwhen calendars; original events linked. No descriptions/images reproduced.",
+      "sourceRecordType": "Event JSON-LD on organizer booking page",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "bookingAvailability": "https://schema.org/InStock",
+      "price": 7.75,
+      "priceCurrency": "GBP"
+    },
+    {
+      "id": "bounce-public-programme:ev-sc5t1-20261217191500",
+      "kind": "activity",
+      "title": "BOUNCE BLAST - Portslade",
+      "summary": "Scheduled fitness class. Advance booking; check the organizer for current availability and suitability.",
+      "sourceName": "((BOUNCE))",
+      "sourceId": "bounce-public-programme",
+      "sourceUrl": "https://bookwhen.com/bounceportslade/e/ev-sc5t1-20261217191500",
+      "checkedAt": "2026-12-10T18:17:14.652135Z",
+      "startsAt": "2026-12-17T19:15:00+00:00",
+      "endsAt": "2026-12-17T20:00:00+00:00",
+      "datePrecision": "time",
+      "timeZone": "Europe/London",
+      "locationName": "Portslade Sports Centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.222776,
+          50.850996
+        ]
+      },
+      "locationSourceUrl": "https://bookwhen.com/bounceportslade/e/ev-sc5t1-20261217191500",
+      "locationNote": "Exact venue point appears in organizer-published map link (query latitude,longitude) on the dated event page. Not a guessed postcode or a supplier address.",
+      "tags": [
+        "activity",
+        "fitness",
+        "exercise",
+        "wellbeing"
+      ],
+      "isFree": false,
+      "priceLabel": "£7.75 single session; class passes also offered",
+      "bookingRequired": true,
+      "bookingUrl": "https://bookwhen.com/bounceportslade/e/ev-sc5t1-20261217191500?r=gs",
+      "licence": "Checked factual event metadata only; original short summary. No source prose or images copied. Public organizer page is not assumed to carry Bookwhen OpenActive CC BY4.0 licence. Automated page extraction not enabled.",
+      "attribution": "Factual class dates, times, prices and venue information from ((BOUNCE)) public Bookwhen calendars; original events linked. No descriptions/images reproduced.",
+      "sourceRecordType": "Event JSON-LD on organizer booking page",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "bookingAvailability": "https://schema.org/InStock",
+      "price": 7.75,
+      "priceCurrency": "GBP"
+    }
+  ],
+  "coverage": [
+    "Nine verified activities on 10–17 December 2026: three openly licensed GoodGym records and six factual organizer calendar snapshots.",
+    "One verified class today, 10 December: Portslade Sports Centre, 19:15–20:00.",
+    "All nine venue points pass the checked Brighton & Hove city boundary polygon, including holes.",
+    "No swim lesson sessions were verified in the licensed feeds during this bounded audit.",
+    "Manual class snapshots have autoRefreshAllowed:false; public page metadata is not assumed to be licensed OpenActive data.",
+    "The GoodGym 15 December social is a paid meal. The native zero-price offer is corrected using the explicit £16.95 meal price in the native description."
+  ],
+  "mode": "verified-openactive-and-manual-calendar-expansion"
+}

@@ -1,0 +1,500 @@
+{
+  "checkedAt": "2026-12-10T18:19:09.088019Z",
+  "window": {
+    "start": "2026-12-10",
+    "end": "2026-12-17",
+    "timeZone": "Europe/London"
+  },
+  "scope": "Bounded research of additional public OpenActive/RPDE activity sources and explicitly dated first-party programme fallback. No shared API/library edits.",
+  "result": {
+    "usableNewOpenlyLicensedFeed": "goodgym-openactive",
+    "verifiedSeeds": 9,
+    "goodgymSeeds": 3,
+    "manualFitnessSeeds": 6,
+    "today10DecemberSeeds": 1,
+    "mappedSeeds": 9,
+    "swimLessonSeeds": 0,
+    "seedFile": "data/map/openactive-activities-expansion.json"
+  },
+  "feeds": [
+    {
+      "id": "goodgym-openactive",
+      "datasetUrl": "https://openactive.goodgym.org/",
+      "feedUrls": [
+        "https://www.goodgym.org/api/openactive/events"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "GoodGym",
+      "status": "usable-city-records",
+      "samplePages": [
+        {
+          "url": "https://www.goodgym.org/api/openactive/events",
+          "rawSamplePath": "/tmp/brighton-oa-goodgym.json",
+          "items": 500,
+          "updated": 500
+        },
+        {
+          "url": "https://www.goodgym.org/api/openactive/events?afterId=132746&afterTimestamp=1795987237&asOf=1796926053&limit=500",
+          "rawSamplePath": "/tmp/brighton-oa-goodgym-2.json",
+          "items": 306,
+          "updated": 305
+        },
+        {
+          "url": "https://www.goodgym.org/api/openactive/events?afterId=131102&afterTimestamp=1796919700&asOf=1796926053&limit=500",
+          "rawSamplePath": "/tmp/brighton-oa-goodgym-3.json",
+          "items": 0,
+          "updated": 0,
+          "caughtUp": true
+        }
+      ],
+      "completeCurrentWalk": true,
+      "metrics": {
+        "pages": 3,
+        "uniqueRpdeItems": 806,
+        "updatedItems": 805,
+        "deletedItems": 1,
+        "cityVenueRecordsAllDates": 8,
+        "cityVenueRecords10To17December": 3,
+        "today10DecemberRecords": 0,
+        "verifiedSeeds": 3,
+        "nativePriceCorrections": 1
+      },
+      "snapshotAsOf": "2026-12-10T18:07:33Z",
+      "emptyHeadCursor": "https://www.goodgym.org/api/openactive/events?afterId=131102&afterTimestamp=1796919700&asOf=1796926053&limit=500",
+      "parser": {
+        "records": "items[]",
+        "stableKey": "publisher source id + RPDE item.id",
+        "state": "state=updated upserts item.data; state=deleted removes it",
+        "type": "data.@type or data.type; this feed is Event",
+        "title": "data.name, entity-decoded and plain text",
+        "sourceUrl": "data.url or data.id",
+        "startsAt": "data.startDate; preserve its timezone offset",
+        "endsAt": "data.endDate, validate chronology and venue scope",
+        "geometry": "data.location.geo.longitude, data.location.geo.latitude",
+        "venue": "data.location.name and address",
+        "price": "data.offers[].price with priceCurrency; zero is a value, missing price is unknown",
+        "restrictions": "data.ageRange; public source URL supplies signup instructions",
+        "pagination": "Follow response.next exactly until items is empty or next is unchanged. Preserve asOf and limit values in issued URLs. Save the final cursor and poll it for new changes.",
+        "fieldOmissions": [
+          "No description/article text or images retained in normalized payload.",
+          "No organizer telephone/email, author IDs or participant information retained."
+        ]
+      },
+      "refreshMinutes": 30,
+      "integrationNotes": [
+        "The adapter must support id in place of @id.",
+        "Events lack eventStatus in these samples; do not require that optional field or infer cancellation.",
+        "The community missions are volunteering shifts, not public meal admission or running races.",
+        "Do not label the 15 December restaurant social free merely because offers[0].price is zero. Native data.description states £16.95. Retain correction provenance.",
+        "The 15 December native end covers a two-venue itinerary; normalized restaurant pin has endsAt:null.",
+        "The generic adapter should flag contradictory native price prose against a zero offer rather than apply a generic free label. This known record has an explicit, checked correction."
+      ]
+    },
+    {
+      "id": "bookwhen-openactive",
+      "datasetUrl": "https://data.bookwhen.com/",
+      "feedUrls": [
+        "https://bookwhen.com/api/openactive/courseinstances",
+        "https://bookwhen.com/api/openactive/scheduledsessions",
+        "https://bookwhen.com/api/openactive/sessionseries",
+        "https://bookwhen.com/api/openactive/events"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Bookwhen",
+      "status": "working-national-feed-no-city-records-in-bounded-recent-sample",
+      "probes": {
+        "baseEvents": {
+          "items": 50,
+          "rawSamplePath": "/tmp/brighton-oa-bookwhen-events.json",
+          "oldestHistoryObserved": "2021"
+        },
+        "recentSessionSeriesWalk": {
+          "startUrl": "https://bookwhen.com/api/openactive/sessionseries?afterTimestamp=1796083200&afterId=0",
+          "pages": 6,
+          "uniqueItems": 219,
+          "caughtUp": true,
+          "cityVenueCandidates": 0,
+          "rawSamplePath": "/tmp/brighton-oa-walk-bookwhen-series.json"
+        },
+        "recentScheduledSessionPage": {
+          "items": 50,
+          "rawSamplePath": "/tmp/brighton-oa-bookwhen-sessions-recent.json"
+        }
+      },
+      "parserNotes": [
+        "ScheduledSession superEvent references SessionSeries. Consume both feeds and join by data.@id.",
+        "Most fields including location may be inherited from SessionSeries. Never map a child to a guessed venue.",
+        "A recent changes scan is not a complete bootstrap; unchanged future sessions created before the sample window can be missed.",
+        "Dataset page explicitly licenses only the OpenActive dataset. Public customer booking pages are not automatically covered.",
+        "Individual organizer calendars below are a practical manual fallback, with explicit occurrences instead of invented weekly recurrence."
+      ]
+    },
+    {
+      "id": "teamup-openactive",
+      "datasetUrl": "https://goteamup.com/api/openactive/v1/",
+      "feedUrls": [
+        "https://goteamup.com/api/openactive/v1/sessionseries",
+        "https://goteamup.com/api/openactive/v1/scheduledsessions",
+        "https://goteamup.com/api/openactive/v1/events"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "TeamUp",
+      "status": "working-national-feeds-bootstrap-required",
+      "probes": {
+        "sessionSeriesBootstrap": {
+          "pages": 20,
+          "items": 2000,
+          "oldestHistoryObserved": "2021",
+          "cityVenueCandidates": 0,
+          "rawSamplePath": "/tmp/brighton-oa-walk-teamup-series.json"
+        },
+        "recentChangedSessionSeries": {
+          "startUrl": "https://goteamup.com/api/openactive/v1/sessionseries?afterTimestamp=1796083200&afterId=0",
+          "items": 56,
+          "cityVenueCandidates": 0,
+          "rawSamplePath": "/tmp/brighton-oa-teamup-series-recent.json"
+        },
+        "recentScheduledSession": {
+          "items": 100,
+          "rawSamplePath": "/tmp/brighton-oa-teamup-recent-2.json"
+        }
+      },
+      "blockers": [
+        "Child ScheduledSession carries superEvent URL rather than a venue. Parent identifier URLs returned HTTP404 when dereferenced; join from the parent feed instead.",
+        "afterTimestamp alone was ignored in a probe; afterTimestamp plus afterId=0 selected the recent change window. Use issued next URLs in production.",
+        "No city absence conclusion can be drawn from a partial historical bootstrap or a recent change sample."
+      ]
+    },
+    {
+      "id": "played-openactive",
+      "datasetUrl": "https://openactive.played.co/openactive/",
+      "feedUrls": [
+        "https://openactive.played.co/feeds/scheduled-sessions",
+        "https://openactive.played.co/feeds/session-series"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Played",
+      "status": "working-national-feeds-bootstrap-required",
+      "probes": {
+        "scheduledSessionItems": 500,
+        "sessionSeriesItems": 500,
+        "historicalStartDateObserved": "2023-02-22",
+        "cityCandidatesInSample": 0
+      },
+      "parserNotes": [
+        "Uses afterChangeNumber, not timestamp pagination. Follow issued next URL.",
+        "Join ScheduledSession.superEvent to SessionSeries.@id for location and title inheritance."
+      ]
+    },
+    {
+      "id": "playwaze-openactive",
+      "datasetUrl": "https://playwaze.com/opendata/openactive",
+      "feedUrls": [
+        "https://playwaze.com/feeds/scheduled-sessions",
+        "https://playwaze.com/feeds/session-series",
+        "https://playwaze.com/feeds/events"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Playwaze",
+      "status": "working-national-feeds-bootstrap-required",
+      "probes": {
+        "firstScheduledSessionItems": 204,
+        "firstParentSeriesItems": 500,
+        "recentScheduledSessionItems": 460,
+        "cityCandidatesInSample": 0,
+        "historicalStartDateObserved": "2022-06-23"
+      },
+      "parserNotes": [
+        "afterTimestamp uses millisecond-looking timestamps in issued URLs. Do not convert to seconds or invent cursor progression.",
+        "Parent SessionSeries feed is needed for child venue inheritance. Recent changes sample did not establish complete city coverage."
+      ]
+    },
+    {
+      "id": "exercise-anywhere-openactive",
+      "datasetUrl": "https://opendata.exercise-anywhere.com/",
+      "feedUrls": [
+        "https://opendata.exercise-anywhere.com/api/rpde/events",
+        "https://opendata.exercise-anywhere.com/api/rpde/session-series",
+        "https://opendata.exercise-anywhere.com/api/rpde/scheduled-sessions"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Exercise Anywhere",
+      "status": "working-feeds-no-city-records-in-bounded-sample",
+      "probes": {
+        "eventPages": 2,
+        "eventItems": 200,
+        "seriesPages": 2,
+        "seriesItems": 14,
+        "liveSeries": 3,
+        "scheduledSessionItems": 19,
+        "cityVenueCandidates": 0
+      },
+      "parserNotes": [
+        "Uses type/id rather than @type/@id in sampled data.",
+        "Event includes location and start/end dates; child ScheduledSession may only carry a parent string."
+      ]
+    },
+    {
+      "id": "england-netball-openactive",
+      "datasetUrl": "https://data.englandnetball.co.uk/",
+      "feedUrls": [
+        "https://api.englandnetball.co.uk/api/openactive/sessions"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "status": "working-national-feed-not-completely-harvested",
+      "probes": {
+        "firstItems": 500,
+        "recentItems": 500,
+        "recentCursorAfterTimestamp": 1796083200,
+        "recentNextTimestamp": 1796339347,
+        "cityVenueCandidatesInSample": 0
+      },
+      "blockers": [
+        "Initial feed begins in2016. Bounded recent sample is incomplete, so no claim that Brighton has no records."
+      ]
+    },
+    {
+      "id": "gomammoth-openactive",
+      "datasetUrl": "http://data.gomammoth.co.uk/",
+      "feedUrls": [
+        "https://reports.gomammoth.co.uk/api/OpenData/Leagues?afterTimestamp=0"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "status": "working-national-feed-no-city-candidates-in-first-page",
+      "probes": {
+        "items": 50,
+        "cityVenueCandidatesInSample": 0
+      },
+      "parserNotes": [
+        "Response.next is relative; resolve it against the response origin before the next request. Ignore data:null on deletion records."
+      ]
+    },
+    {
+      "id": "british-triathlon-openactive",
+      "datasetUrl": "https://data.britishtriathlon.org/",
+      "feedUrls": [
+        "https://api.britishtriathlon.org/openactive/v1/events"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "British Triathlon",
+      "status": "blocked-dns",
+      "blockers": [
+        "Direct curl could not resolve api.britishtriathlon.org. Official status dashboard independently reports getaddrinfo ENOTFOUND for the same host.",
+        "The area intelligence dashboard lists one The Black Tri Tribe opportunity, but an aggregate count is not a verified dated occurrence; no seed invented."
+      ]
+    },
+    {
+      "id": "british-cycling-openactive",
+      "datasetUrl": "http://data.letsride.co.uk/",
+      "feedUrls": [
+        "https://api.letsride.co.uk/public/v1/rides"
+      ],
+      "status": "stale-or-invalid-dates-not-usable-for-target-week",
+      "probes": {
+        "firstItems": 500,
+        "oldDateObserved": "2010-09-05",
+        "invalidFutureDateObserved": "2500-01-01",
+        "recentCursorProbeHttpStatus": 500
+      },
+      "blockers": [
+        "First page includes a city-adjacent ride dated2500-01-01. This is not an upcoming activity.",
+        "Recent timestamp query returned HTTP500. No target-week occurrence verified."
+      ]
+    },
+    {
+      "id": "opensessions",
+      "datasetUrl": "https://opensessions.io/",
+      "feedUrls": [
+        "https://opensessions.io/api/Session/GetSessionsForOpenActive"
+      ],
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "status": "blocked-malformed-next-url",
+      "probes": {
+        "firstItems": 500,
+        "firstPageState": "deleted records",
+        "advertisedNext": "http://opensessions.io/api/Session/GetSessionsForOpenActive/Session/GetSessionsForOpenActive?afterTimestamp=1761713850&afterId=4392",
+        "advertisedNextHttpStatus": 404
+      },
+      "blockers": [
+        "Advertised next URL repeats /Session/GetSessionsForOpenActive and returns HTTP404. No guessed repaired endpoint used and no active seed claimed."
+      ]
+    }
+  ],
+  "manualFallback": {
+    "sourceId": "bounce-public-programme",
+    "urls": [
+      "https://bookwhen.com/bouncebrighton",
+      "https://bookwhen.com/bounceportslade"
+    ],
+    "format": "Event JSON-LD on each public dated booking page",
+    "autoRefreshAllowed": false,
+    "licence": "Minimal factual metadata snapshot; no general open-content licence claimed. Do not treat public customer-page metadata as Bookwhen OpenActive CC BY data without a feed match.",
+    "verifiedOccurrences": [
+      {
+        "sourceUrl": "https://bookwhen.com/bounceportslade/e/ev-sc5t1-20261210191500",
+        "title": "BOUNCE BLAST - Portslade",
+        "startsAt": "2026-12-10T19:15:00+00:00",
+        "endsAt": "2026-12-10T20:00:00+00:00",
+        "locationName": "Portslade Sports Centre",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -0.222776,
+            50.850996
+          ]
+        },
+        "price": 7.75,
+        "priceCurrency": "GBP",
+        "bookingAvailability": "https://schema.org/InStock"
+      },
+      {
+        "sourceUrl": "https://bookwhen.com/bounceportslade/e/ev-sz1i-20261212080000",
+        "title": "BOUNCE BOOTCAMP - Portslade",
+        "startsAt": "2026-12-12T08:00:00+00:00",
+        "endsAt": "2026-12-12T08:45:00+00:00",
+        "locationName": "Portslade Sports Centre",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -0.222776,
+            50.850996
+          ]
+        },
+        "price": 7.75,
+        "priceCurrency": "GBP",
+        "bookingAvailability": "https://schema.org/InStock"
+      },
+      {
+        "sourceUrl": "https://bookwhen.com/bouncebrighton/e/ev-seg0-20261214183000",
+        "title": "BOUNCE BLAST - Brighton",
+        "startsAt": "2026-12-14T18:30:00+00:00",
+        "endsAt": "2026-12-14T19:15:00+00:00",
+        "locationName": "Withdean Sports Complex",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -0.1601578,
+            50.8527297
+          ]
+        },
+        "price": 7.75,
+        "priceCurrency": "GBP",
+        "bookingAvailability": "https://schema.org/InStock"
+      },
+      {
+        "sourceUrl": "https://bookwhen.com/bounceportslade/e/ev-scs21-20261214200000",
+        "title": "BOUNCE BARBELLS - Portslade",
+        "startsAt": "2026-12-14T20:00:00+00:00",
+        "endsAt": "2026-12-14T20:45:00+00:00",
+        "locationName": "Portslade Sports Centre",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -0.222776,
+            50.850996
+          ]
+        },
+        "price": 7.75,
+        "priceCurrency": "GBP",
+        "bookingAvailability": "https://schema.org/InStock"
+      },
+      {
+        "sourceUrl": "https://bookwhen.com/bouncebrighton/e/ev-so4e-20261216183000",
+        "title": "BOUNCE BEATS - Brighton",
+        "startsAt": "2026-12-16T18:30:00+00:00",
+        "endsAt": "2026-12-16T19:15:00+00:00",
+        "locationName": "Withdean Sports Complex",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -0.1601578,
+            50.8527297
+          ]
+        },
+        "price": 7.75,
+        "priceCurrency": "GBP",
+        "bookingAvailability": "https://schema.org/InStock"
+      },
+      {
+        "sourceUrl": "https://bookwhen.com/bounceportslade/e/ev-sc5t1-20261217191500",
+        "title": "BOUNCE BLAST - Portslade",
+        "startsAt": "2026-12-17T19:15:00+00:00",
+        "endsAt": "2026-12-17T20:00:00+00:00",
+        "locationName": "Portslade Sports Centre",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -0.222776,
+            50.850996
+          ]
+        },
+        "price": 7.75,
+        "priceCurrency": "GBP",
+        "bookingAvailability": "https://schema.org/InStock"
+      }
+    ],
+    "fieldMapping": {
+      "dates": "startDate/endDate from application/ld+json Event",
+      "price": "Offer.price with priceCurrency; skip offers missing price",
+      "booking": "Offer.url",
+      "availability": "Offer.availability is source status at check time, not a live booking guarantee",
+      "geometry": "Organizer Google Maps link query=latitude,longitude; actual venue point, not viewport centre"
+    },
+    "pagination": "Calendar HTML initially shows20rows and has a next cursor for UI continuation. No automatic scraper is proposed. All six selected dates were opened individually; no recurrence expansion."
+  },
+  "geography": {
+    "boundary": "research/map-places/city-boundary-2025.geojson",
+    "method": "Point-in-polygon against published city boundary, excluding holes. All nine seeds pass.",
+    "note": "Use actual feed or organizer-published venue point. Brighton/Hove text in a description alone is insufficient; an unrelated Leeds event mentioned Brighton and was excluded by geometry."
+  },
+  "discoveryEvidence": {
+    "officialCatalogue": "https://status.openactive.io/",
+    "dataIntelligenceDashboard": "https://openactive-dashboard.vercel.app/",
+    "dashboardQuery": {
+      "operation": "Read-only public getPublishers/getOpportunities area selection",
+      "district": [
+        "E06000043"
+      ],
+      "observedPublishers": [
+        "British Triathlon",
+        "Good Gym"
+      ],
+      "aggregateCounts": {
+        "British Triathlon": 1,
+        "Good Gym": 8
+      },
+      "rawOutputs": [
+        "/tmp/brighton-oa-area-publishers.txt",
+        "/tmp/brighton-oa-area-opportunities.txt"
+      ],
+      "limitations": "Dashboard is discovery evidence for its harvested snapshot, not exhaustive proof of city-wide data availability. Counts do not establish actual dated sessions and must not be mapped as events."
+    },
+    "bookwhenDataset": "https://data.bookwhen.com/",
+    "bookwhenPublisherOptInDocumentation": "https://support.bookwhen.com/en/articles/1283090-sharing-your-activity-data-with-openactive"
+  },
+  "integration": {
+    "priority": [
+      "Integrate GoodGym Event feed using a durable RPDE cursor and state cache.",
+      "Ingest nine checked seeds now; only GoodGym source is marked for automated refresh.",
+      "Retain source attribution, explicit price correction and provenance; preserve missing restaurant-only end.",
+      "Place the other working national feeds in a source catalogue until a proper durable bootstrap and SessionSeries join is available."
+    ],
+    "doNot": [
+      "Do not interpret modified timestamp as activity start.",
+      "Do not create daily activities from permanently listed parks, clubs, gym opening hours or aggregate opportunity counts.",
+      "Do not show stale2010/2022 activity history or2500 sentinel dates.",
+      "Do not assume missing price means free.",
+      "Do not guess venue coordinates for parentless child records or mark all class pages CC BY.",
+      "Do not run a partial recent changes scan and label it comprehensive city coverage."
+    ],
+    "rpdeRules": [
+      "Maintain a latest-state map keyed by publisher plus item.id. Apply deleted records as tombstones.",
+      "Follow next exactly, respecting its numeric precision, asOf snapshot and cursor type.",
+      "An empty head is caught up, not a source failure. Store it and poll later.",
+      "Bound each refresh by pages/time, retain last successful cursor, and report incomplete bootstrap transparently.",
+      "Join parent and child datasets before admitting ScheduledSession records to the map.",
+      "Filter actual startsAt in Europe/London to requested time window, then validate venue point against city polygon.",
+      "On429/503 respect Retry-After and back off rather than hammering the endpoint."
+    ]
+  }
+}

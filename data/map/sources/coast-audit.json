@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-09T18:48:29.281Z",
+  "readyWithoutCredentials": [
+    "Two EA nearby coastal gauges: Newhaven and Shoreham Harbour, current value and today’s observed history.",
+    "Permanent Palace Pier, West Pier ruins and Marina landmarks from local OSM extract."
+  ],
+  "sources": [
+    {
+      "id": "ea-tide",
+      "url": "https://environment.data.gov.uk/flood-monitoring/doc/tidegauge",
+      "status": "Ready; no registration or key",
+      "licence": "OGL-3.0",
+      "notes": "National tide measurements are 15-minute mean, typically lag 15–30 minutes. All API timestamps UTC. Only Newhaven occurs in TideGauge search within 35 km of Brighton; Shoreham Harbour is an additional tidal-level river-network station."
+    },
+    {
+      "id": "cco-local",
+      "url": "https://coastalmonitoring.org/ccoresources/api/",
+      "status": "Free data, API key and matching Referer required",
+      "licence": "OGL-3.0",
+      "notes": "Best local observation, at Brighton Marina. Real-time data not quality-controlled. Cache and poll tides/met no faster than every 10 minutes; check each timestamp. Do not use a published test key intended for coastalmonitoring.org from another domain. HTML observations are for people."
+    },
+    {
+      "id": "ukho-discovery",
+      "url": "https://www.api.gov.uk/ukho/uk-tidal-api-discovery/",
+      "status": "Free 1-year subscription; credentials required",
+      "notes": "Current plus six days of high/low tide events. FAQ says caching is not permitted for free Discovery subscription. Not implemented as a stored feed."
+    },
+    {
+      "id": "ukho-faq",
+      "url": "https://developer.admiralty.co.uk/faqs",
+      "status": "Reference",
+      "notes": "Foundation/Premium can return predictions at specified times and allow caching. UKHO predictions use GMT. UKHO material reproduction requires its licence."
+    },
+    {
+      "id": "easytide",
+      "url": "https://www.admiralty.co.uk/access-data/tidal-data/easy-tide",
+      "status": "Free public forecast link; not a verified keyless reusable API",
+      "notes": "Current plus six subsequent days. Link users to service rather than republish a scraped table."
+    },
+    {
+      "id": "cco-harmonics-2026",
+      "url": "https://coastalmonitoring.org/realtimedata/TidePredictions2026.pdf#page=5",
+      "status": "Reference report; not a dated daily tide-event feed",
+      "notes": "Final report dated 30 September 2025, Brighton Marina tide levels and harmonic constituents. Do not label HAT/MHWS/MSL etc as today’s tide times, or create ad hoc predictions from coefficients."
+    },
+    {
+      "id": "osm-landmarks",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex/",
+      "status": "Ready",
+      "licence": "ODbL-1.0",
+      "notes": "Actual pier and marina geometry extracted from existing 2026-12-08T21:21:32Z snapshot. Geometry source IDs retained. Different from bus stops or cycle-hire docks named after piers."
+    }
+  ],
+  "displayRules": [
+    "Preserve observedAt separately from checkedAt; never advance the source time on client refresh.",
+    "Keep mAOD and mCD visibly distinct. No datum conversion is performed.",
+    "No available observation is a tide prediction, flood incident, water depth or beach safety rating.",
+    "Pin Newhaven/Shoreham data at their actual gauge coordinates, not at Brighton Palace Pier.",
+    "Static landmarks are orientation context and must not count as today’s new events."
+  ],
+  "gaps": [
+    "No credential-free local Brighton Marina API verified.",
+    "No credential-free reusable dated Brighton tide-prediction feed verified. CCO free domain key would cover both local observations and predictions."
+  ]
+}

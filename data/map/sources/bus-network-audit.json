@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-10T08:12:36.835790+00:00",
+  "network": {
+    "sourceUrl": "https://data.discoverpassenger.com/operator/brightonhove",
+    "downloadUrl": "https://data.discoverpassenger.com/operator/brightonhove/dataset/current/download/gtfs",
+    "checkedAt": "2026-12-10T08:06:15.607Z",
+    "serviceDate": "2026-12-10",
+    "routeCount": 65,
+    "shapeCount": 248,
+    "stopCount": 1251,
+    "licence": "OGL v3",
+    "attribution": "Network \u00a9 Brighton & Hove Bus. Stops \u00a9 Brighton & Hove Bus and Department for Transport. OGL v3.",
+    "sourceArchiveSha256": "cc94cb7c328adbbf7529eb3322476ed1d9024652d79475d4072669c258435fcb",
+    "designReference": "https://images-brightonhove.passenger-website.com/2025-09/594x420%20Map%20Sept%202025%20%281%29.pdf",
+    "referenceRole": "Historical visual reference only; all displayed route geometry comes from current GTFS."
+  },
+  "positions": {
+    "firstResponseTimestamp": "2026-12-10T08:05:54.649+00:00",
+    "secondResponseTimestamp": "2026-12-10T08:11:04.815+00:00",
+    "firstCityCount": 85,
+    "secondCityCount": 90,
+    "commonVehicleIds": 85,
+    "newerObservationsWithChangedCoordinates": 85,
+    "movementMeaning": "Actual operator-reported coordinate changes between these samples; no extrapolation."
+  },
+  "disruptions": {
+    "sourceUrl": "https://data.bus-data.dft.gov.uk/disruptions/",
+    "feedUrl": "https://data.bus-data.dft.gov.uk/disruptions/download/bulk_archive",
+    "responseTimestamp": "2026-12-10T08:06:42.873Z",
+    "nationalRecords": 362,
+    "bhbcRecords": 0,
+    "status": "partial",
+    "reviewedNoticeCount": 2,
+    "coverageNote": "No Brighton & Hove operator notices were present in this BODS snapshot. Live operator coverage is unverified; this does not mean there are no disruptions. Separately labelled operator notices are manually reviewed and expire at the end of their published date range; check the operator for changes.",
+    "diversionGeometryAvailable": false
+  },
+  "verification": {
+    "testsPassed": 76,
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "rootHttpStatus": 200,
+    "apiNetworkStatus": 200,
+    "apiPositionsStatus": 200,
+    "apiDisruptionsStatus": 200,
+    "visualBrowserQA": "Unavailable: browser access host offline",
+    "publicPublication": "Not published; Site source host DNS unavailable. Local project updated."
+  }
+}
